@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="A sourced person page in the Ralston family tree.">
+  <title>Person · Ralston Family Tree</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="page-doc" data-page="person">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-title">Ralston Family Tree</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Tree</a>
+      <a href="people.html">People</a>
+      <a href="stories.html">Stories</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="search">
+      <label class="sr-only" for="site-search">Search named people</label>
+      <input id="site-search" type="search" placeholder="Search by name" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <ul id="search-list" class="search-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <main class="sheet" id="content">
+    <p>Opening the record…</p>
+  </main>
+  <dialog class="lightbox" id="lightbox" aria-label="Photograph">
+    <div class="lightbox-bar">
+      <button type="button" id="lightbox-prev" class="lightbox-nav">Previous</button>
+      <button type="button" id="lightbox-close">Close</button>
+      <button type="button" id="lightbox-next" class="lightbox-nav">Next</button>
+    </div>
+    <img id="lightbox-img" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <p><a id="lightbox-source" href="" target="_blank" rel="noopener noreferrer">Source</a></p>
+  </dialog>
+  <noscript><p class="load-error">Person pages read the family record with JavaScript. The site does not use tracking.</p></noscript>
+  <script type="module" src="js/person-page.js"></script>
+  <script type="module" src="js/search.js"></script>
+</body>
+</html>
