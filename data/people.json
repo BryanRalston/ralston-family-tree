@@ -2832,6 +2832,16 @@
         ]
       },
       {
+        "text": "Boston List of Residents, Ward 1, as of 1 April 1925, 7 Antrim Street: Michael J. Barrett, occupation U S N, supposed age 26 (matches a 22 August 1898 birth); previous residence 1 April 1924, New Hampshire (no town given), listed with Margaret M. Barrett in his father’s household.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents, 1 April 1925, Ward 1, leaf 9",
+            "url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+          }
+        ]
+      },
+      {
         "text": "Died 14 December 1984, Alexandria, Virginia, age 86.",
         "confidence": "CONFIRMED",
         "sources": [
@@ -3341,7 +3351,10 @@
       "precision": "day"
     },
     "death": {
-      "note": "Still living on 12 January 1925 (named as spouse on his second wife’s death record). His own death was not found."
+      "date": "1927-11-28",
+      "place": "Massachusetts (East Boston court; exact place of death not on the index)",
+      "precision": "day",
+      "note": "Massachusetts Catholic Order of Foresters death-claim index; a civil death certificate has not yet been read."
     },
     "parents": [
       "james-barrett",
@@ -3352,9 +3365,11 @@
       "mary-a-doherty-barrett"
     ],
     "children": [
+      "mary-barrett-1895",
+      "james-j-barrett",
       "michael-joseph-barrett"
     ],
-    "short_bio": "Born 17 March 1867 in County Waterford, Ireland; arrived in Boston in 1891 and was naturalized 19 November 1895. He married Mary Costello on 10 September 1893 in Boston; she died in 1900. He later married Mary A. Doherty, who died 12 January 1925 in Boston, at which date he was still living. He is the father of Michael Joseph Barrett. His own death and 1900–1930 census entries were not found in the research pass. A town-clerk record naming a child James J. was not opened and remains a lead only.",
+    "short_bio": "Born 17 March 1867 in County Waterford, Ireland; arrived in Boston in 1891 and was naturalized 19 November 1895. He married Mary Costello on 10 September 1893 in Boston; she died in 1900. Their children were Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898). He later married Mary A. Doherty, who died 12 January 1925 in Boston. A freight handler and laborer, he lived at 259 Everett Street, East Boston, by 1916, and at 7 Antrim Street from 1924 through at least 1 April 1926. The Massachusetts Catholic Order of Foresters death-claim index records his death on 28 November 1927 (Court 19 Williams, East Boston, claim 13362). A civil 1927 death record was not found on FamilySearch.",
     "facts": [
       {
         "text": "Married Mary Costello on 10 September 1893 in Boston; he was 28; parents James and Mary.",
@@ -3417,6 +3432,80 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
           }
         ]
+      },
+      {
+        "text": "1916 Boston city directory: Tobias A. Barrett, laborer, house at 259 Everett, East Boston.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Directory, 1916, Sampson & Murdock (Internet Archive bostonmassachuse1916112samp)",
+            "url": "https://archive.org/details/bostonmassachuse1916112samp"
+          }
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1 April 1924, 7 Antrim Street: Tobias A. Barrett, laborer, supposed age 58, previous residence 259 Everett, in the same household as Mary A. Barrett and James J. Barrett.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents, 1 April 1924, Ward 1, leaf 8",
+            "url": "https://archive.org/details/listofresidentst192401bost/page/leaf8"
+          }
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1 April 1925, 7 Antrim Street: Tobias A. Barrett, freighthandler, supposed age 58 (matches a 17 March 1867 birth), with James J., Margaret M., and Michael J. Barrett. Mary A. is no longer listed (she had died 12 January 1925).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents, 1 April 1925, Ward 1, leaf 9",
+            "url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+          }
+        ]
+      },
+      {
+        "text": "Massachusetts Catholic Order of Foresters death-claim index: Tobias A. Barrett, Court 19 Williams, East Boston; initiated 17 April 1893 at age 26 (matches a 17 March 1867 birth); died 28 November 1927; claim 13362. He is in the 1 April 1927 Ward 1 resident list and absent from the 1 April 1928 list. A civil death certificate was not found on FamilySearch and has not yet been read.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "TIARA, Index to Forester Members Death Claims 1880–1935",
+            "url": "https://tiara.ie/forestersB.php"
+          }
+        ]
+      },
+      {
+        "text": "Named as father of James J. Barrett, born 1 April 1896, Boston, mother Mary, and as father of Mary Barrett, who died in Boston in 1895, mother Mary Costello.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch: MA town-clerk birth, James J. Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+          },
+          {
+            "title": "FamilySearch: Massachusetts death, Mary Barrett, 1895",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:NW7H-9PG"
+          }
+        ]
+      },
+      {
+        "text": "1910 census, Boston Ward 2, sheet 21A: Tobias A. Barrett, head, 50, Ireland; wife Mary, 44, Ireland; sons James J., 14, and Micheal J., 11, Massachusetts; also Patrick Costalo, 50, James Murphy, 45, and Micheal Doherty, 50, all Ireland, relationship not indexed. Tobias’s indexed age 50 conflicts with a 1867 birth (he would have been 43). Identification of the wife Mary as Mary A. Doherty (Mary Costello died 1900) is a guess pending the image.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1910 U.S. Census, Boston Ward 2",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
+          }
+        ]
+      },
+      {
+        "text": "1920 census, East Boston Ward 2, ED 42, household 88, sheet 4B: Tobias E. Barrett, head, 49, Ireland, arrived 1893; wife Mary A., 51, Ireland, arrived 1889; son James J., 23, Massachusetts. The middle initial E conflicts with A on other records; the household identifies the same man. His age 49 is a few years younger than a 1867 birth. A civil 1927 death record was not found on FamilySearch.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1920 U.S. Census, East Boston Ward 2",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
+          }
+        ]
       }
     ],
     "photos": [
@@ -3429,6 +3518,153 @@
         "filename": "1898_birth_michael-joseph-barrett_boston_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 22 August 1898 Boston birth record of Michael Barrett, son of Tobias Barrett and Mary Costello.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FXNF-3W2"
+      },
+      {
+        "filename": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
+        "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+      },
+      {
+        "filename": "1924_list-of-residents_tobias-a-barrett_7-antrim-st_east-boston_ward1_crop.jpg",
+        "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1924, Antrim Street, house 7: James J. Barrett, electrician, age 28; Mary A. Barrett, housewife, age 59; Tobias A. Barrett, laborer, age 58; all previously at 259 Everett.",
+        "source_url": "https://archive.org/details/listofresidentst192401bost/page/leaf8"
+      },
+      {
+        "filename": "1925_list-of-residents_tobias-a-barrett-household_7-antrim-st_east-boston_ward1_crop.jpg",
+        "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1925, Antrim Street, house 7: James J. Barrett, electrician, age 29; Margaret M. Barrett, housewife, age 22, previous residence New Hampshire; Michael J. Barrett, U.S. Navy, age 26, previous residence New Hampshire; Tobias A. Barrett, freighthandler, age 58.",
+        "source_url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+      }
+    ]
+  },
+  {
+    "id": "mary-barrett-1895",
+    "name": "Mary Barrett",
+    "living": false,
+    "sex": "F",
+    "birth": {
+      "place": "probably Boston, Massachusetts",
+      "note": "Born after her parents’ 10 September 1893 marriage and before her 1895 death; no birth record was read."
+    },
+    "death": {
+      "date": "1895",
+      "place": "Boston, Massachusetts",
+      "precision": "year",
+      "note": "Massachusetts vital record vol. 456, p. 353."
+    },
+    "parents": [
+      "tobias-a-barrett",
+      "mary-costello-barrett"
+    ],
+    "spouses": [],
+    "children": [],
+    "short_bio": "Daughter of Tobias A. Barrett and Mary Costello; died in Boston in 1895, before the birth of her brother James J. on 1 April 1896. No birth record or burial was found in the research pass.",
+    "facts": [
+      {
+        "text": "Died 1895, Boston; Massachusetts vital record vol. 456, p. 353; parents Tobias A. Barrett and Mary Costello.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch: Massachusetts death, Mary Barrett, 1895",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:NW7H-9PG"
+          }
+        ]
+      }
+    ],
+    "photos": []
+  },
+  {
+    "id": "james-j-barrett",
+    "name": "James J. Barrett",
+    "living": false,
+    "sex": "M",
+    "birth": {
+      "date": "1896-04-01",
+      "place": "Boston (East Boston), Suffolk County, Massachusetts",
+      "precision": "day"
+    },
+    "death": {
+      "date": "1963",
+      "precision": "year",
+      "note": "A FamilySearch obituary index is dated 16 December 1963; the notice was not opened, so the exact day of death is not treated as proved."
+    },
+    "parents": [
+      "tobias-a-barrett",
+      "mary-costello-barrett"
+    ],
+    "spouses": [],
+    "children": [],
+    "short_bio": "Born 1 April 1896 in Boston, son of Tobias Barrett and Mary (Mary Costello). He appears with his father in the 1910 and 1920 censuses and as an electrician at 7 Antrim Street, East Boston, in 1924 and 1925. A FamilySearch obituary index dated 16 December 1963 names James J. Barrett, born 1 April 1896 in East Boston; the full notice was not read.",
+    "facts": [
+      {
+        "text": "Born 1 April 1896, Boston, Suffolk, Massachusetts; father Tobias Barrett, mother Mary. Massachusetts, Town Clerk, Vital and Town Records, page 12598.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch: MA town-clerk birth, James J. Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+          }
+        ]
+      },
+      {
+        "text": "1910 census, Boston Ward 2: James J., son, 14, Massachusetts, in Tobias A. Barrett’s household. 1920 census, East Boston Ward 2: James J., son, 23, Massachusetts, in Tobias E. Barrett’s household.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1910 U.S. Census",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
+          },
+          {
+            "title": "1920 U.S. Census",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
+          }
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1 April 1924, 7 Antrim Street: James J. Barrett, electrician, supposed age 28, previous residence 259 Everett, listed with Tobias A. Barrett and Mary A. Barrett.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents, 1 April 1924, Ward 1, leaf 8",
+            "url": "https://archive.org/details/listofresidentst192401bost/page/leaf8"
+          }
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1 April 1925, 7 Antrim Street: James J. Barrett, electrician, supposed age 29, previous residence “here.”",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents, 1 April 1925, Ward 1, leaf 9",
+            "url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+          }
+        ]
+      },
+      {
+        "text": "FamilySearch obituary index dated 16 December 1963: James J. Barrett, born 1 April 1896, East Boston. The full notice was not opened, so the exact day and place of death and the burial are not treated as proved.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch obituary index, 16 Dec 1963",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:Q53P-DTPD"
+          }
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "filename": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
+        "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+      },
+      {
+        "filename": "1924_list-of-residents_tobias-a-barrett_7-antrim-st_east-boston_ward1_crop.jpg",
+        "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1924, Antrim Street, house 7: James J. Barrett, electrician, age 28; Mary A. Barrett, housewife, age 59; Tobias A. Barrett, laborer, age 58; all previously at 259 Everett.",
+        "source_url": "https://archive.org/details/listofresidentst192401bost/page/leaf8"
+      },
+      {
+        "filename": "1925_list-of-residents_tobias-a-barrett-household_7-antrim-st_east-boston_ward1_crop.jpg",
+        "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1925, Antrim Street, house 7: James J. Barrett, electrician, age 29; Margaret M. Barrett, housewife, age 22, previous residence New Hampshire; Michael J. Barrett, U.S. Navy, age 26, previous residence New Hampshire; Tobias A. Barrett, freighthandler, age 58.",
+        "source_url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
       }
     ]
   },
@@ -3458,9 +3694,11 @@
       "tobias-a-barrett"
     ],
     "children": [
+      "mary-barrett-1895",
+      "james-j-barrett",
       "michael-joseph-barrett"
     ],
-    "short_bio": "Born in Ireland; married Tobias Barrett on 10 September 1893 in Boston, age 29; parents Michael and Mary (later identified on her death record as Michael Costello and Mary Welch). She died in 1900 in Boston, age 35, and was buried in Malden. Mother of Michael Joseph Barrett.",
+    "short_bio": "Born in Ireland; married Tobias Barrett on 10 September 1893 in Boston, age 29; parents Michael and Mary (later identified on her death record as Michael Costello and Mary Welch). She died in 1900 in Boston, age 35, and was buried in Malden. Mother of Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898).",
     "facts": [
       {
         "text": "Married Tobias Barrett, 10 September 1893, Boston; she was 29; parents Michael and Mary.",
@@ -3495,6 +3733,20 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:6CYR-GW81"
           }
         ]
+      },
+      {
+        "text": "Named as mother of Mary Barrett, who died in Boston in 1895, and as Mary, mother of James J. Barrett, born 1 April 1896, Boston.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1895 death of daughter Mary",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:NW7H-9PG"
+          },
+          {
+            "title": "1896 birth of James J.",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+          }
+        ]
       }
     ],
     "photos": [
@@ -3502,6 +3754,11 @@
         "filename": "1893_marriage_tobias-barrett_mary-costello_boston_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 10 September 1893 Boston marriage of Tobias Barrett and Mary Costello.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FH6P-FJS"
+      },
+      {
+        "filename": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
+        "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
       }
     ]
   },
@@ -3532,7 +3789,7 @@
       "tobias-a-barrett"
     ],
     "children": [],
-    "short_bio": "Second wife of Tobias A. Barrett. Died 12 January 1925 in Boston, age 56, born in Ireland; certificate 431; parents recorded as Doherty and Houghton. This confirms a later wife after Mary Costello’s death in 1900; she is not the mother of Michael Joseph Barrett.",
+    "short_bio": "Second wife of Tobias A. Barrett. Died 12 January 1925 in Boston, age 56, born in Ireland; certificate 431; parents recorded as Doherty and Houghton. This confirms a later wife after Mary Costello’s death in 1900; she is not the mother of Mary (d. 1895), James J., or Michael Joseph Barrett. She is named Mary A. in the 1920 census. Whether she is also the Mary, age 44, in the 1910 household is a guess.",
     "facts": [
       {
         "text": "Mary A. Doherty Barrett, age 56, born about 1869, Ireland; died 12 January 1925, Boston, certificate 431; spouse Tobias A. Barrett; parents Doherty and Houghton.",
@@ -3541,6 +3798,26 @@
           {
             "title": "FamilySearch: Massachusetts death",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
+          }
+        ]
+      },
+      {
+        "text": "1920 census, East Boston Ward 2: Mary A., wife, 51, Ireland, arrived 1889, in Tobias E. Barrett’s household with son James J. The age matches the 1925 death.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1920 U.S. Census",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
+          }
+        ]
+      },
+      {
+        "text": "1910 census, Boston Ward 2: a wife Mary, 44, Ireland, is in Tobias A. Barrett’s household, which also includes Micheal Doherty, 50, Ireland, relationship not indexed. Identifying this Mary as Mary A. Doherty is a guess (Mary Costello died in 1900; the 1910 age is a few years older than the 1925 death age).",
+        "confidence": "GUESS",
+        "sources": [
+          {
+            "title": "1910 U.S. Census",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
           }
         ]
       }
@@ -4702,9 +4979,9 @@
     ],
     "photos": [
       {
-        "filename": "1931_birth_james-andrew-gusack_chicago_familysearch-index.png",
-        "caption": "FamilySearch index screenshot of the 7 February 1931 Chicago birth record of James Andrew Gusack.",
-        "source_url": "https://www.familysearch.org/ark:/61903/1:1:Q2S8-C8V2"
+        "filename": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
+        "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
       },
       {
         "filename": "2024_james-andrew-gusack_obituary-portrait_trahan-funeral-chapel.jpg",
@@ -4937,7 +5214,7 @@
     "short_bio": "Born in Chicago in January 1906 (delayed certificate: 26 January 1906, as Andrew Adam Guszak), son of Michael Guszak and Sophia Koziol, both recorded as born in “Kszyszuw,” Austria. The spelling of the surname appears as Guszak, Gusak, Gushak, and Gusack. He married Mary/Marie Sagadin on 21 September 1929 in Cook County, Illinois. In 1940 the couple lived in Cicero, Illinois; in 1950 in Grand Rapids, Michigan, he was a radio-store repairman. A ham-radio QSL card (W8IV) gives the Grand Rapids address 136 Brownell St., S.E., and the nickname Andy. He died in July 2002, age 96, of Grand Rapids, and is buried at Holy Cross Cemetery there. A NUMIDENT for an Andrew Guszak naming Jadwiga Janusz is a different man and was not merged.",
     "facts": [
       {
-        "text": "Delayed birth certificate: Andrew Adam Guszak, born 26 January 1906, Chicago, Cook County, Illinois; filed 28 October 1941, certificate 94817. Father: Michael Guszak, age 32, born “Kszyszuw,” Austria. Mother: Sophia Koziol, age 29, same place.",
+        "text": "Delayed birth certificate (index): Andrew Adam Guszak, born 26 January 1906, Chicago, Cook County, Illinois; filed 28 October 1941, certificate 94817. Father: Michael Guszak, age 32, born “Kszyszuw,” Austria. Mother: Sophia Koziol, age 29, same place. The certificate image is viewable only at a FamilySearch center or affiliate library.",
         "confidence": "CONFIRMED",
         "sources": [
           {
@@ -5024,6 +5301,11 @@
       }
     ],
     "photos": [
+      {
+        "filename": "1941_delayed-birth-cert_andrew-guszak_index_familysearch.png",
+        "caption": "FamilySearch index screenshot of the delayed Cook County birth registration of Andrew Adam Guszak, born 26 January 1906, filed 28 October 1941, certificate 94817; parents Michael Guszak and Sophia Koziol, both born Kszyszuw, Austria. The certificate image itself is not remotely viewable.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:Q23M-874T"
+      },
       {
         "filename": "2017_andrew-gusack_headstone_holy-cross-cemetery-grand-rapids.jpg",
         "caption": "Flat marker at Holy Cross Cemetery, Grand Rapids, Michigan: “ANDREW A. GUSACK / 1906 — 2002.” Photo added by Robert Worden, 5 October 2017.",
@@ -5148,8 +5430,10 @@
     ],
     "sex": "M",
     "birth": {
+      "date": "1873",
       "place": "“Kszyszuw,” Austria / Galicia (as written on the delayed certificate and later census)",
-      "note": "Age 32 when Andrew was born in January 1906 (born about 1873–74). 1910: age 38, born Austria, immigrated 1900. 1920: age 49, born Galicia, immigrated 1901."
+      "precision": "year",
+      "note": "Illinois Northern District naturalization index: born 1873, Austria. Age 32 when Andrew was born in January 1906 (about 1873–74). 1910: age 38. 1920: age 49 (about 1871)."
     },
     "parents": [],
     "spouses": [
@@ -5160,42 +5444,65 @@
       "helen-guszak",
       "luna-guszak"
     ],
-    "short_bio": "Father of Andrew Adam Gusack, named on Andrew’s delayed 1941 birth certificate as Michael Guszak, age 32, born “Kszyszuw,” Austria. Head of the 1910 and 1920 Chicago Ward 11 households (Michal Gushak / Mike Gusak). Galicia was the Austrian crown land of Galicia and Lodomeria (today split between southeastern Poland and western Ukraine). “Kszyszuw” is not a standard gazetteer spelling; a phonetic guess is Krzyżów, but there is more than one village of that name and no parish was identified. His births, marriage, deaths, and passenger/naturalization records remain missing. Do not merge a NUMIDENT for a different Andrew Guszak naming Jadwiga Janusz.",
+    "short_bio": "Father of Andrew Adam Gusack, named on Andrew’s delayed 1941 birth certificate as Michael Guszak, age 32, born “Kszyszuw,” Austria. Head of the 1910 and 1920 Chicago Ward 11 households (Michal Gushak / Mike Gusak). An Illinois Northern District naturalization index records Michael Guszak, born 1873, Austria, naturalized 1916. Galicia was the Austrian crown land of Galicia and Lodomeria. “Kszyszuw” is not a standard gazetteer spelling; a closer phonetic guess is Krzeszów, not a gazetteer match. His passenger list, the naturalization petition itself, his marriage and death, and the correct parish remain missing. Do not merge a NUMIDENT for a different Andrew Guszak naming Jadwiga Janusz.",
     "facts": [
       {
-        "text": "Named as Michael Guszak, age 32, born “Kszyszuw,” Austria, father of Andrew Adam Guszak, on the delayed birth certificate filed 28 October 1941.",
+        "text": "Named as Michael Guszak, age 32, born “Kszyszuw,” Austria, father of Andrew Adam Guszak, on the delayed birth certificate filed 28 October 1941. The certificate image is viewable only at a FamilySearch center or affiliate library.",
         "confidence": "CONFIRMED",
         "sources": [
           {
-            "title": "FamilySearch delayed birth",
+            "title": "FamilySearch delayed birth index",
             "url": "https://www.familysearch.org/ark:/61903/1:1:Q23M-874T"
           }
         ]
       },
       {
-        "text": "1910 census, Chicago Ward 11: Michal Gushak, 38, born Austria, immigrated 1900, with Sophie, Nellie, Luna, and Andrew.",
+        "text": "Illinois Northern District Naturalization Index: Michael Guszak, born 1873, Austria; naturalized 1916.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch naturalization index",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XKLR-128"
+          }
+        ]
+      },
+      {
+        "text": "1910 census, Chicago Ward 11: Michal Gushak, 38, born Austria, immigrated 1900, with Sophie, 35, arrived 1900; Nellie, 16, Austria; Luna, 10, Austria; and Andrew, 4, Illinois.",
         "confidence": "CONFIRMED",
         "sources": [
           {
             "title": "1910 U.S. Census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-G99"
+          },
+          {
+            "title": "Additional 1910 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-GMY"
           }
         ]
       },
       {
-        "text": "1920 census, Chicago Ward 11: Mike Gusak, 49, born Galicia, immigrated 1901, with Sofie, Helen, and Andrew.",
+        "text": "1920 census, Chicago Ward 11: Mike Gusak, about 1871 / age 49, born Galicia, immigrated 1901, with Sofie, Helen, and Andrew.",
         "confidence": "CONFIRMED",
         "sources": [
           {
             "title": "1920 U.S. Census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7D6"
+          },
+          {
+            "title": "Additional 1920 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7DZ"
           }
         ]
       },
       {
-        "text": "The delayed certificate’s “Kszyszuw,” Austria, combined with the 1920 Galicia entry, points to Austrian Galicia. Identifying the village as Krzyżów (or another Galician name) is a phonetic guess, not a gazetteer match.",
+        "text": "The delayed certificate’s “Kszyszuw,” Austria, combined with the 1920 Galicia entry, points to Austrian Galicia. The 1900 Galician Town Locator has no town named Krzyżów. A closer phonetic guess is Krzeszów — either the Żywiec-district parish of that name, which is in the 1900 locator, or Krzeszów in Nisko County, which secondary sources place in Galicia but which is not listed under that name in the locator. This is still a guess, not a gazetteer match to the clerk spelling.",
         "confidence": "GUESS",
-        "sources": []
+        "sources": [
+          {
+            "title": "Gesher Galicia, 1900 Galician Town Locator",
+            "url": "https://www.geshergalicia.org/galician-town-locator/"
+          }
+        ]
       }
     ],
     "photos": []
@@ -5237,7 +5544,7 @@
         ]
       },
       {
-        "text": "1910 and 1920 Chicago Ward 11 censuses: Sophie / Sofie, born Austria / Galicia, in Michael’s household.",
+        "text": "1910 and 1920 Chicago Ward 11 censuses: Sophie / Sofie, born Austria / Galicia, arrived 1900, in Michael’s household.",
         "confidence": "CONFIRMED",
         "sources": [
           {
@@ -5245,8 +5552,16 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-G99"
           },
           {
+            "title": "Additional 1910 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-GMY"
+          },
+          {
             "title": "1920 census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7D6"
+          },
+          {
+            "title": "Additional 1920 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7DZ"
           }
         ]
       }
@@ -5275,7 +5590,7 @@
     "short_bio": "Daughter in the 1910 Chicago household (Nellie, 16, born Galicia) and the 1920 household (Helen, 20, born Galicia). Likely the same person; not separately proved. Death not found.",
     "facts": [
       {
-        "text": "1910 census: Nellie, 16, born Galicia, in Michal Gushak’s Chicago household. 1920 census: Helen, 20, born Galicia, in Mike Gusak’s household. Likely the same daughter.",
+        "text": "1910 census: Nellie, 16, born Austria, in Michal Gushak’s Chicago household. 1920 census: Helen, 20, born Galicia, in Mike Gusak’s household. Likely the same daughter; the 16-vs-20 age arithmetic is a conflict (16 in 1910 would be 26 in 1920).",
         "confidence": "CONFIRMED",
         "sources": [
           {
@@ -5283,8 +5598,16 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-G99"
           },
           {
+            "title": "Additional 1910 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-GMY"
+          },
+          {
             "title": "1920 census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7D6"
+          },
+          {
+            "title": "Additional 1920 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MJ3F-7DZ"
           }
         ]
       }
@@ -5297,7 +5620,8 @@
     "living": false,
     "sex": "F",
     "birth": {
-      "note": "Age 10 in the 1910 Chicago household; not in the 1920 index list."
+      "place": "Austria",
+      "note": "Age 10 in the 1910 Chicago household, born Austria; not in the 1920 index list."
     },
     "parents": [
       "michael-guszak",
@@ -5308,12 +5632,16 @@
     "short_bio": "Daughter, age 10, in the 1910 Chicago Ward 11 household of Michal and Sophie Gushak. Not in the 1920 index list. No further record in the research file.",
     "facts": [
       {
-        "text": "1910 census, Chicago Ward 11: Luna, 10, in the household of Michal and Sophie Gushak.",
+        "text": "1910 census, Chicago Ward 11: Luna, 10, born Austria, in the household of Michal and Sophie Gushak.",
         "confidence": "CONFIRMED",
         "sources": [
           {
             "title": "1910 U.S. Census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-G99"
+          },
+          {
+            "title": "Additional 1910 index ark",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MKCJ-GMY"
           }
         ]
       }
