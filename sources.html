@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="How to read confidence badges, conflicts, and private living relatives in the Ralston family tree.">
+  <title>Sources and how to read this · Ralston Family Tree</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="page-doc" data-page="sources">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-title">Ralston Family Tree</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Tree</a>
+      <a href="people.html">People</a>
+      <a href="stories.html">Stories</a>
+      <a href="sources.html" aria-current="page">Sources</a>
+    </nav>
+    <div class="search">
+      <label class="sr-only" for="site-search">Search named people</label>
+      <input id="site-search" type="search" placeholder="Search by name" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <ul id="search-list" class="search-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <main class="sheet" id="content">
+    <p class="kicker">A reading guide</p>
+    <h1>Sources and how to read this</h1>
+    <p>This is a public reading copy of a family research file: the Ralston line and the families joined to it by marriage, among them Barrett, McAuliffe, Gusack, Schaefer, Sagadin, Emerson, Haberle, and Tackman. It is not a claim that every link is proved. Each fact carries the kind of evidence behind it, and a link when one exists.</p>
+
+    <h2 id="badges">Confidence badges</h2>
+    <p>Every fact, and each checked family story, has one label. The color is a cue. The word is the thing that matters.</p>
+    <ul class="badge-key">
+      <li><span class="badge confirmed">CONFIRMED</span> A record, index, photograph, obituary, or a published county history or directory that was actually read.</li>
+      <li><span class="badge family">FAMILY-REPORTED</span> Something the family has said. It may be true and still lack a record.</li>
+      <li><span class="badge tree">TREE-REPORTED</span> A compiled page such as a FamilySearch user tree, WikiTree, or Find a Grave text that is not backed here by a photograph or certificate.</li>
+      <li><span class="badge guess">GUESS</span> An inference, a possible match, or an identification that has not been verified.</li>
+    </ul>
+    <p>A source line without a link is still a citation. Some older notes name a record that was read without a stable web address.</p>
+
+    <h2 id="conflicts">Conflicts stay visible</h2>
+    <p>Dates, places, and names sometimes disagree. This site keeps the disagreement. A birth or death note, or two facts side by side, means the records were not forced into one story.</p>
+    <p>A few examples, each written up on that person’s page:</p>
+    <ul>
+      <li><a href="person.html?id=emery-ellsworth-ralston">Emery Ellsworth Ralston</a> — the birth year on the monument is not the year on the draft card, and later censuses give a different birthplace.</li>
+      <li><a href="person.html?id=john-j-ralston-sr">John J. Ralston Sr.</a> — one federal record and later family sources do not use the same middle name.</li>
+      <li><a href="person.html?id=cora-emerson-ralston">Cora Emerson Ralston</a> — the death year in a newspaper notice and the year on the death record are not the same.</li>
+    </ul>
+    <p>The longer list of open questions lives with the data, in <a href="https://github.com/BryanRalston/ralston-family-tree/blob/main/data/README.md">data/README.md</a> in this project’s repository.</p>
+
+    <h2 id="living">Living people</h2>
+    <p>Anyone treated as living is a grey box labeled Living. The box is there so a generation does not silently disappear. It is not a link. The site does not show a name, a date, a place, a photograph, or a fact for that person. Searching will not find them. Opening their id by hand still shows only that the details are private.</p>
+
+    <h2 id="photos">Photographs and record images</h2>
+    <p>Headstones are often photographs contributed on Find a Grave. Some images are screenshots of a FamilySearch index or a memorial page. Each picture on a person page has a caption and, when we have one, a link back to the page it came from. Further republishing may be limited by Find a Grave, a funeral home, or a parish.</p>
+
+    <h2 id="tree">How the tree is drawn</h2>
+    <p>Spouses sit side by side. Children sit under the line that runs down from the earliest Ralstons when that is the line they were born on. When someone marries in from another family, their parents may sit in that other family, with a dashed line back to them. You can hide those dashed lines with “Parent links across families.” Drag to move, and pinch or scroll to zoom. Home returns to Emery and Eileen’s generation.</p>
+
+    <h2 id="stories">Family stories</h2>
+    <p>Four stories the family has told — a link to Ralph Waldo Emerson, American Indian ancestry on the Ralston side, a New York shoe store, and a farm — are written up on the <a href="stories.html">Stories</a> page with the same badges. A checked story can still come out unsupported.</p>
+
+    <h2 id="updating">Updating the record</h2>
+    <p>The pages read <code>data/people.json</code> and <code>data/stories.json</code> when they load. Photographs live in <code>photos/</code> and are named from each person’s record. Replace those files and reload. No rebuild step is required. The shape of the files is described in <code>data/README.md</code>.</p>
+    <p class="site-foot">Nothing here phones home. There is no analytics and no account.</p>
+  </main>
+  <script type="module" src="js/search.js"></script>
+</body>
+</html>

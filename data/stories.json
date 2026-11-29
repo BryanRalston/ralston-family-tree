@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ralph-waldo-emerson-rumor",
+    "title": "Family rumor of a connection to Ralph Waldo Emerson",
+    "verdict": "No evidence of a connection. Direct descent from the author is almost certainly not true. A provable cousin connection was not found.",
+    "confidence": "CONFIRMED",
+    "summary": "The only Emerson link in this tree is Cora / Dora Emerson, wife of Jefferson L. Ralston, born 20 October 1876 in Preston County, West Virginia, daughter of Mitchell Emerson and Mary (Shuttleworth) Emerson of the Newburg area. That line, as far as records in hand allow, goes back only to Shadrach Emerson (1794–1835), who, according to a 1914 county history, came from Pennsylvania in 1829 and settled north of Newburg. His parents were not named, and no New England origin was shown. Ralph Waldo Emerson’s children and New England ancestry are a documented family in Benjamin Kendall Emerson’s The Ipswich Emersons (1900). None of that family is connected, in that book or in the West Virginia records, to Shadrach or Mitchell Emerson of Preston County. The rumor is not supported by the evidence in hand; it is not enough that the surname is the same.",
+    "details": [
+      "Direct descent from Ralph Waldo Emerson is almost certainly not true: his children (Waldo, Ellen Tucker Emerson, Edith Emerson Forbes, Edward Waldo Emerson) are a documented New England family, and Cora Emerson is not one of them, nor does any record found place her among his grandchildren.",
+      "A provable cousin connection (for example through Thomas Emerson of Ipswich, Massachusetts, d. 1666, or through some other New England Emerson) was not found.",
+      "The Ipswich Emersons treats Michael Emerson of Haverhill as a different immigrant family, not part of Thomas of Ipswich’s descendants. Cora’s line has not been traced to Michael of Haverhill either.",
+      "Only if Shadrach is first placed in a New England or a well-documented mid-Atlantic family should anyone look for a path to Thomas of Ipswich, to Michael of Haverhill, or to a cousin of Ralph Waldo. There is no such path in the records in hand."
+    ],
+    "sources": [
+      {
+        "title": "West Virginia birth register, Cora Emerson, 20 Oct 1876",
+        "url": "https://archive.wvculture.org/vrr/va_bcdetail.aspx?Id=2134563"
+      },
+      {
+        "title": "Oren F. Morton, A History of Preston County, West Virginia, vol. 1 (Kingwood, 1914), pp. 343, 427",
+        "url": "https://archive.org/details/historyofpreston01mort"
+      },
+      {
+        "title": "Benjamin Kendall Emerson, The Ipswich Emersons, A.D. 1636–1900 (Boston, 1900)",
+        "url": "https://archive.org/details/ipswichemersonsa00emer"
+      }
+    ]
+  },
+  {
+    "id": "american-indian-ancestry-story",
+    "title": "Family story of American Indian ancestry on the Ralston side",
+    "verdict": "Nothing found in the records checked documents American Indian ancestry for this family. That is not the same as proof that there was no Native ancestor.",
+    "confidence": "FAMILY-REPORTED",
+    "summary": "A family story, reported as coming from the Ralston side, is that when John J. Ralston researched the family, he tied it to an American Indian ancestor a few generations back; which line was unknown. A later research pass stayed on the Ralston, Hook, Emerson / Shuttleworth / Mitchell, and Kahl lines, using free public sources. No ancestor on these lines was found listed as Indian on a census transcription that could actually be read; no county history or published Ralston/Hook/Emerson sketch examined says that these people were Indian or of mixed Native ancestry; and no one identified as this family appears on the Dawes Rolls (Five Tribes, Indian Territory). Targeted searches of Eastern Cherokee / Guion Miller materials also did not turn up an application from Jefferson, Emery, Cora, Thomas, Samuel, Eliza, or the others in Virginia, West Virginia, or Maryland. The 1860 Highland County census index lists the Samuel and Eliza Ralston household as White.",
+    "details": [
+      "This is not proof that there was no Native ancestor. Federal census takers often listed mixed or unenrolled people as White.",
+      "The Dawes Rolls only cover people who lived in Indian Territory (present-day Oklahoma) around 1898–1914 and enrolled with the Cherokee, Chickasaw, Choctaw, Muscogee (Creek), or Seminole nations. This family was in Virginia, West Virginia, Maryland, Pennsylvania, and New York in those years, so they would not be expected on Dawes even if they had Native ancestry.",
+      "The Guion Miller / Eastern Cherokee applications were for a 1906 cash award limited to Eastern Cherokee descendants; not being on that list does not rule out another tribe, or unenrolled ancestry.",
+      "The “Cherokee princess” or “Indian grandmother a few generations back” story is a very common American family tradition, especially in Appalachia and the South, and when the paper is checked it often has no documentary support. That pattern is worth naming honestly. It does not mean the story was invented, only that the free public records examined in this pass do not confirm it.",
+      "Morton’s note that the elder Samuel Ralston was “perhaps descended from the Robert who proved his importation in 1741” is a colonial Virginia Ulster-Scots / headright process, not a Native-origin claim. Morton’s Hooke appendix describes Presbyterian Scotch-Irish stock. Morton’s Pendleton history Indian chapters are about colonial frontier war, not this family’s ancestry."
+    ],
+    "sources": [
+      {
+        "title": "Oren F. Morton, A History of Highland County, Virginia (1911)",
+        "url": "https://archive.org/details/historyofhighlan00mort"
+      },
+      {
+        "title": "Oren F. Morton, A History of Pendleton County, West Virginia (1910)",
+        "url": "https://archive.org/details/historyofpendlet00mort"
+      },
+      {
+        "title": "1860 U.S. Census, Highland County, Samuel Ralston household (indexed race White)",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M41C-52W"
+      }
+    ]
+  },
+  {
+    "id": "shoe-store-story",
+    "title": "Family story of a New York shoe store",
+    "verdict": "Partly supported. The shoe trade is confirmed; ownership of a store remains a family report.",
+    "confidence": "FAMILY-REPORTED",
+    "summary": "A family report said that the father of John J. Ralston owned a shoe store in New York. The 1950 U.S. Census places Emery Ellsworth Ralston, that father, as a manager in shoe sales (private wage or salary, 50 hours) at 442 86th Street, Brooklyn. That confirms work in the shoe trade. The class-of-worker code is private employee, not own business, so the census does not by itself prove that he owned the store.",
+    "details": [],
+    "sources": [
+      {
+        "title": "1950 U.S. Census, Brooklyn ED 24-1277",
+        "url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
+      }
+    ]
+  },
+  {
+    "id": "farm-story",
+    "title": "Family story of growing up on a farm",
+    "verdict": "A farm is documented on the Schaefer side (Lila’s parents in Hampton Township, Bay County, Michigan). A farm childhood for James Andrew Gusack himself remains a family report and is not attached to a specific place.",
+    "confidence": "FAMILY-REPORTED",
+    "summary": "A family report said that James Andrew Gusack grew up on a farm. His 1931 birth is in Cicero / Chicago, and no free record showed Andrew or Marie Gusack as farmers. The 1950 U.S. Census lists Joseph J. Schaefer Sr., Lila’s father, as a farmer in Hampton Township, Bay County, Michigan, with a 1919 directory already showing the Schaefer and Tackman families as Bay County farm owners. That is the documented farm family in this tree.",
+    "details": [],
+    "sources": [
+      {
+        "title": "1950 U.S. Census, Hampton Township, Bay County",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
+      },
+      {
+        "title": "1919 Bay County, Michigan, farm directory",
+        "url": "https://archive.org/details/baycountymichiga00unse"
+      }
+    ]
+  }
+]
