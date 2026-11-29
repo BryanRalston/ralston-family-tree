@@ -37,4 +37,12 @@ That checks the data shape, that every photograph is present, that the tree plac
 
 ## Publishing
 
-GitHub Pages serves this folder from `main` with the workflow in `.github/workflows/pages.yml`. There is no analytics.
+GitHub Actions (`.github/workflows/pages.yml`) publishes this folder when it runs on `main`. The site address is [bryanralston.github.io/ralston-family-tree](https://bryanralston.github.io/ralston-family-tree/). There is no analytics.
+
+The workflow cannot turn Pages on by itself. An owner has to do it once:
+
+1. Open [Settings → Pages](https://github.com/BryanRalston/ralston-family-tree/settings/pages) for this repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Re-run the failed **Deploy GitHub Pages** workflow (Actions tab → that workflow → Re-run failed jobs), or push any commit to `main`.
+
+After that, pushes to `main` publish on their own.
