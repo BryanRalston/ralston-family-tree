@@ -109,7 +109,7 @@ function renderLiving() {
   content.innerHTML = `<p class="kicker">Private</p>
     <h1>Living</h1>
     <p>Details for living people are not published. A grey box in the tree only marks that a relative is there.</p>
-    <p><a href="index.html">Back to the tree</a></p>`;
+    <p><a href="index.html">Back to Start here</a></p>`;
 }
 
 function renderMissing() {

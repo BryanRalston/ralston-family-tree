@@ -61,7 +61,7 @@ export function personHref(id) {
 }
 
 export function treeHref(id) {
-  return `index.html?focus=${encodeURIComponent(id)}`;
+  return `chart.html?focus=${encodeURIComponent(id)}`;
 }
 
 function monthName(monthNumber) {
