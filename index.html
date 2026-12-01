@@ -37,8 +37,17 @@
       <span class="badge b-tree">From online trees</span> other people’s trees, not yet proven.
       <span class="badge b-family">Family memory</span> told by relatives.
       <span class="badge b-guess">Best guess</span> likely, not proven.</p>
+    <p>Where we have a saved copy of a record, the picture is shown first under <strong>Show sources</strong>. Many remaining links go to FamilySearch, a free genealogy site that usually asks you to create a free account before a record will open. Those links are labeled so that is not a surprise.</p>
     <p class="more">More: <a href="stories.html">Family stories</a> · <a href="people.html">Everyone A–Z</a> · <a href="chart.html">Big chart (everyone at once)</a> · <a href="sources.html">How we checked</a></p>
   </footer>
+  <dialog class="lightbox" id="lightbox" aria-label="Saved record image">
+    <div class="lightbox-bar">
+      <button type="button" id="lightbox-close">Close</button>
+    </div>
+    <img id="lightbox-img" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <p><a id="lightbox-source" href="" target="_blank" rel="noopener noreferrer">Original source</a></p>
+  </dialog>
   <noscript><p class="wrap">This page needs JavaScript to read the family record. It does not use tracking.</p></noscript>
   <script type="module" src="js/start-page.js"></script>
 </body>
