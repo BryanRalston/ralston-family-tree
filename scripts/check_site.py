@@ -133,6 +133,21 @@ def main():
         if bid not in by_id or by_id[bid].get("living"):
             errors += fail(f"Start page branch {bid} is not a named person")
 
+    # FamilySearch links must be labeled so a visitor is not surprised by a sign-in prompt.
+    format_js = (ROOT / "js/format.js").read_text(encoding="utf-8")
+    if "free account needed to view" not in format_js or "function sourceLinkText" not in format_js:
+        errors += fail("js/format.js must label FamilySearch links as needing a free account")
+    for script_name in ("js/start-page.js", "js/person-page.js"):
+        text = (ROOT / script_name).read_text(encoding="utf-8")
+        if "sourceLinkText" not in text or "imagesForFact" not in text:
+            errors += fail(f"{script_name} must show saved record pictures and labeled FamilySearch links")
+    start_html = (ROOT / "index.html").read_text(encoding="utf-8")
+    sources_html = (ROOT / "sources.html").read_text(encoding="utf-8")
+    if "free account" not in start_html:
+        errors += fail("index.html footer must mention the FamilySearch free-account note")
+    if 'id="familysearch"' not in sources_html:
+        errors += fail("sources.html must explain FamilySearch sign-in")
+
     # Pages and scripts must not bake in a living person's id.
     for page in list(ROOT.glob("*.html")) + list((ROOT / "js").glob("*.js")):
         text = page.read_text(encoding="utf-8")
