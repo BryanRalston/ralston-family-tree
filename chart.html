@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="A sourced Ralston family tree. Living people are shown only as private placeholders.">
+  <title>Big chart · Ralston Family Tree</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="page-tree" data-page="tree">
+  <a class="skip" href="#viewport">Skip to the tree</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-title">Ralston Family Tree</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Start here</a>
+      <a href="chart.html" aria-current="page">Big chart</a>
+      <a href="people.html">People</a>
+      <a href="stories.html">Stories</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="search">
+      <label class="sr-only" for="site-search">Search named people</label>
+      <input id="site-search" type="search" placeholder="Search by name" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <ul id="search-list" class="search-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <p class="tree-intro" id="tree-intro">A sourced record of the Ralston family and the families joined to it. Living people are grey boxes only.</p>
+  <div class="toolbar">
+    <div class="chips" id="chips" aria-label="Jump to a family"></div>
+    <label class="cross-toggle" title="Dashed lines connect someone to the parent who sits in another family"><input id="show-cross" type="checkbox" checked> Other parent links</label>
+  </div>
+  <p class="hint">Drag to move. Pinch or scroll to zoom. Tap a name to open their page.</p>
+  <div class="viewport" id="viewport" tabindex="0" aria-label="Family tree. Drag to pan. When this area is focused, arrow keys pan and plus or minus zoom.">
+    <p class="tree-status" id="tree-status">Opening the family record…</p>
+    <div class="world" id="world">
+      <svg class="edges" id="edges" aria-hidden="true"></svg>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="zoom-controls" id="zoom-controls">
+      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+      <button type="button" class="wide" id="zoom-fit">Fit</button>
+      <button type="button" class="wide" id="zoom-home">Home</button>
+    </div>
+  </div>
+  <noscript><p class="load-error">This tree reads the family record with JavaScript. It does not use tracking.</p></noscript>
+  <script type="module" src="js/tree-page.js"></script>
+  <script type="module" src="js/search.js"></script>
+</body>
+</html>
