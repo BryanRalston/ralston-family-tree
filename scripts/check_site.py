@@ -12,15 +12,19 @@ LIVING_KEYS = {"id", "name", "living", "parents", "spouses", "children"}
 CONFIDENCE = {"CONFIRMED", "FAMILY-REPORTED", "TREE-REPORTED", "GUESS"}
 REQUIRED = [
     "index.html",
+    "chart.html",
     "person.html",
     "people.html",
     "stories.html",
     "sources.html",
     "404.html",
     "css/site.css",
+    "css/start.css",
     "js/data.js",
     "js/layout.js",
     "js/tree-page.js",
+    "js/start-page.js",
+    "js/format.js",
     "js/person-page.js",
     "js/search.js",
     "data/people.json",
@@ -119,6 +123,15 @@ def main():
     for anchor in ANCHORS:
         if anchor not in by_id or by_id[anchor].get("living"):
             errors += fail(f"anchor {anchor} is not a named person")
+
+    # The Start page's four branch cards must point at named (deceased) people.
+    start_js = (ROOT / "js/start-page.js").read_text(encoding="utf-8")
+    branch_ids = re.findall(r'\{\s*id:\s*"([^"]+)"', start_js)
+    if len(branch_ids) != 4:
+        errors += fail(f"expected 4 Start page branches, found {len(branch_ids)}")
+    for bid in branch_ids:
+        if bid not in by_id or by_id[bid].get("living"):
+            errors += fail(f"Start page branch {bid} is not a named person")
 
     # Pages and scripts must not bake in a living person's id.
     for page in list(ROOT.glob("*.html")) + list((ROOT / "js").glob("*.js")):
