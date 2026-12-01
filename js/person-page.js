@@ -4,10 +4,13 @@ import {
   confidenceClass,
   escapeHtml,
   formatEventDate,
+  imagesForFact,
+  isFamilySearchUrl,
   lifespan,
   personHref,
   photoSrc,
   safeHttpUrl,
+  sourceLinkText,
   treeHref,
 } from "./format.js";
 
@@ -21,12 +24,14 @@ const dialogNext = document.querySelector("#lightbox-next");
 
 let photos = [];
 let photoIndex = 0;
+let allPhotos = [];
 
 function sourceItem(source) {
   const url = safeHttpUrl(source?.url);
-  const title = escapeHtml(source?.title || url || "Source");
+  const title = escapeHtml(sourceLinkText(source));
+  const cls = isFamilySearchUrl(url) ? ` class="fs-link"` : "";
   if (!url) return `<li>${title}</li>`;
-  return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${title}</a></li>`;
+  return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"${cls}>${title}</a></li>`;
 }
 
 function eventBlock(label, event) {
@@ -56,10 +61,24 @@ function relativeBlock(title, people) {
   return `<div class="rel-block"><h2>${title}</h2><ul class="rel-list">${items}</ul></div>`;
 }
 
-function factItem(fact) {
+function factThumbs(fact, person) {
+  const photos = imagesForFact(fact, person.photos || [], allPhotos);
+  if (!photos.length) return "";
+  const thumbs = photos
+    .map((photo) => {
+      const caption = escapeHtml(photo.caption || "Saved copy of this record");
+      return `<button type="button" class="src-thumb" data-open-photo="1" data-photo-file="${escapeHtml(photo.filename)}" aria-label="View saved copy: ${caption}"><img src="${escapeHtml(photoSrc(photo.filename))}" alt="${caption}"></button>`;
+    })
+    .join("");
+  return thumbs
+    ? `<div class="src-pics"><p class="src-pics-label">Saved copy on this site</p><div class="src-thumbs">${thumbs}</div></div>`
+    : "";
+}
+
+function factItem(fact, person) {
   const confidence = fact.confidence || "UNLABELED";
   const sources = (fact.sources || []).map(sourceItem).join("");
-  return `<li class="fact"><span class="badge ${confidenceClass(fact.confidence)}">${escapeHtml(confidence)}</span><p>${escapeHtml(fact.text || "")}</p>${
+  return `<li class="fact"><span class="badge ${confidenceClass(fact.confidence)}">${escapeHtml(confidence)}</span><p>${escapeHtml(fact.text || "")}</p>${factThumbs(fact, person)}${
     sources ? `<ul class="sources">${sources}</ul>` : ""
   }</li>`;
 }
@@ -74,7 +93,7 @@ function gallery(person) {
       const caption = escapeHtml(photo.caption || "Record image");
       const url = safeHttpUrl(photo.source_url);
       const source = url
-        ? ` <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Source</a>`
+        ? ` <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${isFamilySearchUrl(url) ? "Original at FamilySearch (free account needed to view)" : "Source"}</a>`
         : "";
       return `<figure class="shot"><button type="button" data-open-photo="${index}"><img src="${escapeHtml(photoSrc(photo.filename))}" alt="${caption}"></button><figcaption>${caption}${source}</figcaption></figure>`;
     })
@@ -94,6 +113,9 @@ function showPhoto(index) {
   if (url) {
     dialogSource.hidden = false;
     dialogSource.href = url;
+    dialogSource.textContent = isFamilySearchUrl(url)
+      ? "Original at FamilySearch (free account needed to view)"
+      : "Source";
   } else {
     dialogSource.hidden = true;
     dialogSource.removeAttribute("href");
@@ -119,6 +141,20 @@ function renderMissing() {
     <p><a href="people.html">Browse named people</a></p>`;
 }
 
+function namedPhotoCatalog(db) {
+  const list = [];
+  const seen = new Set();
+  for (const entry of db.people || []) {
+    if (entry.living) continue;
+    for (const photo of entry.photos || []) {
+      if (!photo?.filename || seen.has(photo.filename)) continue;
+      seen.add(photo.filename);
+      list.push(photo);
+    }
+  }
+  return list;
+}
+
 function renderPerson(person, db) {
   document.title = `${person.name} · Ralston Family Tree`;
   const alts = (person.alt_spellings || []).filter(Boolean);
@@ -127,6 +163,7 @@ function renderPerson(person, db) {
   const children = relatives(person, "children", db);
   const anyLiving = [...parents, ...spouses, ...children].some((relative) => relative.living);
   const facts = Array.isArray(person.facts) ? person.facts : [];
+  allPhotos = namedPhotoCatalog(db);
   const years = lifespan(person);
   content.innerHTML = `<p class="print-only">Ralston Family Tree</p>
     <p class="kicker">Person</p>
@@ -147,15 +184,46 @@ function renderPerson(person, db) {
     }
     ${person.short_bio ? `<section><h2>Life</h2><p class="bio">${escapeHtml(person.short_bio)}</p></section>` : ""}
     <section><h2>Facts</h2>${
-      facts.length ? `<ol class="facts">${facts.map(factItem).join("")}</ol>` : `<p class="empty">No facts are recorded.</p>`
+      facts.length ? `<ol class="facts">${facts.map((fact) => factItem(fact, person)).join("")}</ol>` : `<p class="empty">No facts are recorded.</p>`
     }</section>
     ${gallery(person)}
     <p class="site-foot">Conflicts in the records are kept in the notes and the fact list. They are not forced into one story.</p>`;
 }
 
+function showOnePhoto(photo) {
+  const caption = photo.caption || "Record image";
+  dialogImage.src = photoSrc(photo.filename);
+  dialogImage.alt = caption;
+  dialogCaption.textContent = caption;
+  const url = safeHttpUrl(photo.source_url);
+  if (url) {
+    dialogSource.hidden = false;
+    dialogSource.href = url;
+    dialogSource.textContent = isFamilySearchUrl(url)
+      ? "Original at FamilySearch (free account needed to view)"
+      : "Source";
+  } else {
+    dialogSource.hidden = true;
+    dialogSource.removeAttribute("href");
+  }
+  dialogPrev.hidden = true;
+  dialogNext.hidden = true;
+  if (!dialog.open) dialog.showModal();
+}
+
 content.addEventListener("click", (event) => {
   const button = event.target.closest("[data-open-photo]");
   if (!button) return;
+  const file = button.dataset.photoFile;
+  if (file) {
+    const index = photos.findIndex((item) => item.filename === file);
+    if (index >= 0) showPhoto(index);
+    else {
+      const photo = allPhotos.find((item) => item.filename === file);
+      if (photo) showOnePhoto(photo);
+    }
+    return;
+  }
   showPhoto(Number(button.dataset.openPhoto));
 });
 

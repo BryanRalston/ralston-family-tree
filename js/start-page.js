@@ -1,5 +1,14 @@
 import { loadDatabase } from "./data.js";
-import { escapeHtml, lifespan } from "./format.js";
+import {
+  escapeHtml,
+  imagesForFact,
+  lifespan,
+  photoSrc,
+  safeHttpUrl,
+  isFamilySearchUrl,
+  sourceLinkText,
+  unusedPhotos,
+} from "./format.js";
 
 // The four branches start at the Ralston kids' great-grandparents on their dad's side.
 // Only deceased, named people are used; living relatives are never shown here.
@@ -19,6 +28,21 @@ const LABELS = {
 
 const $ = (id) => document.getElementById(id);
 let db = null;
+
+function allNamedPhotos() {
+  const list = [];
+  const seen = new Set();
+  if (!db) return list;
+  for (const person of db.people || []) {
+    if (person.living) continue;
+    for (const photo of person.photos || []) {
+      if (!photo?.filename || seen.has(photo.filename)) continue;
+      seen.add(photo.filename);
+      list.push(photo);
+    }
+  }
+  return list;
+}
 
 function shortPlace(place) {
   if (!place) return "";
@@ -64,20 +88,42 @@ function namedParents(person) {
   return (person.parents || []).map((id) => db.byId.get(id)).filter((p) => p && !p.living);
 }
 
+function sourceLink(source) {
+  const url = safeHttpUrl(source?.url);
+  const label = escapeHtml(sourceLinkText(source));
+  const extra = isFamilySearchUrl(url) ? ` class="fs-link"` : "";
+  if (!url) return `<span>${label}</span>`;
+  return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"${extra}>${label}</a>`;
+}
+
+function thumbButton(photo, personId) {
+  const caption = escapeHtml(photo.caption || "Saved copy of this record");
+  return `<button type="button" class="src-thumb" data-open-photo="${escapeHtml(personId)}" data-photo-file="${escapeHtml(photo.filename)}" aria-label="View saved copy: ${caption}"><img src="${escapeHtml(photoSrc(photo.filename))}" alt="${caption}"></button>`;
+}
+
+function factImages(fact, person) {
+  const photos = imagesForFact(fact, person.photos || [], allNamedPhotos());
+  if (!photos.length) return "";
+  const thumbs = photos.map((photo) => thumbButton(photo, person.id)).join("");
+  return `<div class="src-pics"><p class="src-pics-label">Saved copy on this site</p><div class="src-thumbs">${thumbs}</div></div>`;
+}
+
 function sourcesPanel(person) {
   const facts = person.facts || [];
-  if (!facts.length && !person.short_bio) return "";
+  const leftovers = unusedPhotos(person.photos || [], facts, allNamedPhotos());
+  if (!facts.length && !person.short_bio && !leftovers.length) return "";
   const items = facts.map((fact) => {
     const [text, cls] = LABELS[fact.confidence] || ["", ""];
-    const links = (fact.sources || []).map((s) =>
-      s.url
-        ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a>`
-        : `<span>${escapeHtml(s.title)}</span>`).join(" · ");
-    return `<li><span class="badge ${cls}">${text}</span> ${escapeHtml(fact.text)}${links ? `<div class="src">${links}</div>` : ""}</li>`;
+    const links = (fact.sources || []).map(sourceLink).join(" · ");
+    return `<li><span class="badge ${cls}">${text}</span> ${escapeHtml(fact.text)}${factImages(fact, person)}${links ? `<div class="src">${links}</div>` : ""}</li>`;
   }).join("");
+  const extra = leftovers.length
+    ? `<div class="src-pics leftover"><p class="src-pics-label">Other saved pictures</p><div class="src-thumbs">${leftovers.map((photo) => thumbButton(photo, person.id)).join("")}</div></div>`
+    : "";
   return `<details class="sources"><summary>Show sources</summary>
     ${person.short_bio ? `<p class="bio">${escapeHtml(person.short_bio)}</p>` : ""}
     ${items ? `<ul>${items}</ul>` : ""}
+    ${extra}
     <p class="full"><a href="person.html?id=${encodeURIComponent(person.id)}">Open the full record</a></p>
   </details>`;
 }
@@ -193,6 +239,39 @@ window.addEventListener("hashchange", () => {
   }
   scrollTarget = null;
 });
+
+const lightbox = document.querySelector("#lightbox");
+const lightboxImage = document.querySelector("#lightbox-img");
+const lightboxCaption = document.querySelector("#lightbox-caption");
+const lightboxSource = document.querySelector("#lightbox-source");
+
+document.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-open-photo]");
+  if (!button || !db || !lightbox) return;
+  const person = db.byId.get(button.dataset.openPhoto);
+  const file = button.dataset.photoFile;
+  const photo = (person?.photos || []).find((item) => item.filename === file)
+    || allNamedPhotos().find((item) => item.filename === file);
+  if (!photo) return;
+  const caption = photo.caption || "Saved copy of this record";
+  lightboxImage.src = photoSrc(photo.filename);
+  lightboxImage.alt = caption;
+  lightboxCaption.textContent = caption;
+  const url = safeHttpUrl(photo.source_url);
+  if (url) {
+    lightboxSource.hidden = false;
+    lightboxSource.href = url;
+    lightboxSource.textContent = /familysearch\.org/i.test(url)
+      ? "Original at FamilySearch (free account needed to view)"
+      : "Original source";
+  } else {
+    lightboxSource.hidden = true;
+    lightboxSource.removeAttribute("href");
+  }
+  if (!lightbox.open) lightbox.showModal();
+});
+
+document.querySelector("#lightbox-close")?.addEventListener("click", () => lightbox.close());
 
 loadDatabase()
   .then((database) => {
