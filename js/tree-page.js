@@ -1,5 +1,5 @@
 import { loadDatabase } from "./data.js";
-import { escapeHtml, lifespan, personHref } from "./format.js";
+import { escapeHtml, lifespan, personHref, livingLabel } from "./format.js";
 import { loadPortraits, portraitFor } from "./portraits.js";
 import { crossLinkPath, layoutForest, CARD_W, CARD_H } from "./layout.js";
 
@@ -40,8 +40,11 @@ function applyView() {
   world.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
 }
 
+// Normally the chart cannot be zoomed out past 0.18, but Fit may need a smaller
+// scale to show the whole tree; zooming in from there still works.
+let minScale = 0.18;
 function clampScale(scale) {
-  return Math.min(2.2, Math.max(0.18, scale));
+  return Math.min(2.2, Math.max(minScale, scale));
 }
 
 function zoomAt(clientX, clientY, nextScale) {
@@ -94,6 +97,41 @@ function centerOn(id, scale = view.scale) {
   nudgeOffControls(id);
 }
 
+/** Readable opening zoom: cards stay legible, about one couple across on a phone. */
+function openingScale() {
+  const width = viewport.clientWidth || 360;
+  if (width < 720) return Math.min(1, Math.max(0.8, (width - 24) / (CARD_W * 2 + SPOUSE_GAP_VIEW)));
+  return 1;
+}
+const SPOUSE_GAP_VIEW = 48;
+
+/** Top of the chart: the oldest generation, centred across the top row. */
+function showTop() {
+  if (!layout) return;
+  const scale = clampScale(openingScale());
+  view.scale = scale;
+  const topIds = (layout.topIds && layout.topIds.length ? layout.topIds : [layout.homeId]).filter((id) => layout.positions[id]);
+  const left = Math.min(...topIds.map((id) => layout.positions[id].x));
+  const right = Math.max(...topIds.map((id) => layout.positions[id].x + CARD_W));
+  const top = Math.min(...topIds.map((id) => layout.positions[id].y));
+  const mid = (left + right) / 2;
+  const span = (right - left) * scale;
+  if (span <= viewport.clientWidth - 24) {
+    view.x = viewport.clientWidth / 2 - mid * scale;
+  } else {
+    view.x = 12 - left * scale;
+  }
+  view.y = 18 - top * scale;
+  applyView();
+  pinnedId = null;
+  paintHot(null);
+  const url = new URL(window.location.href);
+  if (url.searchParams.has("focus")) {
+    url.searchParams.delete("focus");
+    history.replaceState(null, "", url);
+  }
+}
+
 function fitAll() {
   if (!layout) return;
   const scale = Math.min(
@@ -101,11 +139,11 @@ function fitAll() {
     (viewport.clientHeight - 24) / layout.height,
     1,
   );
+  minScale = Math.min(0.18, scale);
   view.scale = clampScale(scale);
   view.x = (viewport.clientWidth - layout.width * view.scale) / 2;
   view.y = (viewport.clientHeight - layout.height * view.scale) / 2;
   applyView();
-  nudgeOffControls();
 }
 
 function connectedIds(id) {
@@ -232,8 +270,10 @@ function drawCards(people) {
     if (person.living) {
       node = document.createElement("div");
       node.className = "card living";
-      node.setAttribute("aria-label", "Living person. Details are private.");
-      node.innerHTML = `<span class="card-name">Living</span>`;
+      const label = livingLabel(person);
+      if (person.shown_name) { node.classList.add("named-living"); node.dataset.named = "1"; }
+      node.setAttribute("aria-label", person.shown_name ? label + ". Living relative; only the name is shown." : "Living person. Details are private.");
+      node.innerHTML = '<span class="card-name">' + escapeHtml(label) + '</span>';
     } else {
       node = document.createElement("a");
       node.className = `card ${sexClass(person)}`;
@@ -345,7 +385,7 @@ function bindPointer() {
         return;
       }
       const living = event.target.closest(".card.living");
-      if (living) showToast("Living people stay private. The box only marks that a relative is there.");
+      if (living) showToast(living.dataset.named ? "Only this living relative's name is shown. Other details stay private." : "Living people stay private. The box only marks that a relative is there.");
     },
     true,
   );
@@ -395,7 +435,7 @@ function bindControls() {
   });
   document.querySelector("#zoom-fit").addEventListener("click", () => fitAll());
   document.querySelector("#zoom-home").addEventListener("click", () => {
-    focusPerson(layout.homeId);
+    showTop();
   });
   document.querySelector("#show-cross").addEventListener("change", (event) => {
     document.body.classList.toggle("hide-cross", !event.target.checked);
@@ -420,11 +460,14 @@ async function main() {
   drawCards(db.people);
   drawChips(db);
   const living = db.people.length - db.named.length;
-  intro.textContent = `${db.named.length} named people, with sources on each fact. ${living} living relatives are grey boxes only. Where records disagree, both versions stay.`;
+  intro.textContent = `${db.named.length} named people, with sources on each fact. ${living} living relatives are grey boxes; for a few of them only the name is shown. Where records disagree, both versions stay.`;
   status.remove();
   const requested = new URLSearchParams(window.location.search).get("focus");
-  const initial = requested && layout.positions[requested] ? requested : layout.homeId;
-  focusPerson(initial, { updateUrl: Boolean(requested) });
+  if (requested && layout.positions[requested]) {
+    focusPerson(requested, { updateUrl: true });
+  } else {
+    showTop();
+  }
   return true;
 }
 

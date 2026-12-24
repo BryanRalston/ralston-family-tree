@@ -12,8 +12,11 @@ import {
   safeHttpUrl,
   sourceLinkText,
   treeHref,
+  livingLabel,
 } from "./format.js";
 import { loadPortraits, portraitFor, portraitTag } from "./portraits.js";
+import { loadPersonExtras, atAGlance, familyCards, personTimeline, personPlaces, branchLinks, relatedToGreats, jumpNav } from "./person-extras.js";
+import { explainTerm } from "./family.js";
 
 const content = document.querySelector("#content");
 const dialog = document.querySelector("#lightbox");
@@ -27,9 +30,9 @@ let photos = [];
 let photoIndex = 0;
 let allPhotos = [];
 
-function sourceItem(source) {
+function sourceItem(source, optional = false) {
   const url = safeHttpUrl(source?.url);
-  const title = escapeHtml(sourceLinkText(source));
+  const title = escapeHtml(sourceLinkText(source)) + (optional && isFamilySearchUrl(url) ? ' <span class="optional-link">(optional; the saved picture above can be viewed without an account)</span>' : "");
   const cls = isFamilySearchUrl(url) ? ` class="fs-link"` : "";
   if (!url) return `<li>${title}</li>`;
   return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"${cls}>${title}</a></li>`;
@@ -49,7 +52,7 @@ function eventBlock(label, event) {
 }
 
 function relativeItem(person) {
-  if (person.living) return `<li><span class="living-pill">Living</span></li>`;
+  if (person.living) return `<li><span class="living-pill">${escapeHtml(livingLabel(person))}</span></li>`;
   const years = lifespan(person);
   return `<li><a href="${personHref(person.id)}">${escapeHtml(person.name)}</a>${
     years ? `<span class="rel-years">${escapeHtml(years)}</span>` : ""
@@ -78,7 +81,8 @@ function factThumbs(fact, person) {
 
 function factItem(fact, person) {
   const confidence = fact.confidence || "UNLABELED";
-  const sources = (fact.sources || []).map(sourceItem).join("");
+  const hasPicture = imagesForFact(fact, person.photos || [], allPhotos).length > 0;
+  const sources = (fact.sources || []).map((source) => sourceItem(source, hasPicture)).join("");
   return `<li class="fact"><span class="badge ${confidenceClass(fact.confidence)}">${escapeHtml(confidence)}</span><p>${escapeHtml(fact.text || "")}</p>${factThumbs(fact, person)}${
     sources ? `<ul class="sources">${sources}</ul>` : ""
   }</li>`;
@@ -94,7 +98,7 @@ function gallery(person) {
       const caption = escapeHtml(photo.caption || "Record image");
       const url = safeHttpUrl(photo.source_url);
       const source = url
-        ? ` <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${isFamilySearchUrl(url) ? "Original at FamilySearch (free account needed to view)" : "Source"}</a>`
+        ? ` <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${isFamilySearchUrl(url) ? "Original at FamilySearch (optional; free account needed)" : "Source"}</a>`
         : "";
       return `<figure class="shot"><button type="button" data-open-photo="${index}"><img src="${escapeHtml(photoSrc(photo.filename))}" alt="${caption}"></button><figcaption>${caption}${source}</figcaption></figure>`;
     })
@@ -115,7 +119,7 @@ function showPhoto(index) {
     dialogSource.hidden = false;
     dialogSource.href = url;
     dialogSource.textContent = isFamilySearchUrl(url)
-      ? "Original at FamilySearch (free account needed to view)"
+      ? "Original at FamilySearch (optional; free account needed)"
       : "Source";
   } else {
     dialogSource.hidden = true;
@@ -127,11 +131,11 @@ function showPhoto(index) {
   if (!dialog.open) dialog.showModal();
 }
 
-function renderLiving() {
+function renderLiving(person) {
   document.title = "Living · Ralston Family Tree";
   content.innerHTML = `<p class="kicker">Private</p>
-    <h1>Living</h1>
-    <p>Details for living people are not published. A grey box in the tree only marks that a relative is there.</p>
+    <h1>${escapeHtml(livingLabel(person))}</h1>
+    <p>${person && person.shown_name ? "This relative is living. Only the name is shown here; other details stay private." : "Details for living people are not published. A grey box in the tree only marks that a relative is there."}</p>
     <p><a href="index.html">Back to Start here</a></p>`;
 }
 
@@ -157,6 +161,7 @@ function namedPhotoCatalog(db) {
 }
 
 let portraits = { people: {} };
+let extras = { learn: null, timeline: null, places: null };
 
 function headerPortrait(person) {
   const pic = portraitFor(portraits, person);
@@ -171,43 +176,47 @@ function headerPortrait(person) {
 }
 
 function renderPerson(person, db) {
-  document.title = `${person.name} · Ralston Family Tree`;
+  document.title = person.name + " · Ralston Family Tree";
   const alts = (person.alt_spellings || []).filter(Boolean);
-  const parents = relatives(person, "parents", db);
-  const spouses = relatives(person, "spouses", db);
-  const children = relatives(person, "children", db);
-  const anyLiving = [...parents, ...spouses, ...children].some((relative) => relative.living);
   const facts = Array.isArray(person.facts) ? person.facts : [];
   allPhotos = namedPhotoCatalog(db);
   const years = lifespan(person);
-  content.innerHTML = `<p class="print-only">Ralston Family Tree</p>
-    <p class="kicker">Person</p>
-    <div class="person-head${portraitFor(portraits, person) ? " has-portrait" : ""}">
-      ${headerPortrait(person)}
-      <div class="person-head-text">
-        <h1>${escapeHtml(person.name)}</h1>
-        ${alts.length ? `<p class="alts">Also recorded as ${alts.map((name) => escapeHtml(name)).join(", ")}</p>` : ""}
-        ${years ? `<p class="lifespan">${escapeHtml(years)}</p>` : ""}
-      </div>
-    </div>
-    <p class="page-actions"><a href="${treeHref(person.id)}">Show in the tree</a> · <a href="sources.html#badges">How to read the badges</a></p>
-    <div class="vitals">${eventBlock("Birth", person.birth)}${eventBlock("Death", person.death)}</div>
-    ${
-      parents.length || spouses.length || children.length
-        ? `<section>
-            ${relativeBlock("Parents", parents)}
-            ${relativeBlock("Spouses", spouses)}
-            ${relativeBlock("Children", children)}
-            ${anyLiving ? `<p class="privacy-note">People marked Living are in the tree so a generation is not dropped. Their names and dates are not published.</p>` : ""}
-          </section>`
-        : `<p class="empty">No parents, spouses, or children are linked in this compilation.</p>`
-    }
-    ${person.short_bio ? `<section><h2>Life</h2><p class="bio">${escapeHtml(person.short_bio)}</p></section>` : ""}
-    <section><h2>Facts</h2>${
-      facts.length ? `<ol class="facts">${facts.map((fact) => factItem(fact, person)).join("")}</ol>` : `<p class="empty">No facts are recorded.</p>`
-    }</section>
-    ${gallery(person)}
-    <p class="site-foot">Conflicts in the records are kept in the notes and the fact list. They are not forced into one story.</p>`;
+  photos = Array.isArray(person.photos) ? person.photos : [];
+  const story = (db.stories || []).find((st) => st.kind === "life" && st.person === person.id);
+  const timelineHtml = personTimeline(person, db, extras);
+  const placesHtml = personPlaces(person, extras);
+  const jumps = [["glance", "At a glance"], ["life", "Life"], ["family", "Family"]];
+  if (timelineHtml) jumps.push(["life-timeline", "Timeline"]);
+  if (placesHtml) jumps.push(["places", "Places"]);
+  jumps.push(["facts", "Facts"]);
+  if (photos.length) jumps.push(["pictures", "Pictures"]);
+  content.innerHTML = '<p class="print-only">Ralston Family Tree</p>' +
+    '<p class="kicker">Person</p>' +
+    '<div class="person-head' + (portraitFor(portraits, person) ? " has-portrait" : "") + '">' +
+      headerPortrait(person) +
+      '<div class="person-head-text">' +
+        "<h1>" + escapeHtml(person.name) + "</h1>" +
+        (alts.length ? '<p class="alts">Also recorded as ' + alts.map((name) => escapeHtml(name)).join(", ") + "</p>" : "") +
+        (years ? '<p class="lifespan">' + escapeHtml(years) + "</p>" : "") +
+      "</div>" +
+    "</div>" +
+    branchLinks(person, extras) +
+    '<p class="page-actions"><a href="' + treeHref(person.id) + '">Show in the tree</a> · <a href="learn.html?b=' + encodeURIComponent(person.id) + '#related">How are they related?</a> · <a href="sources.html#badges">How to read the badges</a> · <a href="suggest.html?person=' + encodeURIComponent(person.id) + '">Suggest something about this person</a></p>' +
+    jumpNav(jumps) +
+    atAGlance(person, db, extras) +
+    '<section id="life"><h2>Life</h2>' +
+      (person.short_bio ? '<p class="bio">' + escapeHtml(person.short_bio) + "</p>" : '<p class="empty">No short life summary is written yet.</p>') +
+      (story ? '<p class="story-link"><a class="button-link" href="stories.html#' + encodeURIComponent(story.id) + '">Read the full life story ›</a></p>' : "") +
+    "</section>" +
+    familyCards(person, db, portraits) +
+    relatedToGreats(person, db) +
+    timelineHtml +
+    placesHtml +
+    '<section id="facts"><h2>Facts and sources</h2>' +
+      (facts.length ? '<ol class="facts">' + facts.map((fact) => factItem(fact, person)).join("") + "</ol>" : '<p class="empty">No facts are recorded.</p>') +
+    '</section>' +
+    '<div id="pictures">' + gallery(person) + "</div>" +
+    '<p class="site-foot">Conflicts in the records are kept in the notes and the fact list. They are not forced into one story.</p>';
 }
 
 function showOnePhoto(photo) {
@@ -220,7 +229,7 @@ function showOnePhoto(photo) {
     dialogSource.hidden = false;
     dialogSource.href = url;
     dialogSource.textContent = isFamilySearchUrl(url)
-      ? "Original at FamilySearch (free account needed to view)"
+      ? "Original at FamilySearch (optional; free account needed)"
       : "Source";
   } else {
     dialogSource.hidden = true;
@@ -232,6 +241,20 @@ function showOnePhoto(photo) {
 }
 
 content.addEventListener("click", (event) => {
+  const term = event.target.closest("[data-term]");
+  if (term) {
+    const box = term.parentElement.querySelector(".term-explain");
+    if (box) { box.remove(); term.setAttribute("aria-expanded", "false"); return; }
+    for (const old of content.querySelectorAll(".term-explain")) old.remove();
+    for (const t of content.querySelectorAll("[data-term]")) t.setAttribute("aria-expanded", "false");
+    const info = explainTerm(term.dataset.term);
+    const note = document.createElement("span");
+    note.className = "term-explain";
+    note.textContent = info ? info.text : "A family relationship word.";
+    term.parentElement.appendChild(note);
+    term.setAttribute("aria-expanded", "true");
+    return;
+  }
   const button = event.target.closest("[data-open-photo]");
   if (!button) return;
   const file = button.dataset.photoFile;
@@ -258,6 +281,7 @@ dialog.addEventListener("keydown", (event) => {
 loadDatabase()
   .then(async (db) => {
     portraits = await loadPortraits();
+    extras = await loadPersonExtras();
     const id = new URLSearchParams(window.location.search).get("id") || "";
     const person = db.byId.get(id);
     if (!person) {
@@ -265,7 +289,7 @@ loadDatabase()
       return;
     }
     if (person.living) {
-      renderLiving();
+      renderLiving(person);
       return;
     }
     renderPerson(person, db);

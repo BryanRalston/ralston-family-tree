@@ -58,17 +58,15 @@ Promise.all([loadDatabase(), loadPortraits()])
     const great = lives.filter((s) => s.group === "great");
     const earlier = lives.filter((s) => s.group !== "great");
     content.innerHTML = '<p class="kicker">Checked against the records</p>' +
-      "<h1>Family stories</h1>" +
-      "<p>Short life stories of the great-grandparents and other ancestors, written only from the records on this site, followed by stories the family has told.</p>" +
+      "<h1>Stories</h1>" +
+      "<p>Short life stories of the great-grandparents and other ancestors, written only from the records on this site.</p>" +
       '<div class="stories-jump">' +
       (great.length ? '<a class="chip-btn" href="#great-grandparents">The four great-grandparents</a>' : "") +
       (earlier.length ? '<a class="chip-btn" href="#earlier-ancestors">Earlier ancestors</a>' : "") +
-      '<a class="chip-btn" href="#family-stories">Stories the family told</a></div>' +
+      (family.length ? '<a class="chip-btn" href="#family-stories">Stories the family told</a>' : '') + '</div>' +
       (great.length ? '<section class="story-group" id="great-grandparents"><h2>The four great-grandparents</h2>' + tocList(great) + great.map((s) => lifeArticle(s, db)).join("") + "</section>" : "") +
       (earlier.length ? '<section class="story-group" id="earlier-ancestors"><h2>Earlier ancestors</h2>' + tocList(earlier) + earlier.map((s) => lifeArticle(s, db)).join("") + "</section>" : "") +
-      '<section class="story-group" id="family-stories"><h2>Stories the family told</h2>' +
-      "<p>These are stories the family has told. Each one was compared with the records in hand. A story can be dear and still be unsupported. That is written down here, not smoothed over.</p>" +
-      tocList(family) + family.map(storyArticle).join("") + "</section>" +
+      (family.length ? '<section class="story-group" id="family-stories"><h2>Stories the family told</h2>' + tocList(family) + family.map(storyArticle).join('') + '</section>' : '') +
       '<p class="site-foot">The same confidence badges are used on person pages. <a href="sources.html#badges">How to read them</a>.</p>';
     const hashId = window.location.hash.replace(/^#/, "");
     if (hashId) document.getElementById(hashId)?.scrollIntoView();

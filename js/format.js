@@ -15,6 +15,8 @@ const MONTHS = [
 
 const CONFIDENCE_CLASS = {
   CONFIRMED: "confirmed",
+  "CONFIRMED-BY-OBITUARY": "confirmed",
+  PROBABLE: "probable",
   "FAMILY-REPORTED": "family",
   "TREE-REPORTED": "tree",
   GUESS: "guess",
@@ -222,6 +224,12 @@ export function imagesForFact(fact, personPhotos, allPhotos) {
   const found = [];
   const seen = new Set();
 
+  // Pictures named on the fact itself (fact.pictures) come first.
+  for (const filename of Array.isArray(fact?.pictures) ? fact.pictures : []) {
+    const photo = catalog.find((item) => item.filename === filename) || photos.find((item) => item.filename === filename);
+    if (photo) addPhoto(found, seen, photo);
+  }
+
   for (const source of sources) {
     for (const photo of catalog) {
       if (urlsReferToSameRecord(source.url, photo.source_url)) addPhoto(found, seen, photo);
@@ -265,4 +273,10 @@ export function unusedPhotos(personPhotos, facts, allPhotos) {
     for (const photo of imagesForFact(fact, personPhotos, allPhotos)) used.add(photo.filename);
   }
   return (personPhotos || []).filter((photo) => photo?.filename && !used.has(photo.filename));
+}
+
+// Living relatives are shown as "Living", except the few whose name alone was approved
+// for the public site (shown_name in people.json). Nothing else about them is shown.
+export function livingLabel(person) {
+  return person && person.living && person.shown_name ? person.shown_name : "Living";
 }

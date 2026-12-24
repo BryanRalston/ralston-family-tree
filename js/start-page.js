@@ -22,6 +22,8 @@ const BRANCHES = [
 
 const LABELS = {
   CONFIRMED: ["Records found", "b-confirmed"],
+  "CONFIRMED-BY-OBITUARY": ["Records found", "b-confirmed"],
+  PROBABLE: ["Probable", "b-tree"],
   "TREE-REPORTED": ["From online trees", "b-tree"],
   "FAMILY-REPORTED": ["Family memory", "b-family"],
   GUESS: ["Best guess", "b-guess"],
@@ -75,7 +77,7 @@ function overallBadge(person) {
   const facts = person.facts || [];
   const kinds = new Set(facts.map((f) => f.confidence));
   let key = null;
-  for (const k of ["CONFIRMED", "FAMILY-REPORTED", "TREE-REPORTED", "GUESS"]) {
+  for (const k of ["CONFIRMED", "CONFIRMED-BY-OBITUARY", "PROBABLE", "FAMILY-REPORTED", "TREE-REPORTED", "GUESS"]) {
     if (kinds.has(k)) { key = k; break; }
   }
   if (!key) return "";
@@ -138,7 +140,7 @@ function personCard(person, { selected = false, canOpen = true } = {}) {
   const sexClass = person.sex === "M" ? "m" : person.sex === "F" ? "f" : "u";
   let openButton = "";
   if (!parents.length) openButton = `<p class="end">Parents not found yet</p>`;
-  else if (canOpen) openButton = `<button type="button" class="open" data-open="${escapeHtml(person.id)}" aria-expanded="${selected}">${selected ? "Hide their parents ↑" : "See their parents ↓"}</button>`;
+  else if (canOpen) openButton = `<button type="button" class="open" data-open="${escapeHtml(person.id)}" aria-expanded="${selected}">${selected ? "Hide their parents ↓" : "See their parents ↑"}</button>`;
   const pic = portraitFor(portraits, person);
   const head = `<div class="card-head"><h3>${escapeHtml(person.name)}</h3>${overallBadge(person)}</div>
     ${years ? `<p class="years">${escapeHtml(years)}</p>` : ""}
@@ -194,16 +196,30 @@ function readPath() {
 function renderBranch({ branch, opened }) {
   const root = db.byId.get(branch.id);
   $("branch-title").textContent = `The ${branch.family} branch`;
-  const rows = [`<li class="gen"><p class="gen-label">${generationName(0)} of the Ralston kids</p>
-    <div class="row one">${personCard(root, { canOpen: false })}</div></li>`];
+  let link = document.getElementById("branch-overview");
+  if (!link) {
+    link = document.createElement("p");
+    link.id = "branch-overview";
+    link.className = "branch-overview";
+    $("branch-help").after(link);
+  }
+  link.innerHTML = `<a href="branches.html?b=${encodeURIComponent(branch.family.toLowerCase())}">Read the overview of the ${escapeHtml(branch.family)} branch ›</a>`;
+  // Oldest known ancestors at the top, then down generation by generation to the
+  // great-grandparent at the bottom. `opened` lists the chain from the
+  // great-grandparent back to the person whose parents are shown highest.
+  const rows = [];
   opened.forEach((id, index) => {
     const person = db.byId.get(id);
     const parents = namedParents(person);
     if (!parents.length) return;
-    rows.push(`<li class="gen"><p class="gen-label">Parents of ${escapeHtml(person.name)} <span class="gen-sub">· ${generationName(index + 1)}</span></p>
-      <div class="row${parents.length === 1 ? " one" : ""}">${parents.map((p) => personCard(p, { selected: opened.includes(p.id) })).join("")}</div></li>`);
+    rows.push({ step: index + 1, child: person, parents });
   });
-  $("ladder").innerHTML = rows.join("");
+  rows.reverse();
+  const html = rows.map(({ step, child, parents }) => `<li class="gen"><p class="gen-label">Parents of ${escapeHtml(child.name)} <span class="gen-sub">· ${generationName(step)}</span></p>
+      <div class="row${parents.length === 1 ? " one" : ""}">${parents.map((p) => personCard(p, { selected: opened.includes(p.id) })).join("")}</div></li>`);
+  html.push(`<li class="gen"><p class="gen-label">${generationName(0)} of the Ralston kids</p>
+    <div class="row one">${personCard(root, { canOpen: false })}</div></li>`);
+  $("ladder").innerHTML = html.join("");
 }
 
 function route() {
@@ -242,7 +258,7 @@ window.addEventListener("hashchange", () => {
   route();
   if (scrollTarget === "last") {
     const rows = document.querySelectorAll("#ladder .gen");
-    rows[rows.length - 1]?.scrollIntoView({ behavior: "smooth", block: "start" });
+    rows[0]?.scrollIntoView({ behavior: "smooth", block: "start" });
   } else if (scrollTarget !== "keep") {
     window.scrollTo(0, 0);
   }

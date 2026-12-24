@@ -78,6 +78,17 @@ function render() {
   fitView();
   drawPins();
   bindMap();
+  openFromHash();
+}
+
+// v4: links such as map.html#place=alexandria open that place.
+function openFromHash() {
+  const m = /^#place=(.+)$/.exec(location.hash || "");
+  if (!m) return;
+  const id = decodeURIComponent(m[1]);
+  if (!places.some((p) => p.id === id)) return;
+  showPlace(id);
+  document.querySelector("#map-detail").scrollIntoView({ block: "nearest" });
 }
 
 function box() { return document.querySelector("#map-box"); }
@@ -284,6 +295,8 @@ function bindMap() {
   });
   window.addEventListener("resize", () => fitView());
 }
+
+window.addEventListener("hashchange", () => { if (places.length) openFromHash(); });
 
 Promise.all([loadDatabase(), loadPlaces()])
   .then(([database, data]) => { db = database; places = data; render(); })
