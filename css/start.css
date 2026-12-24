@@ -232,3 +232,43 @@ dialog.lightbox::backdrop { background: rgba(22, 16, 12, 0.78); }
 }
 .lightbox-caption { margin: 0.7rem 0.2rem 0; font-size: 0.95rem; }
 .lightbox a { color: #f0d7a4; }
+
+/* Photos on the people (Dec 2026 preview) */
+.portrait {
+  display: block; padding: 0; flex: none; overflow: hidden;
+  border: 2px solid #fff; outline: 1px solid var(--rule); border-radius: 50%;
+  background: #efe6d6; cursor: zoom-in; box-shadow: 0 2px 6px rgba(70, 48, 20, 0.12);
+}
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.portrait.kind-record img { object-fit: cover; filter: saturate(0.85); }
+.portrait-md { width: 4.4rem; height: 4.4rem; }
+.portrait-lg { width: 4.8rem; height: 4.8rem; }
+.portrait-sm { width: 3rem; height: 3rem; }
+span.portrait { cursor: default; }
+.card-top { display: flex; gap: 0.85rem; align-items: flex-start; }
+.card-top .portrait { margin-top: 0.15rem; }
+.card-top-text { flex: 1; min-width: 0; }
+.portrait-tag {
+  display: inline-block; margin-top: 0.3rem; padding: 0.02rem 0.45rem;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;
+  color: var(--soft); background: #f1eadc; border-radius: 999px;
+}
+.portrait-tag.is-record { color: #6b5a3e; background: #f3ead6; }
+
+.branch-card.has-pic { flex-direction: row; align-items: flex-start; gap: 1rem; }
+.branch-card .branch-text { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; min-width: 0; }
+.branch-card .branch-pic { flex: none; }
+
+/* Explore cards: timeline, map, stories, chart */
+.explore { margin: 1.8rem 0 0.4rem; }
+.explore h2 { font-family: "Literata", Georgia, serif; font-size: 1.35rem; margin: 0 0 0.7rem; }
+.explore-grid { display: grid; gap: 0.7rem; grid-template-columns: 1fr 1fr; }
+.explore-card {
+  display: flex; flex-direction: column; gap: 0.15rem; padding: 0.85rem 0.9rem;
+  background: var(--card); border: 1px solid var(--rule); border-radius: 0.9rem;
+  color: var(--ink); text-decoration: none; min-height: 6.2rem;
+}
+.explore-card:hover, .explore-card:focus-visible { border-color: var(--accent); }
+.explore-card .icon { font-size: 1.5rem; line-height: 1; }
+.explore-card .title { font-weight: 700; font-size: 1.08rem; color: var(--accent); }
+.explore-card .desc { font-size: 0.92rem; color: var(--soft); line-height: 1.35; }
