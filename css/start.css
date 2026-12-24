@@ -272,3 +272,5 @@ span.portrait { cursor: default; }
 .explore-card .icon { font-size: 1.5rem; line-height: 1; }
 .explore-card .title { font-weight: 700; font-size: 1.08rem; color: var(--accent); }
 .explore-card .desc { font-size: 0.92rem; color: var(--soft); line-height: 1.35; }
+.branch-overview { margin: 0.2rem 0 0.8rem; }
+.branch-overview a { font-weight: 600; }
