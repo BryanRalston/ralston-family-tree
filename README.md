@@ -8,7 +8,7 @@ The public site is [bryanralston.github.io/ralston-family-tree](https://bryanral
 
 - **Tree** is the home page. Drag to pan, pinch or scroll to zoom, and click a name.
 - **People** is an A–Z index of everyone who has a page.
-- **Stories** holds four family stories that were checked against the records.
+- **Stories** holds short life stories written from the records.
 - **Sources** explains the confidence badges and why disagreements are left in view.
 
 ## Run it locally

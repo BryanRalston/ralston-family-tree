@@ -18,16 +18,16 @@
     </a>
     <nav class="site-nav" aria-label="Primary">
       <a href="index.html">Start here</a>
-      <a href="chart.html">Big chart</a>
+      <a href="branches.html">Branches</a>
       <a href="people.html">People</a>
       <a href="timeline.html">Timeline</a>
       <a href="map.html">Map</a>
       <a href="stories.html">Stories</a>
-      <a href="sources.html" aria-current="page">Sources</a>
+      <a href="learn.html">Learn</a>
     </nav>
     <div class="search">
-      <label class="sr-only" for="site-search">Search named people</label>
-      <input id="site-search" type="search" placeholder="Search by name" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <label class="sr-only" for="site-search">Search people, places and stories</label>
+      <input id="site-search" type="search" placeholder="Search people, places, stories" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
       <ul id="search-list" class="search-list" role="listbox" hidden></ul>
     </div>
   </header>
@@ -37,9 +37,11 @@
     <p>This is a public reading copy of a family research file: the Ralston line and the families joined to it by marriage, among them Barrett, McAuliffe, Gusack, Schaefer, Sagadin, Emerson, Haberle, and Tackman. It is not a claim that every link is proved. Each fact carries the kind of evidence behind it, and a link when one exists.</p>
 
     <h2 id="badges">Confidence badges</h2>
-    <p>Every fact, and each checked family story, has one label. The color is a cue. The word is the thing that matters.</p>
+    <p>Every fact has one label. The color is a cue. The word is the thing that matters.</p>
     <ul class="badge-key">
       <li><span class="badge confirmed">CONFIRMED</span> A record, index, photograph, obituary, or a published county history or directory that was actually read.</li>
+      <li><span class="badge confirmed">CONFIRMED-BY-OBITUARY</span> A newspaper obituary that was actually read. Shown separately since the 24 December 2026 research round.</li>
+      <li><span class="badge probable">PROBABLE</span> Likely, from the evidence read, but not proved by a record.</li>
       <li><span class="badge family">FAMILY-REPORTED</span> Something the family has said. It may be true and still lack a record.</li>
       <li><span class="badge tree">TREE-REPORTED</span> A compiled page such as a FamilySearch user tree, WikiTree, or Find a Grave text that is not backed here by a photograph or certificate.</li>
       <li><span class="badge guess">GUESS</span> An inference, a possible match, or an identification that has not been verified.</li>
@@ -70,8 +72,8 @@
     <h2 id="tree">How the tree is drawn</h2>
     <p>Spouses sit side by side. Children sit under the line that runs down from the earliest Ralstons when that is the line they were born on. When someone marries in from another family, their parents may sit in that other family, with a dashed line back to them. You can hide those dashed lines with “Parent links across families.” Drag to move, and pinch or scroll to zoom. Home returns to Emery and Eileen’s generation.</p>
 
-    <h2 id="stories">Family stories</h2>
-    <p>Four stories the family has told — a link to Ralph Waldo Emerson, American Indian ancestry on the Ralston side, a New York shoe store, and a farm — are written up on the <a href="stories.html">Stories</a> page with the same badges. A checked story can still come out unsupported.</p>
+    <h2 id="stories">Stories</h2>
+    <p>The <a href="stories.html">Stories</a> page holds short life stories of the great-grandparents and other ancestors, written only from the records on this site.</p>
 
     <h2 id="updating">Updating the record</h2>
     <p>The pages read <code>data/people.json</code> and <code>data/stories.json</code> when they load. Photographs live in <code>photos/</code> and are named from each person’s record. Replace those files and reload. No rebuild step is required. The shape of the files is described in <code>data/README.md</code>.</p>

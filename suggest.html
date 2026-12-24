@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="Suggest information, a correction, or research about someone in the Ralston family tree.">
+  <title>Suggest information · Ralston Family Tree</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="page-doc" data-page="suggest">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-title">Ralston Family Tree</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Start here</a>
+      <a href="branches.html">Branches</a>
+      <a href="people.html">People</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="map.html">Map</a>
+      <a href="stories.html">Stories</a>
+      <a href="learn.html">Learn</a>
+    </nav>
+    <div class="search">
+      <label class="sr-only" for="site-search">Search people, places and stories</label>
+      <input id="site-search" type="search" placeholder="Search people, places, stories" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <ul id="search-list" class="search-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+  <main class="sheet" id="content">
+    <p class="kicker">Help grow the family tree</p>
+    <h1>Suggest information</h1>
+    <p class="lede">Know something about a relative, have a photo or record, spotted a mistake, or want someone researched? Tell us here. Nothing you write appears on the site by itself; every suggestion is checked first.</p>
+
+    <form id="suggest-form" class="suggest-form" novalidate autocomplete="off">
+      <!-- Field names match the columns of the private requests sheet. "Submitted", "Status" and "Notes" are filled in when a request arrives. -->
+      <div class="field">
+        <label for="sg-person">Which relative is this about?</label>
+        <input id="sg-person" name="Relative the request is about" type="text" list="sg-people" placeholder="Start typing a name, or write a new one">
+        <datalist id="sg-people"></datalist>
+        <p class="field-hint" id="sg-person-link" hidden></p>
+      </div>
+
+      <fieldset class="field">
+        <legend>Is this person living?</legend>
+        <label class="choice"><input type="radio" name="Is this person living?" value="No" checked> No, they have passed away</label>
+        <label class="choice"><input type="radio" name="Is this person living?" value="Yes"> Yes, they are living</label>
+        <label class="choice"><input type="radio" name="Is this person living?" value="Not sure"> Not sure</label>
+      </fieldset>
+
+      <div id="sg-living-note" class="living-note" hidden>
+        <p><strong>For living relatives, only the name and relationship are added.</strong> Please don't share dates, places, photos or other details about someone who is living.</p>
+      </div>
+
+      <fieldset class="field" id="sg-type-box">
+        <legend>What kind of suggestion is this?</legend>
+        <label class="choice"><input type="radio" name="Request type" value="Add information" checked> Add information</label>
+        <label class="choice"><input type="radio" name="Request type" value="Request research"> Request research</label>
+        <label class="choice"><input type="radio" name="Request type" value="Correction"> Correction</label>
+      </fieldset>
+
+      <div class="field" id="sg-details-box">
+        <label for="sg-details">The information, question or correction</label>
+        <textarea id="sg-details" name="Information or question (deceased relatives only)" rows="6" placeholder="For example: dates, places, a story, where a record might be found, or what seems wrong."></textarea>
+      </div>
+
+      <div class="field" id="sg-relation-box" hidden>
+        <label for="sg-relation">How is this living person related to the family?</label>
+        <input id="sg-relation" name="Living person's relationship (living relatives only)" type="text" placeholder="For example: daughter of …, or brother of …">
+      </div>
+
+      <div class="field">
+        <label for="sg-from">Your name <span class="optional">(optional)</span></label>
+        <input id="sg-from" name="Your name (optional)" type="text">
+      </div>
+      <div class="field">
+        <label for="sg-from-relation">How are you related? <span class="optional">(optional)</span></label>
+        <input id="sg-from-relation" name="How you're related (optional)" type="text" placeholder="For example: granddaughter of …">
+      </div>
+
+      <!-- Hidden trap for spam bots. People never see it; if it is filled in, nothing is sent. -->
+      <div class="sg-trap" aria-hidden="true">
+        <label for="sg-website">Website</label>
+        <input id="sg-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <p class="send-note">Your suggestion is sent to the family's private list of requests, where it is checked before anything is added.</p>
+      <button type="submit" class="button-primary" id="sg-submit">Send suggestion</button>
+      <p class="submit-note" id="sg-result" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <noscript><p class="load-error">This page needs JavaScript to show the list of relatives. The site does not use tracking.</p></noscript>
+  <script type="module" src="js/suggest-page.js"></script>
+  <script type="module" src="js/search.js"></script>
+</body>
+</html>
