@@ -1,5 +1,6 @@
 import { loadDatabase } from "./data.js";
 import { escapeHtml, lifespan, personHref } from "./format.js";
+import { loadPortraits, portraitFor } from "./portraits.js";
 import { crossLinkPath, layoutForest, CARD_W, CARD_H } from "./layout.js";
 
 const ANCHORS = [
@@ -33,6 +34,7 @@ let suppressClick = false;
 let pinnedId = null;
 let layout = null;
 let byId = null;
+let portraits = { people: {} };
 
 function applyView() {
   world.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
@@ -236,9 +238,17 @@ function drawCards(people) {
       node = document.createElement("a");
       node.className = `card ${sexClass(person)}`;
       node.href = personHref(person.id);
-      node.innerHTML = `<span class="card-name">${escapeHtml(person.name)}</span>${
+      const pic = portraitFor(portraits, person);
+      const text = `<span class="card-name">${escapeHtml(person.name)}</span>${
         years ? `<span class="card-years">${escapeHtml(years)}</span>` : ""
       }`;
+      if (pic) {
+        node.classList.add("has-pic");
+        if (pic.kind === "record") node.classList.add("pic-record");
+        node.innerHTML = `<img class="card-pic" src="${escapeHtml(pic.thumb)}" alt="" loading="lazy" decoding="async" width="320" height="320"><span class="card-text">${text}</span>`;
+      } else {
+        node.innerHTML = text;
+      }
     }
     node.dataset.id = person.id;
     node.style.left = `${position.x}px`;
@@ -401,6 +411,7 @@ async function main() {
   bindPointer();
   bindControls();
   const db = await loadDatabase();
+  portraits = await loadPortraits();
   byId = db.byId;
   layout = layoutForest(db.people);
   world.style.width = `${layout.width}px`;

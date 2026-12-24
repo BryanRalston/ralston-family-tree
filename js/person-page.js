@@ -13,6 +13,7 @@ import {
   sourceLinkText,
   treeHref,
 } from "./format.js";
+import { loadPortraits, portraitFor, portraitTag } from "./portraits.js";
 
 const content = document.querySelector("#content");
 const dialog = document.querySelector("#lightbox");
@@ -155,6 +156,20 @@ function namedPhotoCatalog(db) {
   return list;
 }
 
+let portraits = { people: {} };
+
+function headerPortrait(person) {
+  const pic = portraitFor(portraits, person);
+  if (!pic) return "";
+  const index = (person.photos || []).findIndex((item) => item.filename === pic.file);
+  if (index < 0) return "";
+  const alt = `${pic.label || "Picture"} for ${person.name}`;
+  return `<figure class="person-portrait">
+      <button type="button" data-open-photo="${index}" aria-label="Enlarge: ${escapeHtml(alt)}"><img src="${escapeHtml(pic.thumb)}" alt="${escapeHtml(alt)}" width="320" height="320"></button>
+      <figcaption>${portraitTag(pic)}<span class="person-portrait-hint">Tap to enlarge</span></figcaption>
+    </figure>`;
+}
+
 function renderPerson(person, db) {
   document.title = `${person.name} · Ralston Family Tree`;
   const alts = (person.alt_spellings || []).filter(Boolean);
@@ -167,9 +182,14 @@ function renderPerson(person, db) {
   const years = lifespan(person);
   content.innerHTML = `<p class="print-only">Ralston Family Tree</p>
     <p class="kicker">Person</p>
-    <h1>${escapeHtml(person.name)}</h1>
-    ${alts.length ? `<p class="alts">Also recorded as ${alts.map((name) => escapeHtml(name)).join(", ")}</p>` : ""}
-    ${years ? `<p class="lifespan">${escapeHtml(years)}</p>` : ""}
+    <div class="person-head${portraitFor(portraits, person) ? " has-portrait" : ""}">
+      ${headerPortrait(person)}
+      <div class="person-head-text">
+        <h1>${escapeHtml(person.name)}</h1>
+        ${alts.length ? `<p class="alts">Also recorded as ${alts.map((name) => escapeHtml(name)).join(", ")}</p>` : ""}
+        ${years ? `<p class="lifespan">${escapeHtml(years)}</p>` : ""}
+      </div>
+    </div>
     <p class="page-actions"><a href="${treeHref(person.id)}">Show in the tree</a> · <a href="sources.html#badges">How to read the badges</a></p>
     <div class="vitals">${eventBlock("Birth", person.birth)}${eventBlock("Death", person.death)}</div>
     ${
@@ -236,7 +256,8 @@ dialog.addEventListener("keydown", (event) => {
 });
 
 loadDatabase()
-  .then((db) => {
+  .then(async (db) => {
+    portraits = await loadPortraits();
     const id = new URLSearchParams(window.location.search).get("id") || "";
     const person = db.byId.get(id);
     if (!person) {

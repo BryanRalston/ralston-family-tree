@@ -9,6 +9,7 @@ import {
   sourceLinkText,
   unusedPhotos,
 } from "./format.js";
+import { loadPortraits, portraitFor, portraitHtml, portraitTag } from "./portraits.js";
 
 // The four branches start at the Ralston kids' great-grandparents on their dad's side.
 // Only deceased, named people are used; living relatives are never shown here.
@@ -28,6 +29,7 @@ const LABELS = {
 
 const $ = (id) => document.getElementById(id);
 let db = null;
+let portraits = { people: {} };
 
 function allNamedPhotos() {
   const list = [];
@@ -137,10 +139,15 @@ function personCard(person, { selected = false, canOpen = true } = {}) {
   let openButton = "";
   if (!parents.length) openButton = `<p class="end">Parents not found yet</p>`;
   else if (canOpen) openButton = `<button type="button" class="open" data-open="${escapeHtml(person.id)}" aria-expanded="${selected}">${selected ? "Hide their parents ↑" : "See their parents ↓"}</button>`;
-  return `<article class="card ${sexClass}${selected ? " is-selected" : ""}">
-    <div class="card-head"><h3>${escapeHtml(person.name)}</h3>${overallBadge(person)}</div>
+  const pic = portraitFor(portraits, person);
+  const head = `<div class="card-head"><h3>${escapeHtml(person.name)}</h3>${overallBadge(person)}</div>
     ${years ? `<p class="years">${escapeHtml(years)}</p>` : ""}
-    ${place ? `<p class="place">${placeLabel}${escapeHtml(place)}</p>` : ""}
+    ${place ? `<p class="place">${placeLabel}${escapeHtml(place)}</p>` : ""}`;
+  const top = pic
+    ? `<div class="card-top">${portraitHtml(pic, person, { size: "md" })}<div class="card-top-text">${head}${portraitTag(pic)}</div></div>`
+    : head;
+  return `<article class="card ${sexClass}${selected ? " is-selected" : ""}">
+    ${top}
     ${oneLine(person) ? `<p class="story">${escapeHtml(oneLine(person))}</p>` : ""}
     ${openButton}
     ${sourcesPanel(person)}
@@ -156,12 +163,14 @@ function renderHome() {
   $("branches").innerHTML = BRANCHES.map((b) => {
     const p = db.byId.get(b.id);
     if (!p || p.living) return "";
-    return `<a class="branch-card" href="#${encodeURIComponent(b.id)}" data-branch>
-      <span class="family">The ${escapeHtml(b.family)} branch</span>
+    const pic = portraitFor(portraits, p);
+    return `<a class="branch-card${pic ? " has-pic" : ""}" href="#${encodeURIComponent(b.id)}" data-branch>
+      ${pic ? `<span class="branch-pic">${portraitHtml(pic, p, { size: "lg", clickable: false })}</span>` : ""}
+      <span class="branch-text"><span class="family">The ${escapeHtml(b.family)} branch</span>
       <span class="who">${escapeHtml(p.name)}</span>
       <span class="years">${escapeHtml(lifespan(p))}</span>
       <span class="blurb">Families: ${escapeHtml(b.blurb)}</span>
-      <span class="go">Explore ›</span>
+      <span class="go">Explore ›</span></span>
     </a>`;
   }).join("");
 }
@@ -246,6 +255,30 @@ const lightboxCaption = document.querySelector("#lightbox-caption");
 const lightboxSource = document.querySelector("#lightbox-source");
 
 document.addEventListener("click", (event) => {
+  const picButton = event.target.closest("[data-portrait-file]");
+  if (picButton && db && lightbox) {
+    const person = db.byId.get(picButton.dataset.portraitPerson);
+    const entry = portraitFor(portraits, person);
+    const photo = (person?.photos || []).find((item) => item.filename === picButton.dataset.portraitFile);
+    if (!entry || !photo) return;
+    const caption = photo.caption || entry.label || "Saved picture";
+    lightboxImage.src = photoSrc(photo.filename);
+    lightboxImage.alt = caption;
+    lightboxCaption.textContent = `${entry.label}: ${caption}`;
+    const url = safeHttpUrl(photo.source_url);
+    if (url) {
+      lightboxSource.hidden = false;
+      lightboxSource.href = url;
+      lightboxSource.textContent = /familysearch\.org/i.test(url)
+        ? "Original at FamilySearch (free account needed to view)"
+        : "Original source";
+    } else {
+      lightboxSource.hidden = true;
+      lightboxSource.removeAttribute("href");
+    }
+    if (!lightbox.open) lightbox.showModal();
+    return;
+  }
   const button = event.target.closest("[data-open-photo]");
   if (!button || !db || !lightbox) return;
   const person = db.byId.get(button.dataset.openPhoto);
@@ -274,8 +307,9 @@ document.addEventListener("click", (event) => {
 document.querySelector("#lightbox-close")?.addEventListener("click", () => lightbox.close());
 
 loadDatabase()
-  .then((database) => {
+  .then(async (database) => {
     db = database;
+    portraits = await loadPortraits();
     renderHome();
     route();
   })
