@@ -30,6 +30,19 @@ REQUIRED = [
     "data/people.json",
     "data/stories.json",
     "data/README.md",
+    # Added with the photos, timeline, map and life stories update.
+    "timeline.html",
+    "map.html",
+    "js/portraits.js",
+    "js/timeline-page.js",
+    "js/map-page.js",
+    "js/stories-page.js",
+    "js/people-page.js",
+    "data/portraits.json",
+    "data/timeline.json",
+    "data/places.json",
+    "img/basemap.svg",
+    "photos/thumbs",
     ".nojekyll",
     ".github/workflows/pages.yml",
 ]
@@ -46,10 +59,152 @@ def fail(message):
     return 1
 
 
+BRANCH_NAMES = {"Ralston", "Barrett", "Gusack", "Schaefer"}
+EVENT_KINDS = {"birth", "marriage", "death", "move"}
+PLACE_KINDS = {"birth", "marriage", "death", "burial"}
+PORTRAIT_KINDS = {"portrait", "headstone", "memorial", "keepsake", "record"}
+
+
+def is_named(by_id, pid):
+    person = by_id.get(pid)
+    return bool(person) and person.get("living") is False
+
+
+def check_new_features(by_id, living, named, seen_photos):
+    """Checks for the photos, timeline, map and life stories update."""
+    errors = 0
+
+    # Photos on the people: one chosen picture per person, from that person's own saved photos.
+    portraits = json.loads((ROOT / "data/portraits.json").read_text(encoding="utf-8"))
+    people_portraits = portraits.get("people") or {}
+    thumbs_used = set()
+    for pid, entry in people_portraits.items():
+        if not is_named(by_id, pid):
+            errors += fail(f"portrait for {pid}, which is not a named (deceased) person")
+            continue
+        own = {photo.get("filename") for photo in by_id[pid].get("photos") or []}
+        if entry.get("file") not in own:
+            errors += fail(f"portrait {entry.get('file')} is not one of {pid}'s saved photos")
+        if entry.get("kind") not in PORTRAIT_KINDS:
+            errors += fail(f"portrait for {pid} has unknown kind {entry.get('kind')!r}")
+        thumb = entry.get("thumb") or ""
+        if not thumb.startswith("photos/thumbs/") or not (ROOT / thumb).is_file():
+            errors += fail(f"missing thumbnail {thumb!r} for {pid}")
+        else:
+            thumbs_used.add(Path(thumb).name)
+    thumb_dir = ROOT / "photos/thumbs"
+    if thumb_dir.is_dir():
+        extra = {path.name for path in thumb_dir.iterdir() if path.is_file()} - thumbs_used
+        if extra:
+            errors += fail(f"thumbnails not used by portraits.json: {sorted(extra)}")
+    print(f"portraits: {len(people_portraits)} people with a picture")
+
+    # Timeline: every entry names only deceased people and carries a year.
+    timeline = json.loads((ROOT / "data/timeline.json").read_text(encoding="utf-8"))
+    entries = timeline.get("entries") or []
+    for entry in entries:
+        label = entry.get("text") or entry.get("id")
+        if entry.get("kind") not in EVENT_KINDS:
+            errors += fail(f"timeline entry {label!r} has kind {entry.get('kind')!r}")
+        if not isinstance(entry.get("year"), int):
+            errors += fail(f"timeline entry {label!r} has no year")
+        if entry.get("confidence") not in CONFIDENCE | {None}:
+            errors += fail(f"timeline entry {label!r} has confidence {entry.get('confidence')!r}")
+        ids = entry.get("people") or []
+        if not ids:
+            errors += fail(f"timeline entry {label!r} names nobody")
+        for pid in ids:
+            if not is_named(by_id, pid):
+                errors += fail(f"timeline entry {label!r} names {pid}, which is not a named (deceased) person")
+        for branch in entry.get("branches") or []:
+            if branch not in BRANCH_NAMES:
+                errors += fail(f"timeline entry {label!r} has unknown branch {branch!r}")
+    for marker in timeline.get("world") or []:
+        if not isinstance(marker.get("year"), int) or not marker.get("text"):
+            errors += fail(f"world marker {marker!r} is incomplete")
+    print(f"timeline: {len(entries)} family events, {len(timeline.get('world') or [])} history markers")
+
+    # Map: every place has coordinates, and every event names a deceased person.
+    places = json.loads((ROOT / "data/places.json").read_text(encoding="utf-8"))
+    place_list = places.get("places") or []
+    event_count = 0
+    for place in place_list:
+        name = place.get("name")
+        lon, lat = place.get("lon"), place.get("lat")
+        if not isinstance(lon, (int, float)) or not isinstance(lat, (int, float)):
+            errors += fail(f"place {name!r} has no coordinates")
+        elif not (-100 <= lon <= 26 and 23 <= lat <= 61):
+            errors += fail(f"place {name!r} is outside the map")
+        for event in place.get("events") or []:
+            event_count += 1
+            if event.get("kind") not in PLACE_KINDS:
+                errors += fail(f"place {name!r} has event kind {event.get('kind')!r}")
+            if not is_named(by_id, event.get("person")):
+                errors += fail(f"place {name!r} names {event.get('person')}, which is not a named (deceased) person")
+            for branch in event.get("branches") or []:
+                if branch not in BRANCH_NAMES:
+                    errors += fail(f"place {name!r} has unknown branch {branch!r}")
+    basemap = ROOT / "img/basemap.svg"
+    if basemap.is_file() and "<svg" not in basemap.read_text(encoding="utf-8")[:2000]:
+        errors += fail("img/basemap.svg is not an SVG")
+    print(f"map: {len(place_list)} places, {event_count} events")
+
+    # Stories: life stories belong to deceased people; the four family stories stay.
+    stories = json.loads((ROOT / "data/stories.json").read_text(encoding="utf-8"))
+    life = [story for story in stories if story.get("kind") == "life"]
+    family = [story for story in stories if story.get("kind") != "life"]
+    if len(family) < 4:
+        errors += fail(f"expected the 4 family stories, found {len(family)}")
+    for story in life:
+        if not is_named(by_id, story.get("person")):
+            errors += fail(f"life story {story.get('id')} is about {story.get('person')}, which is not a named (deceased) person")
+        if not story.get("paragraphs"):
+            errors += fail(f"life story {story.get('id')} has no paragraphs")
+        if story.get("confidence") not in CONFIDENCE:
+            errors += fail(f"life story {story.get('id')} has confidence {story.get('confidence')!r}")
+        if story.get("group") not in {"great", "earlier"}:
+            errors += fail(f"life story {story.get('id')} has group {story.get('group')!r}")
+    print(f"stories: {len(life)} life stories, {len(family)} family stories")
+
+    # New pages link the new scripts, and the navigation reaches Timeline and Map.
+    for page, script in (("timeline.html", "js/timeline-page.js"), ("map.html", "js/map-page.js")):
+        path = ROOT / page
+        if path.is_file() and script not in path.read_text(encoding="utf-8"):
+            errors += fail(f"{page} does not load {script}")
+    for page in ("chart.html", "people.html", "person.html", "stories.html", "sources.html", "timeline.html", "map.html"):
+        text = (ROOT / page).read_text(encoding="utf-8")
+        if 'href="timeline.html"' not in text or 'href="map.html"' not in text:
+            errors += fail(f"{page} navigation is missing Timeline or Map")
+    index = (ROOT / "index.html").read_text(encoding="utf-8")
+    if 'href="timeline.html"' not in index or 'href="map.html"' not in index:
+        errors += fail("index.html does not link Timeline and Map")
+
+    # Privacy: no living id, no private file name, and no outside map service or API key.
+    living_ids = {person["id"] for person in living}
+    texts = []
+    for pattern in ("*.html", "js/*.js", "data/*.json", "css/*.css"):
+        for path in ROOT.glob(pattern):
+            texts.append((path, path.read_text(encoding="utf-8")))
+    for path, text in texts:
+        if "PRIVATE" in text or "newborn" in text.lower():
+            errors += fail(f"{path.relative_to(ROOT)} mentions a private photo")
+        for lid in living_ids:
+            if re.search(r"" + re.escape(lid) + r"", text):
+                errors += fail(f"{path.relative_to(ROOT)} mentions living id {lid}")
+                break
+    for path in list((ROOT / "photos").iterdir()) + list(thumb_dir.iterdir() if thumb_dir.is_dir() else []):
+        if "PRIVATE" in path.name.upper():
+            errors += fail(f"private file {path.name} is in the site photos")
+    for path, text in texts:
+        if path.suffix in {".html", ".js"} and re.search(r"tile\.openstreetmap|api\.mapbox|maps\.googleapis|api[_-]?key", text, re.I):
+            errors += fail(f"{path.relative_to(ROOT)} uses an outside map service or key")
+    return errors
+
+
 def main():
     errors = 0
     for relative in REQUIRED:
-        if not (ROOT / relative).is_file():
+        if not (ROOT / relative).exists():
             errors += fail(f"missing {relative}")
 
     people = json.loads((ROOT / "data/people.json").read_text(encoding="utf-8"))
@@ -153,6 +308,8 @@ def main():
         text = page.read_text(encoding="utf-8")
         if re.search(r"living-\d", text):
             errors += fail(f"{page.relative_to(ROOT)} contains a living id")
+
+    errors += check_new_features(by_id, living, named, seen_photos)
 
     layout = subprocess.run(
         ["node", "--input-type=module"],
