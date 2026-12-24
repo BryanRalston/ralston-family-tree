@@ -20,6 +20,8 @@
       <a href="index.html">Start here</a>
       <a href="chart.html">Big chart</a>
       <a href="people.html" aria-current="page">People</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="map.html">Map</a>
       <a href="stories.html">Stories</a>
       <a href="sources.html">Sources</a>
     </nav>
@@ -30,6 +32,14 @@
     </div>
   </header>
   <main class="sheet" id="content"><p>Opening the index…</p></main>
+  <dialog class="lightbox" id="lightbox" aria-label="Saved picture">
+    <div class="lightbox-bar">
+      <button type="button" id="lightbox-close">Close</button>
+    </div>
+    <img id="lightbox-img" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <p><a id="lightbox-source" href="" target="_blank" rel="noopener noreferrer">Original source</a></p>
+  </dialog>
   <noscript><p class="load-error">The index reads the family record with JavaScript. The site does not use tracking.</p></noscript>
   <script type="module" src="js/people-page.js"></script>
   <script type="module" src="js/search.js"></script>
