@@ -1,0 +1,267 @@
+{
+ "kinds": {
+  "portrait": "Portrait",
+  "headstone": "Headstone photo",
+  "memorial": "Memorial statue",
+  "keepsake": "Ham-radio card",
+  "record": "Record image"
+ },
+ "people": {
+  "john-j-ralston-sr": {
+   "file": "2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Maag/Ralston headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: MAAG — Arthur F., 1921–2000, and Betty Barrett (no dates on the stone in 2013); RALSTON — John J., 1930–1996, and Mary Barrett, 1931–2009.",
+   "source_url": "https://images.findagrave.com/photos/2013/42/105076835_136070356513.jpg"
+  },
+  "mary-bernadette-barrett-ralston": {
+   "file": "2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Maag/Ralston headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: MAAG — Arthur F., 1921–2000, and Betty Barrett (no dates on the stone in 2013); RALSTON — John J., 1930–1996, and Mary Barrett, 1931–2009.",
+   "source_url": "https://images.findagrave.com/photos/2013/42/105076835_136070356513.jpg"
+  },
+  "emery-ellsworth-ralston": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "eileen-m-mcauliffe-ralston": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "jefferson-l-ralston": {
+   "file": "1936_obituary_jefferson-lee-ralston_republican-oakland-md_findagrave-148103670.png",
+   "thumb": "photos/thumbs/1936_obituary_jefferson-lee-ralston_republican-oakland-md_findagrave-148103670.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "Find a Grave memorial page for Jefferson Lee Ralston (memorial 148103670), displaying an obituary clipping from The Republican, Oakland, Maryland, 24 December 1936, page 5.",
+   "source_url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
+  },
+  "thomas-jefferson-ralston": {
+   "file": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
+   "thumb": "photos/thumbs/1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+  },
+  "samuel-ralston": {
+   "file": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
+   "thumb": "photos/thumbs/1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+  },
+  "eliza-hook-ralston": {
+   "file": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
+   "thumb": "photos/thumbs/1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+  },
+  "michael-joseph-barrett": {
+   "file": "2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Barrett headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: Michael J., 1898–1984; Margaret M., 1901–1997; William J., 1927–2009; Betty Gillum (no dates on the stone in 2013).",
+   "source_url": "https://images.findagrave.com/photos/2013/32/104528586_135983400827.jpg"
+  },
+  "margaret-mary-murphy-barrett": {
+   "file": "2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Barrett headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: Michael J., 1898–1984; Margaret M., 1901–1997; William J., 1927–2009; Betty Gillum (no dates on the stone in 2013).",
+   "source_url": "https://images.findagrave.com/photos/2013/32/104528586_135983400827.jpg"
+  },
+  "betty-barrett-maag": {
+   "file": "2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Maag/Ralston headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: MAAG — Arthur F., 1921–2000, and Betty Barrett (no dates on the stone in 2013); RALSTON — John J., 1930–1996, and Mary Barrett, 1931–2009.",
+   "source_url": "https://images.findagrave.com/photos/2013/42/105076835_136070356513.jpg"
+  },
+  "arthur-f-maag": {
+   "file": "2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Maag/Ralston headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: MAAG — Arthur F., 1921–2000, and Betty Barrett (no dates on the stone in 2013); RALSTON — John J., 1930–1996, and Mary Barrett, 1931–2009.",
+   "source_url": "https://images.findagrave.com/photos/2013/42/105076835_136070356513.jpg"
+  },
+  "william-j-barrett": {
+   "file": "2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Barrett headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: Michael J., 1898–1984; Margaret M., 1901–1997; William J., 1927–2009; Betty Gillum (no dates on the stone in 2013).",
+   "source_url": "https://images.findagrave.com/photos/2013/32/104528586_135983400827.jpg"
+  },
+  "betty-gillum-barrett": {
+   "file": "2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "thumb": "photos/thumbs/2013_barrett_shared-headstone_st-marys-alexandria.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Shared Barrett headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: Michael J., 1898–1984; Margaret M., 1901–1997; William J., 1927–2009; Betty Gillum (no dates on the stone in 2013).",
+   "source_url": "https://images.findagrave.com/photos/2013/32/104528586_135983400827.jpg"
+  },
+  "tobias-a-barrett": {
+   "file": "1893_marriage_tobias-barrett_mary-costello_boston_familysearch-index.png",
+   "thumb": "photos/thumbs/1893_marriage_tobias-barrett_mary-costello_boston_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 10 September 1893 Boston marriage of Tobias Barrett and Mary Costello.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FH6P-FJS"
+  },
+  "james-j-barrett": {
+   "file": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
+   "thumb": "photos/thumbs/1896_birth_james-j-barrett_ma-town-records_familysearch.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+  },
+  "mary-costello-barrett": {
+   "file": "1893_marriage_tobias-barrett_mary-costello_boston_familysearch-index.png",
+   "thumb": "photos/thumbs/1893_marriage_tobias-barrett_mary-costello_boston_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 10 September 1893 Boston marriage of Tobias Barrett and Mary Costello.",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:FH6P-FJS"
+  },
+  "john-f-mcauliffe": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "sophia-haberle-mcauliffe": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "catherine-mcauliffe": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "agnes-m-mcauliffe": {
+   "file": "2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "thumb": "photos/thumbs/2021_mcauliffe-ralston_monument_st-john-cemetery-queens.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "McAuliffe family monument at Saint John Cemetery, Middle Village, Queens, New York (plot 3.H.69), including Eileen M. Ralston on the base and Emery Ralston on the main panel. Photo added by Inis Fada, 26 August 2021.",
+   "source_url": "https://images.findagrave.com/photos/2021/238/167349944_a9f852e0-e2e9-459d-85ac-e532a725192d.jpeg"
+  },
+  "joseph-a-haberle": {
+   "file": "2017_joseph-a-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "thumb": "photos/thumbs/2017_joseph-a-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “JOSEPH A. HABERLE / NOV. 11, 1825 / MAR. 18, 1908.”",
+   "source_url": "https://images.findagrave.com/photos/2017/226/132751188_1502816736.jpg"
+  },
+  "cynthia-gast-haberle": {
+   "file": "2017_cynthia-gast-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "thumb": "photos/thumbs/2017_cynthia-gast-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “CYNTHIA GAST. HABERLE / FEB. 4, 1824, / APR. 11, 1908.” The stone uses the maiden name Gast.",
+   "source_url": "https://images.findagrave.com/photos/2017/226/132751207_1502816845.jpg"
+  },
+  "cynthia-e-haberle": {
+   "file": "2014_cynthia-e-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "thumb": "photos/thumbs/2014_cynthia-e-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “CYNTHIA E. HABERLE / OCT. 3, 1859 / JUNE 23, 1882.”",
+   "source_url": "https://images.findagrave.com/photos/2014/205/132751236_1406297896.jpg"
+  },
+  "james-andrew-gusack": {
+   "file": "2024_james-andrew-gusack_obituary-portrait_trahan-funeral-chapel.jpg",
+   "thumb": "photos/thumbs/2024_james-andrew-gusack_obituary-portrait_trahan-funeral-chapel.jpg",
+   "kind": "portrait",
+   "label": "Portrait",
+   "caption": "Late-life portrait of James Andrew Gusack, from his Trahan Funeral Chapel obituary (Bay City, Michigan).",
+   "source_url": "https://www.trahanfc.com/obituaries/James-A-Gusack?obId=31203282"
+  },
+  "lila-l-schaefer-gusack": {
+   "file": "2015_lila-l-schaefer-gusack_headstone_st-patrick-cemetery-bay-city.jpg",
+   "thumb": "photos/thumbs/2015_lila-l-schaefer-gusack_headstone_st-patrick-cemetery-bay-city.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Gusack family headstone at Saint Patrick Cemetery, Bay City, Michigan, photographed 1 October 2015. Inscription includes “PRAY THE ROSARY / GO TO CONFESSION,” Lila L. (Schaefer), 1 Feb 1934–25 Jul 1998, and James Andrew, 7 Feb 1931 (death date not yet carved in 2015).",
+   "source_url": "https://images.findagrave.com/photos/2015/273/153108539_1443727300.jpg"
+  },
+  "andrew-adam-gusack": {
+   "file": "2017_andrew-gusack_headstone_holy-cross-cemetery-grand-rapids.jpg",
+   "thumb": "photos/thumbs/2017_andrew-gusack_headstone_holy-cross-cemetery-grand-rapids.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Flat marker at Holy Cross Cemetery, Grand Rapids, Michigan: “ANDREW A. GUSACK / 1906 — 2002.” Photo added by Robert Worden, 5 October 2017.",
+   "source_url": "https://images.findagrave.com/photos/2017/277/127821969_1507243637.jpg"
+  },
+  "george-sagadin": {
+   "file": "2013_george-sagadin_headstone_st-leos-cemetery-pound-wi.jpg",
+   "thumb": "photos/thumbs/2013_george-sagadin_headstone_st-leos-cemetery-pound-wi.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Joint stone at Saint Leo’s Cemetery, Pound, Wisconsin: “SAGADIN / GEORGE 1884 — 1961 / MARY 1887 — 1964.” The Mary on this stone is his second wife, not Mary Nemeth.",
+   "source_url": "https://images.findagrave.com/photos/2013/256/104319630_137917711302.jpg"
+  },
+  "mary-nemeth-sagadin": {
+   "file": "1905_marriage_george-sagadin_mary-nemeth_milwaukee_familysearch-index.png",
+   "thumb": "photos/thumbs/1905_marriage_george-sagadin_mary-nemeth_milwaukee_familysearch-index.jpg",
+   "kind": "record",
+   "label": "Record image",
+   "caption": "FamilySearch index screenshot of the 2 December 1905 Milwaukee marriage of George Sagadin and Mary Nemeth (indexed also as Nemed).",
+   "source_url": "https://www.familysearch.org/ark:/61903/1:1:XZQJ-1SY"
+  },
+  "mary-kmetec-sagadin": {
+   "file": "2013_george-sagadin_headstone_st-leos-cemetery-pound-wi.jpg",
+   "thumb": "photos/thumbs/2013_george-sagadin_headstone_st-leos-cemetery-pound-wi.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Joint stone at Saint Leo’s Cemetery, Pound, Wisconsin: “SAGADIN / GEORGE 1884 — 1961 / MARY 1887 — 1964.” The Mary on this stone is his second wife, not Mary Nemeth.",
+   "source_url": "https://images.findagrave.com/photos/2013/256/104319630_137917711302.jpg"
+  },
+  "rudolph-rautenberg-tackman": {
+   "file": "2013_rudolph-rautenberg-tackman_headstone_green-ridge-cemetery-bay-city.jpg",
+   "thumb": "photos/thumbs/2013_rudolph-rautenberg-tackman_headstone_green-ridge-cemetery-bay-city.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Flat marker at Green Ridge Cemetery, Bay City, Michigan: “RUDOLPH TACKMAN / 1880 † 1953.” Photo taken 12 November 2011 (added by Ed Chilton, 2013).",
+   "source_url": "https://images.findagrave.com/photos/2013/98/79124295_136557758437.jpg"
+  },
+  "flora-carrier-tackman": {
+   "file": "2016_flora-carrier-tackman_headstone_st-patrick-cemetery-bay-city.jpg",
+   "thumb": "photos/thumbs/2016_flora-carrier-tackman_headstone_st-patrick-cemetery-bay-city.jpg",
+   "kind": "headstone",
+   "label": "Headstone photo",
+   "caption": "Headstone at Saint Patrick Cemetery, Bay City, Michigan: “† MOTHER † / FLORA TACKMAN / 1885 — 1940.”",
+   "source_url": "https://images.findagrave.com/photos/2016/297/79123924_1477353858.jpg"
+  }
+ }
+}

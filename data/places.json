@@ -1,0 +1,1716 @@
+{
+ "note": "Places from data/people.json. Coordinates from OpenStreetMap Nominatim (Dec 2026) or placed by hand; approximate pins are marked.",
+ "places": [
+  {
+   "id": "accident-md",
+   "name": "Accident, Maryland",
+   "lat": 39.62895,
+   "lon": -79.32084,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "thomas-jefferson-ralston",
+     "kind": "marriage",
+     "text": "Married 25 December 1868",
+     "confidence": "TREE-REPORTED",
+     "detail": "Accident, Maryland"
+    },
+    {
+     "person": "anna-elizabeth-kahl",
+     "kind": "marriage",
+     "text": "Married 25 December 1868",
+     "confidence": "TREE-REPORTED",
+     "detail": "Accident, Maryland"
+    }
+   ]
+  },
+  {
+   "id": "alexandria",
+   "name": "Alexandria, Virginia",
+   "lat": 38.80511,
+   "lon": -77.04702,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Barrett",
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "mary-bernadette-barrett-ralston",
+     "kind": "death",
+     "text": "Died 2009",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia (funeral-home stub); also listed with Arlington, Virginia"
+    },
+    {
+     "person": "michael-joseph-barrett",
+     "kind": "death",
+     "text": "Died 1984",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia"
+    },
+    {
+     "person": "margaret-mary-murphy-barrett",
+     "kind": "death",
+     "text": "Died 1997",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia (last residence ZIP 22314-4939)"
+    },
+    {
+     "person": "betty-barrett-maag",
+     "kind": "death",
+     "text": "Died 2017",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia area (funeral at St. Mary’s Church)"
+    },
+    {
+     "person": "william-j-barrett",
+     "kind": "death",
+     "text": "Died 2009",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia"
+    },
+    {
+     "person": "john-j-ralston-sr",
+     "kind": "marriage",
+     "text": "Married 24 November 1956",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia"
+    },
+    {
+     "person": "mary-bernadette-barrett-ralston",
+     "kind": "marriage",
+     "text": "Married 24 November 1956",
+     "confidence": "CONFIRMED",
+     "detail": "Alexandria, Virginia"
+    }
+   ]
+  },
+  {
+   "id": "appenrod",
+   "name": "Appenrod, Hessen, Germany",
+   "lat": 50.74595,
+   "lon": 9.04504,
+   "approx": true,
+   "approx_note": "Tree-reported birthplace.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "anna-elizabeth-kahl",
+     "kind": "birth",
+     "text": "Born 1845",
+     "confidence": "TREE-REPORTED",
+     "detail": "Appenrod, Maulbach, Alsfeld, Hessen, Germany (tree); 1900 census: February 1846, Germany"
+    }
+   ]
+  },
+  {
+   "id": "arlington-va",
+   "name": "Arlington, Virginia",
+   "lat": 38.87693,
+   "lon": -77.08931,
+   "approx": true,
+   "approx_note": "County-level place; pin is the county centre.",
+   "branches": [
+    "Ralston",
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "john-joseph-ralston-jr",
+     "kind": "death",
+     "text": "Died 2024",
+     "confidence": "CONFIRMED",
+     "detail": "Arlington, Virginia (of Arlington; died of complications of pancreatic cancer)"
+    }
+   ]
+  },
+  {
+   "id": "augusta-county",
+   "name": "Augusta County, Virginia",
+   "lat": 38.17938,
+   "lon": -79.15258,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "samuel-ralston-elder",
+     "kind": "marriage",
+     "text": "Married 10 September 1811",
+     "confidence": "TREE-REPORTED",
+     "detail": "Augusta County, Virginia"
+    },
+    {
+     "person": "ann-curry-ralston",
+     "kind": "marriage",
+     "text": "Married 10 September 1811",
+     "confidence": "TREE-REPORTED",
+     "detail": "Augusta County, Virginia"
+    }
+   ]
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "lat": 47.59397,
+   "lon": 14.12456,
+   "approx": true,
+   "approx_note": "Country only, as the borders were then; pin is the centre of modern Austria.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "luna-guszak",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Austria"
+    },
+    {
+     "person": "george-sagadin",
+     "kind": "birth",
+     "text": "Born 1884",
+     "confidence": "CONFIRMED",
+     "detail": "Austria (1905 marriage); later census: Yugoslavia"
+    },
+    {
+     "person": "mary-nemeth-sagadin",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Austria (1905 marriage); later census Yugoslavia"
+    }
+   ]
+  },
+  {
+   "id": "bay-city",
+   "name": "Bay City, Michigan",
+   "lat": 43.59621,
+   "lon": -83.88817,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "ursula-catherine-schaefer-reou",
+     "kind": "birth",
+     "text": "Born 1939",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan"
+    },
+    {
+     "person": "michael-schaefer-sr",
+     "kind": "death",
+     "text": "Died 1951",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan"
+    },
+    {
+     "person": "rudolph-rautenberg-tackman",
+     "kind": "death",
+     "text": "Died 1953",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan (Find a Grave; year 1953 confirmed from the stone)"
+    },
+    {
+     "person": "flora-carrier-tackman",
+     "kind": "death",
+     "text": "Died 1940",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan (Find a Grave; year 1940 confirmed from the stone)"
+    },
+    {
+     "person": "rudolph-rautenberg-tackman",
+     "kind": "marriage",
+     "text": "Married 26 March 1902",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan"
+    },
+    {
+     "person": "flora-carrier-tackman",
+     "kind": "marriage",
+     "text": "Married 26 March 1902",
+     "confidence": "CONFIRMED",
+     "detail": "Bay City, Michigan"
+    }
+   ]
+  },
+  {
+   "id": "bay-county",
+   "name": "Bay County, Michigan",
+   "lat": 43.69576,
+   "lon": -83.94027,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "ursula-catherine-schaefer-reou",
+     "kind": "death",
+     "text": "Died 1999",
+     "confidence": "CONFIRMED",
+     "detail": "Bay County, Michigan"
+    }
+   ]
+  },
+  {
+   "id": "boston",
+   "name": "Boston, Massachusetts",
+   "lat": 42.35883,
+   "lon": -71.05783,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "michael-joseph-barrett",
+     "kind": "birth",
+     "text": "Born 1898",
+     "confidence": "CONFIRMED",
+     "detail": "Boston (East Boston), Suffolk County, Massachusetts"
+    },
+    {
+     "person": "mary-barrett-1895",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "probably Boston, Massachusetts"
+    },
+    {
+     "person": "mary-barrett-1895",
+     "kind": "death",
+     "text": "Died 1895",
+     "confidence": "CONFIRMED",
+     "detail": "Boston, Massachusetts"
+    },
+    {
+     "person": "james-j-barrett",
+     "kind": "birth",
+     "text": "Born 1896",
+     "confidence": "CONFIRMED",
+     "detail": "Boston (East Boston), Suffolk County, Massachusetts"
+    },
+    {
+     "person": "mary-costello-barrett",
+     "kind": "death",
+     "text": "Died 1900",
+     "confidence": "CONFIRMED",
+     "detail": "Boston, Massachusetts; burial Malden"
+    },
+    {
+     "person": "mary-a-doherty-barrett",
+     "kind": "death",
+     "text": "Died 1925",
+     "confidence": "CONFIRMED",
+     "detail": "Boston, Massachusetts"
+    },
+    {
+     "person": "tobias-a-barrett",
+     "kind": "marriage",
+     "text": "Married 10 September 1893",
+     "confidence": "CONFIRMED",
+     "detail": "Boston, Massachusetts"
+    },
+    {
+     "person": "mary-costello-barrett",
+     "kind": "marriage",
+     "text": "Married 10 September 1893",
+     "confidence": "CONFIRMED",
+     "detail": "Boston, Massachusetts"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn",
+   "name": "Brooklyn, New York",
+   "lat": 40.6526,
+   "lon": -73.94972,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "john-j-ralston-sr",
+     "kind": "birth",
+     "text": "Born 1930",
+     "confidence": "CONFIRMED",
+     "detail": "Brooklyn, New York"
+    },
+    {
+     "person": "emery-ellsworth-ralston",
+     "kind": "death",
+     "text": "Died 1973",
+     "confidence": "CONFIRMED",
+     "detail": "Brooklyn, New York (last residence ZIP 11209, Bay Ridge)"
+    },
+    {
+     "person": "john-f-mcauliffe",
+     "kind": "death",
+     "text": "Died 1931",
+     "confidence": "CONFIRMED",
+     "detail": "Brooklyn, New York (monument; tree: 4 May 1931)"
+    },
+    {
+     "person": "sophia-haberle-mcauliffe",
+     "kind": "death",
+     "text": "Died 1942",
+     "confidence": "CONFIRMED",
+     "detail": "Brooklyn, New York"
+    },
+    {
+     "person": "agnes-m-mcauliffe",
+     "kind": "death",
+     "text": "Died 1942",
+     "confidence": "CONFIRMED",
+     "detail": "Brooklyn, New York"
+    }
+   ]
+  },
+  {
+   "id": "cambridge-ma",
+   "name": "Cambridge, Massachusetts",
+   "lat": 42.36563,
+   "lon": -71.104,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "margaret-mary-murphy-barrett",
+     "kind": "birth",
+     "text": "Born 1901",
+     "confidence": "CONFIRMED",
+     "detail": "Cambridge, Middlesex County, Massachusetts"
+    },
+    {
+     "person": "william-f-murphy",
+     "kind": "marriage",
+     "text": "Married 1 June 1897",
+     "confidence": "CONFIRMED",
+     "detail": "Cambridge, Massachusetts"
+    },
+    {
+     "person": "elizabeth-a-rourke-murphy",
+     "kind": "marriage",
+     "text": "Married 1 June 1897",
+     "confidence": "CONFIRMED",
+     "detail": "Cambridge, Massachusetts"
+    }
+   ]
+  },
+  {
+   "id": "castleisland",
+   "name": "Castleisland, County Kerry, Ireland",
+   "lat": 52.23117,
+   "lon": -9.46367,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "john-mcauliffe-ireland",
+     "kind": "marriage",
+     "text": "Married 14 February 1843",
+     "confidence": "TREE-REPORTED",
+     "detail": "Castleisland, County Kerry, Ireland"
+    },
+    {
+     "person": "catherine-clifford-mcauliffe",
+     "kind": "marriage",
+     "text": "Married 14 February 1843",
+     "confidence": "TREE-REPORTED",
+     "detail": "Castleisland, County Kerry, Ireland"
+    }
+   ]
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago, Cook County, Illinois",
+   "lat": 41.87556,
+   "lon": -87.62442,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "james-andrew-gusack",
+     "kind": "birth",
+     "text": "Born 1931",
+     "confidence": "CONFIRMED",
+     "detail": "Chicago (Cicero), Cook County, Illinois"
+    },
+    {
+     "person": "andrew-adam-gusack",
+     "kind": "birth",
+     "text": "Born 1906",
+     "confidence": "CONFIRMED",
+     "detail": "Chicago, Cook County, Illinois"
+    },
+    {
+     "person": "george-sagadin",
+     "kind": "marriage",
+     "text": "Married 31 October 1922",
+     "confidence": "CONFIRMED",
+     "detail": "Chicago, Illinois"
+    },
+    {
+     "person": "mary-kmetec-sagadin",
+     "kind": "marriage",
+     "text": "Married 31 October 1922",
+     "confidence": "CONFIRMED",
+     "detail": "Chicago, Illinois"
+    }
+   ]
+  },
+  {
+   "id": "cook-county",
+   "name": "Cook County, Illinois",
+   "lat": 41.81974,
+   "lon": -87.75652,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "andrew-adam-gusack",
+     "kind": "marriage",
+     "text": "Married 21 September 1929",
+     "confidence": "CONFIRMED",
+     "detail": "Cook County, Illinois"
+    },
+    {
+     "person": "marie-cecile-sagadin-gusack",
+     "kind": "marriage",
+     "text": "Married 21 September 1929",
+     "confidence": "CONFIRMED",
+     "detail": "Cook County, Illinois"
+    }
+   ]
+  },
+  {
+   "id": "waterford",
+   "name": "County Waterford, Ireland",
+   "lat": 52.15091,
+   "lon": -7.6578,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "tobias-a-barrett",
+     "kind": "birth",
+     "text": "Born 1867",
+     "confidence": "CONFIRMED",
+     "detail": "County Waterford, Ireland"
+    }
+   ]
+  },
+  {
+   "id": "deer-park-md",
+   "name": "Deer Park, Garrett County, Maryland",
+   "lat": 39.42396,
+   "lon": -79.32576,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "thomas-jefferson-ralston",
+     "kind": "death",
+     "text": "Died 1899",
+     "confidence": "TREE-REPORTED",
+     "detail": "Deer Park, Garrett County, Maryland"
+    },
+    {
+     "person": "jefferson-l-ralston",
+     "kind": "burial",
+     "text": "Burial place reported",
+     "confidence": "TREE-REPORTED",
+     "detail": ""
+    },
+    {
+     "person": "anna-elizabeth-kahl",
+     "kind": "burial",
+     "text": "Burial place reported",
+     "confidence": "TREE-REPORTED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "detroit",
+   "name": "Detroit, Michigan",
+   "lat": 42.33155,
+   "lon": -83.04664,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "michael-schaefer-sr",
+     "kind": "birth",
+     "text": "Born 1859",
+     "confidence": "CONFIRMED",
+     "detail": "Detroit, Michigan (death index); 1900 census: February 1859, Michigan, parents born Germany"
+    }
+   ]
+  },
+  {
+   "id": "douglas-wv",
+   "name": "Douglas, West Virginia",
+   "lat": 39.12715,
+   "lon": -79.52062,
+   "approx": true,
+   "approx_note": "The record says “Douglas, West Virginia”; placed at Douglas in Tucker County.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "emery-ellsworth-ralston",
+     "kind": "birth",
+     "text": "Born 1901",
+     "confidence": "CONFIRMED",
+     "detail": "Douglas, West Virginia"
+    },
+    {
+     "person": "beulah-virginia-ralston-yourison",
+     "kind": "birth",
+     "text": "Born 1899",
+     "confidence": "CONFIRMED",
+     "detail": "Douglas, West Virginia"
+    }
+   ]
+  },
+  {
+   "id": "essexville",
+   "name": "Essexville, Michigan",
+   "lat": 43.6153,
+   "lon": -83.84192,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "lila-l-schaefer-gusack",
+     "kind": "birth",
+     "text": "Born 1934",
+     "confidence": "CONFIRMED",
+     "detail": "Essexville, Michigan"
+    },
+    {
+     "person": "flora-carrier-tackman",
+     "kind": "birth",
+     "text": "Born 1885",
+     "confidence": "CONFIRMED",
+     "detail": "Essexville, Michigan (marriage); Find a Grave also gives 2 March 1885, Bay City"
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "lat": 51.16382,
+   "lon": 10.44783,
+   "approx": true,
+   "approx_note": "Country only; pin is the country centre.",
+   "branches": [
+    "Ralston",
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "joseph-a-haberle",
+     "kind": "birth",
+     "text": "Born 1825",
+     "confidence": "CONFIRMED",
+     "detail": "Germany"
+    },
+    {
+     "person": "cynthia-gast-haberle",
+     "kind": "birth",
+     "text": "Born 1824",
+     "confidence": "CONFIRMED",
+     "detail": "Germany (per Sophia’s death certificate)"
+    },
+    {
+     "person": "rudolph-rautenberg-tackman",
+     "kind": "birth",
+     "text": "Born 1880",
+     "confidence": "CONFIRMED",
+     "detail": "Germany (1902 marriage and 1910 census); Find a Grave has said New York County, 27 May 1880 — a conflict left standing"
+    },
+    {
+     "person": "louise-rautenberg-tackman",
+     "kind": "birth",
+     "text": "Born 1853",
+     "confidence": "GUESS",
+     "detail": "Germany"
+    },
+    {
+     "person": "john-j-tackmann",
+     "kind": "birth",
+     "text": "Born 1839",
+     "confidence": "CONFIRMED",
+     "detail": "Germany"
+    }
+   ]
+  },
+  {
+   "id": "grand-rapids-twp",
+   "name": "Grand Rapids Township, Kent County, Michigan",
+   "lat": 42.98403,
+   "lon": -85.57083,
+   "approx": true,
+   "approx_note": "Township; pin is the township centre.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "marie-cecile-sagadin-gusack",
+     "kind": "death",
+     "text": "Died 1990",
+     "confidence": "TREE-REPORTED",
+     "detail": "Grand Rapids Township, Kent County, Michigan"
+    }
+   ]
+  },
+  {
+   "id": "grand-rapids",
+   "name": "Grand Rapids, Kent County, Michigan",
+   "lat": 42.96324,
+   "lon": -85.66786,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "andrew-adam-gusack",
+     "kind": "death",
+     "text": "Died 2002",
+     "confidence": "CONFIRMED",
+     "detail": "Grand Rapids, Kent County, Michigan"
+    }
+   ]
+  },
+  {
+   "id": "grandville-cem",
+   "name": "Grandville Cemetery, Grandville, Michigan",
+   "lat": 42.90451,
+   "lon": -85.75168,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "marie-cecile-sagadin-gusack",
+     "kind": "burial",
+     "text": "Burial place reported",
+     "confidence": "TREE-REPORTED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "green-ridge-bay-city",
+   "name": "Green Ridge Cemetery, Bay City, Michigan",
+   "lat": 43.58793,
+   "lon": -83.86481,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "rudolph-rautenberg-tackman",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "holy-cross-gr",
+   "name": "Holy Cross Cemetery, Grand Rapids, Michigan",
+   "lat": 42.99592,
+   "lon": -85.7155,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "andrew-adam-gusack",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "illinois",
+   "name": "Illinois",
+   "lat": 40.07966,
+   "lon": -89.43373,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "eileen-m-mcauliffe-ralston",
+     "kind": "birth",
+     "text": "Born 1896",
+     "confidence": "CONFIRMED",
+     "detail": "Illinois"
+    }
+   ]
+  },
+  {
+   "id": "indiana",
+   "name": "Indiana",
+   "lat": 40.32701,
+   "lon": -86.17469,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "john-f-mcauliffe",
+     "kind": "birth",
+     "text": "Born 1859",
+     "confidence": "CONFIRMED",
+     "detail": "Indiana (1910 census); tree: December 1858, Valparaiso, Porter County, Indiana"
+    },
+    {
+     "person": "sophia-haberle-mcauliffe",
+     "kind": "birth",
+     "text": "Born 1864",
+     "confidence": "CONFIRMED",
+     "detail": "Indiana"
+    },
+    {
+     "person": "catherine-mcauliffe",
+     "kind": "birth",
+     "text": "Born 1882",
+     "confidence": "CONFIRMED",
+     "detail": "Indiana"
+    }
+   ]
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "lat": 52.8652,
+   "lon": -7.97946,
+   "approx": true,
+   "approx_note": "Country only; pin is the country centre.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "mary-costello-barrett",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Ireland"
+    },
+    {
+     "person": "mary-a-doherty-barrett",
+     "kind": "birth",
+     "text": "Born 1869",
+     "confidence": "CONFIRMED",
+     "detail": "Ireland"
+    },
+    {
+     "person": "elizabeth-a-rourke-murphy",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Ireland"
+    }
+   ]
+  },
+  {
+   "id": "johnstown",
+   "name": "Johnstown, Pennsylvania",
+   "lat": 40.32674,
+   "lon": -78.92197,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "anna-elizabeth-kahl",
+     "kind": "death",
+     "text": "Died 1934",
+     "confidence": "TREE-REPORTED",
+     "detail": "Johnstown, Pennsylvania; buried Deer Park (tree)"
+    }
+   ]
+  },
+  {
+   "id": "malden",
+   "name": "Malden, Massachusetts (burial)",
+   "lat": 42.42685,
+   "lon": -71.06837,
+   "approx": true,
+   "approx_note": "Town only; pin is the town centre.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "mary-costello-barrett",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "marinette-county",
+   "name": "Marinette County, Wisconsin",
+   "lat": 45.3835,
+   "lon": -88.04096,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "george-sagadin",
+     "kind": "death",
+     "text": "Died 1961",
+     "confidence": "CONFIRMED",
+     "detail": "Marinette County, Wisconsin (Wisconsin death index and burial at Saint Leo’s, Pound); an earlier Illinois death index was not discarded and may be a different event, a filing, or a conflict"
+    }
+   ]
+  },
+  {
+   "id": "massachusetts",
+   "name": "Massachusetts",
+   "lat": 42.37888,
+   "lon": -72.03237,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "tobias-a-barrett",
+     "kind": "death",
+     "text": "Died 1927",
+     "confidence": "CONFIRMED",
+     "detail": "Massachusetts (East Boston court; exact place of death not on the index)"
+    }
+   ]
+  },
+  {
+   "id": "medford",
+   "name": "Medford, Massachusetts",
+   "lat": 42.41843,
+   "lon": -71.10616,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "betty-barrett-maag",
+     "kind": "birth",
+     "text": "Born 1924",
+     "confidence": "CONFIRMED",
+     "detail": "Medford, Massachusetts"
+    },
+    {
+     "person": "michael-joseph-barrett",
+     "kind": "marriage",
+     "text": "Married 1 October 1923",
+     "confidence": "CONFIRMED",
+     "detail": "Medford, Massachusetts"
+    },
+    {
+     "person": "margaret-mary-murphy-barrett",
+     "kind": "marriage",
+     "text": "Married 1 October 1923",
+     "confidence": "CONFIRMED",
+     "detail": "Medford, Massachusetts"
+    }
+   ]
+  },
+  {
+   "id": "meyersdale",
+   "name": "Meyersdale, Pennsylvania",
+   "lat": 39.81369,
+   "lon": -79.02475,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "george-robert-ralston",
+     "kind": "birth",
+     "text": "Born 1874",
+     "confidence": "CONFIRMED",
+     "detail": "Meyersdale, Pennsylvania"
+    }
+   ]
+  },
+  {
+   "id": "michigan",
+   "name": "Michigan",
+   "lat": 43.6212,
+   "lon": -84.68243,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "joseph-j-schaefer",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Michigan (census)"
+    }
+   ]
+  },
+  {
+   "id": "milwaukee",
+   "name": "Milwaukee, Wisconsin",
+   "lat": 43.03865,
+   "lon": -87.90908,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "george-sagadin",
+     "kind": "marriage",
+     "text": "Married 2 December 1905",
+     "confidence": "CONFIRMED",
+     "detail": "Milwaukee, Wisconsin"
+    },
+    {
+     "person": "mary-nemeth-sagadin",
+     "kind": "marriage",
+     "text": "Married 2 December 1905",
+     "confidence": "CONFIRMED",
+     "detail": "Milwaukee, Wisconsin"
+    }
+   ]
+  },
+  {
+   "id": "mountain-lake-park",
+   "name": "Mountain Lake Park, Maryland",
+   "lat": 39.39847,
+   "lon": -79.38231,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "blanche-alice-ralston",
+     "kind": "birth",
+     "text": "Born 1878",
+     "confidence": "CONFIRMED",
+     "detail": "Mountain Lake Park, Maryland"
+    }
+   ]
+  },
+  {
+   "id": "new-york-state",
+   "name": "New York (state)",
+   "lat": 42.95,
+   "lon": -75.5,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "eileen-m-mcauliffe-ralston",
+     "kind": "death",
+     "text": "Died 1987",
+     "confidence": "CONFIRMED",
+     "detail": "New York (buried Saint John Cemetery, Queens)"
+    },
+    {
+     "person": "agnes-m-mcauliffe",
+     "kind": "birth",
+     "text": "Born 1901",
+     "confidence": "CONFIRMED",
+     "detail": "New York"
+    }
+   ]
+  },
+  {
+   "id": "newburg-wv",
+   "name": "Newburg, Preston County, West Virginia",
+   "lat": 39.38866,
+   "lon": -79.85304,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "mitchell-emerson",
+     "kind": "death",
+     "text": "Died 1909",
+     "confidence": "CONFIRMED",
+     "detail": "Newburg, Preston County, West Virginia"
+    },
+    {
+     "person": "cora-emerson-ralston",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "ohio-county-wv",
+   "name": "Ohio County, West Virginia",
+   "lat": 40.09848,
+   "lon": -80.61095,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "beulah-virginia-ralston-yourison",
+     "kind": "marriage",
+     "text": "Married 1926",
+     "confidence": "CONFIRMED",
+     "detail": "Ohio County, West Virginia"
+    },
+    {
+     "person": "frank-b-yourison",
+     "kind": "marriage",
+     "text": "Married 1926",
+     "confidence": "CONFIRMED",
+     "detail": "Ohio County, West Virginia"
+    }
+   ]
+  },
+  {
+   "id": "pendleton-county",
+   "name": "Pendleton County, Virginia (now West Virginia)",
+   "lat": 38.68618,
+   "lon": -79.34101,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "thomas-jefferson-ralston",
+     "kind": "birth",
+     "text": "Born 1843",
+     "confidence": "TREE-REPORTED",
+     "detail": "Pendleton County, Virginia (now West Virginia)"
+    },
+    {
+     "person": "samuel-ralston",
+     "kind": "marriage",
+     "text": "Married 20 October 1840",
+     "confidence": "CONFIRMED",
+     "detail": "Pendleton County"
+    },
+    {
+     "person": "eliza-hook-ralston",
+     "kind": "marriage",
+     "text": "Married 20 October 1840",
+     "confidence": "CONFIRMED",
+     "detail": "Pendleton County"
+    }
+   ]
+  },
+  {
+   "id": "porter-county",
+   "name": "Porter County, Indiana",
+   "lat": 41.4457,
+   "lon": -87.0725,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "john-f-mcauliffe",
+     "kind": "marriage",
+     "text": "Married 2 May 1881",
+     "confidence": "CONFIRMED",
+     "detail": "Porter County, Indiana"
+    },
+    {
+     "person": "sophia-haberle-mcauliffe",
+     "kind": "marriage",
+     "text": "Married 2 May 1881",
+     "confidence": "CONFIRMED",
+     "detail": "Porter County, Indiana"
+    }
+   ]
+  },
+  {
+   "id": "preston-county",
+   "name": "Preston County, West Virginia",
+   "lat": 39.46352,
+   "lon": -79.69028,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "cora-emerson-ralston",
+     "kind": "birth",
+     "text": "Born 1876",
+     "confidence": "CONFIRMED",
+     "detail": "Preston County, West Virginia"
+    }
+   ]
+  },
+  {
+   "id": "pei",
+   "name": "Prince Edward Island, Canada",
+   "lat": 46.10888,
+   "lon": -62.52277,
+   "approx": true,
+   "approx_note": "Placed at Sturgeon, PEI, where he was baptized.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "william-f-murphy",
+     "kind": "birth",
+     "text": "Born 1871",
+     "confidence": "CONFIRMED",
+     "detail": "Prince Edward Island (baptized 27 August 1871, St. Paul’s, Sturgeon)"
+    }
+   ]
+  },
+  {
+   "id": "providence-county",
+   "name": "Providence County, Rhode Island",
+   "lat": 41.86774,
+   "lon": -71.58148,
+   "approx": true,
+   "approx_note": "County only; pin is the county centre.",
+   "branches": [
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "mary-bernadette-barrett-ralston",
+     "kind": "birth",
+     "text": "Born 1931",
+     "confidence": "CONFIRMED",
+     "detail": "Providence County, Rhode Island"
+    }
+   ]
+  },
+  {
+   "id": "st-john-queens",
+   "name": "Saint John Cemetery, Middle Village, Queens, New York",
+   "lat": 40.71642,
+   "lon": -73.86699,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "emery-ellsworth-ralston",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "eileen-m-mcauliffe-ralston",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "john-f-mcauliffe",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "sophia-haberle-mcauliffe",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "catherine-mcauliffe",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "st-leos-pound",
+   "name": "Saint Leo's Cemetery, Pound, Marinette County, Wisconsin",
+   "lat": 45.09415,
+   "lon": -88.03399,
+   "approx": true,
+   "approx_note": "Placed at the village of Pound.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "george-sagadin",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "mary-kmetec-sagadin",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "st-marys-alexandria",
+   "name": "Saint Mary's Catholic Cemetery, Alexandria, Virginia",
+   "lat": 38.798,
+   "lon": -77.045,
+   "approx": true,
+   "approx_note": "Placed on South Royal Street, where the cemetery is listed (1000 S. Royal Street).",
+   "branches": [
+    "Ralston",
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "john-j-ralston-sr",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "mary-bernadette-barrett-ralston",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "michael-joseph-barrett",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "margaret-mary-murphy-barrett",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "betty-barrett-maag",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "william-j-barrett",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "betty-gillum-barrett",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "st-patrick-bay-city",
+   "name": "Saint Patrick Cemetery, Bay City, Michigan",
+   "lat": 43.59001,
+   "lon": -83.85309,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack",
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "james-andrew-gusack",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "lila-l-schaefer-gusack",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "michael-schaefer-sr",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "flora-carrier-tackman",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "st-pauls-valpo",
+   "name": "Saint Paul's Cemetery, Valparaiso, Indiana",
+   "lat": 41.46726,
+   "lon": -87.06045,
+   "approx": true,
+   "approx_note": "Placed at Valparaiso.",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "joseph-a-haberle",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "cynthia-gast-haberle",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    },
+    {
+     "person": "cynthia-e-haberle",
+     "kind": "burial",
+     "text": "Buried here",
+     "confidence": "CONFIRMED",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "spencer-wv",
+   "name": "Spencer, Roane County, West Virginia",
+   "lat": 38.80214,
+   "lon": -81.35098,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "cora-emerson-ralston",
+     "kind": "death",
+     "text": "Died 1927",
+     "confidence": "CONFIRMED",
+     "detail": "Spencer, Roane County, West Virginia (State Hospital); burial place recorded as Newburg (Newbery)"
+    }
+   ]
+  },
+  {
+   "id": "springfield-va",
+   "name": "Springfield, Fairfax County, Virginia",
+   "lat": 38.77499,
+   "lon": -77.18038,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "john-j-ralston-sr",
+     "kind": "death",
+     "text": "Died 1996",
+     "confidence": "CONFIRMED",
+     "detail": "Springfield, Fairfax County, Virginia"
+    }
+   ]
+  },
+  {
+   "id": "tarpon-springs",
+   "name": "Tarpon Springs, Pinellas County, Florida",
+   "lat": 28.1471,
+   "lon": -82.75637,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "james-andrew-gusack",
+     "kind": "death",
+     "text": "Died 2024",
+     "confidence": "CONFIRMED",
+     "detail": "Tarpon Springs, Pinellas County, Florida"
+    }
+   ]
+  },
+  {
+   "id": "valparaiso",
+   "name": "Valparaiso, Porter County, Indiana",
+   "lat": 41.46726,
+   "lon": -87.06045,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston"
+   ],
+   "events": [
+    {
+     "person": "joseph-a-haberle",
+     "kind": "death",
+     "text": "Died 1908",
+     "confidence": "CONFIRMED",
+     "detail": "Valparaiso, Porter County, Indiana"
+    },
+    {
+     "person": "cynthia-gast-haberle",
+     "kind": "death",
+     "text": "Died 1908",
+     "confidence": "CONFIRMED",
+     "detail": "Valparaiso, Porter County, Indiana"
+    },
+    {
+     "person": "cynthia-e-haberle",
+     "kind": "birth",
+     "text": "Born 1859",
+     "confidence": null,
+     "detail": "Valparaiso, Indiana area"
+    },
+    {
+     "person": "cynthia-e-haberle",
+     "kind": "death",
+     "text": "Died 1882",
+     "confidence": "CONFIRMED",
+     "detail": "Valparaiso, Porter County, Indiana"
+    }
+   ]
+  },
+  {
+   "id": "washington-dc",
+   "name": "Washington, District of Columbia",
+   "lat": 38.8951,
+   "lon": -77.03638,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Ralston",
+    "Barrett"
+   ],
+   "events": [
+    {
+     "person": "john-joseph-ralston-jr",
+     "kind": "birth",
+     "text": "Born 1958",
+     "confidence": "CONFIRMED",
+     "detail": "Washington, District of Columbia"
+    }
+   ]
+  },
+  {
+   "id": "west-allis",
+   "name": "West Allis, Milwaukee County, Wisconsin",
+   "lat": 43.01668,
+   "lon": -88.00703,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "marie-cecile-sagadin-gusack",
+     "kind": "birth",
+     "text": "Born 1909",
+     "confidence": "TREE-REPORTED",
+     "detail": "West Allis, Milwaukee County, Wisconsin"
+    }
+   ]
+  },
+  {
+   "id": "wisconsin",
+   "name": "Wisconsin",
+   "lat": 44.4309,
+   "lon": -89.68846,
+   "approx": true,
+   "approx_note": "State only; pin is the state centre.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "frank-guy-sagadin",
+     "kind": "birth",
+     "text": "Born 1907",
+     "confidence": null,
+     "detail": "Wisconsin (1910 census age 2; a query gives 11 Nov 1907, West Allis — not independently confirmed here)"
+    }
+   ]
+  },
+  {
+   "id": "woodbridge",
+   "name": "Woodbridge, Virginia",
+   "lat": 38.63645,
+   "lon": -77.26763,
+   "approx": false,
+   "approx_note": "",
+   "branches": [
+    "Schaefer"
+   ],
+   "events": [
+    {
+     "person": "lila-l-schaefer-gusack",
+     "kind": "death",
+     "text": "Died 1998",
+     "confidence": "CONFIRMED",
+     "detail": "Woodbridge, Virginia (of Williamsburg)"
+    }
+   ]
+  },
+  {
+   "id": "galicia",
+   "name": "“Kszyszuw,” Austria / Galicia",
+   "lat": 49.5,
+   "lon": 24.0,
+   "approx": true,
+   "approx_note": "The village name as written has not been identified; placed in the historic region of Galicia.",
+   "branches": [
+    "Gusack"
+   ],
+   "events": [
+    {
+     "person": "michael-guszak",
+     "kind": "birth",
+     "text": "Born 1873",
+     "confidence": "CONFIRMED",
+     "detail": "“Kszyszuw,” Austria / Galicia (as written on the delayed certificate and later census)"
+    },
+    {
+     "person": "sophia-koziol-guszak",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "“Kszyszuw,” Austria / Galicia (as written on the delayed certificate and later census)"
+    },
+    {
+     "person": "helen-guszak",
+     "kind": "birth",
+     "text": "Born",
+     "confidence": null,
+     "detail": "Galicia / Austria"
+    }
+   ]
+  }
+ ]
+}
