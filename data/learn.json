@@ -1,0 +1,1107 @@
+{
+  "note": "Built from data/people.json, timeline.json, places.json and stories.json by _work/build_learn.py. Only deceased, named people are included.",
+  "branches": {
+    "anna-elizabeth-kahl": [
+      "Ralston"
+    ],
+    "louisa-f-ralston": [
+      "Ralston"
+    ],
+    "mrs-al-swift": [
+      "Ralston"
+    ],
+    "john-h-ralston": [
+      "Ralston"
+    ],
+    "james-m-ralston": [
+      "Ralston"
+    ],
+    "catherine-clifford-mcauliffe": [
+      "Ralston"
+    ],
+    "samuel-ralston-rev": [
+      "Ralston"
+    ],
+    "john-mcauliffe-ireland": [
+      "Ralston"
+    ],
+    "joseph-a-haberle": [
+      "Ralston"
+    ],
+    "jesse-or-jefferson-ralston": [
+      "Ralston"
+    ],
+    "john-f-mcauliffe": [
+      "Ralston"
+    ],
+    "cora-emerson-ralston": [
+      "Ralston"
+    ],
+    "george-ralston-brother-of-jefferson": [
+      "Ralston"
+    ],
+    "sophia-haberle-mcauliffe": [
+      "Ralston"
+    ],
+    "maud-ralston-stripe": [
+      "Ralston"
+    ],
+    "eliza-hook-ralston": [
+      "Ralston"
+    ],
+    "mary-c-ralston": [
+      "Ralston"
+    ],
+    "emery-ellsworth-ralston": [
+      "Ralston"
+    ],
+    "katherine-e-ralston-shank": [
+      "Ralston"
+    ],
+    "william-ralston-of-swanton": [
+      "Ralston"
+    ],
+    "thomas-jefferson-ralston": [
+      "Ralston"
+    ],
+    "catherine-mcauliffe": [
+      "Ralston"
+    ],
+    "ada-v-ralston": [
+      "Ralston"
+    ],
+    "eileen-m-mcauliffe-ralston": [
+      "Ralston"
+    ],
+    "robert-m-ralston": [
+      "Ralston"
+    ],
+    "cynthia-gast-haberle": [
+      "Ralston"
+    ],
+    "elizabeth-mitchell-emerson": [
+      "Ralston"
+    ],
+    "beulah-virginia-ralston-yourison": [
+      "Ralston"
+    ],
+    "samuel-ralston": [
+      "Ralston"
+    ],
+    "frank-b-yourison": [
+      "Ralston"
+    ],
+    "agnes-m-mcauliffe": [
+      "Ralston"
+    ],
+    "shadrach-emerson": [
+      "Ralston"
+    ],
+    "samuel-h-ralston": [
+      "Ralston"
+    ],
+    "elsie-m-ralston": [
+      "Ralston"
+    ],
+    "george-robert-ralston": [
+      "Ralston"
+    ],
+    "george-n-ralston": [
+      "Ralston"
+    ],
+    "john-j-ralston-sr": [
+      "Ralston"
+    ],
+    "blanche-alice-ralston": [
+      "Ralston"
+    ],
+    "mary-shuttleworth-emerson": [
+      "Ralston"
+    ],
+    "ann-curry-ralston": [
+      "Ralston"
+    ],
+    "cynthia-e-haberle": [
+      "Ralston"
+    ],
+    "peter-kehl": [
+      "Ralston"
+    ],
+    "thelma-ralston": [
+      "Ralston"
+    ],
+    "jefferson-l-ralston": [
+      "Ralston"
+    ],
+    "horace-r-shank": [
+      "Ralston"
+    ],
+    "daniel-c-ralston": [
+      "Ralston"
+    ],
+    "samuel-ralston-elder": [
+      "Ralston"
+    ],
+    "mitchell-emerson": [
+      "Ralston"
+    ],
+    "blanche-ralston-meyers": [
+      "Ralston"
+    ],
+    "susan-a-ralston": [
+      "Ralston"
+    ],
+    "katharina-elisabetha-schmehl": [
+      "Ralston"
+    ],
+    "john-joseph-ralston-jr": [
+      "Ralston",
+      "Barrett"
+    ],
+    "james-j-barrett": [
+      "Barrett"
+    ],
+    "mary-costello-barrett": [
+      "Barrett"
+    ],
+    "thomas-murphy": [
+      "Barrett"
+    ],
+    "mary-mother-of-tobias-barrett": [
+      "Barrett"
+    ],
+    "houghton-mother-of-mary-a": [
+      "Barrett"
+    ],
+    "arthur-f-maag": [
+      "Barrett"
+    ],
+    "william-f-murphy": [
+      "Barrett"
+    ],
+    "mary-welch-costello": [
+      "Barrett"
+    ],
+    "betty-gillum-barrett": [
+      "Barrett"
+    ],
+    "james-barrett": [
+      "Barrett"
+    ],
+    "michael-joseph-barrett": [
+      "Barrett"
+    ],
+    "elizabeth-a-rourke-murphy": [
+      "Barrett"
+    ],
+    "bridget-fisher-murphy": [
+      "Barrett"
+    ],
+    "betty-barrett-maag": [
+      "Barrett"
+    ],
+    "margaret-mary-murphy-barrett": [
+      "Barrett"
+    ],
+    "doherty-father-of-mary-a": [
+      "Barrett"
+    ],
+    "william-j-barrett": [
+      "Barrett"
+    ],
+    "margaret-dunn-rourke": [
+      "Barrett"
+    ],
+    "mary-barrett-1895": [
+      "Barrett"
+    ],
+    "martin-rourke": [
+      "Barrett"
+    ],
+    "mary-bernadette-barrett-ralston": [
+      "Barrett"
+    ],
+    "tobias-a-barrett": [
+      "Barrett"
+    ],
+    "mary-a-doherty-barrett": [
+      "Barrett"
+    ],
+    "michael-costello": [
+      "Barrett"
+    ],
+    "mary-nemeth-sagadin": [
+      "Gusack"
+    ],
+    "george-sagadin": [
+      "Gusack"
+    ],
+    "mary-kmetec-sagadin": [
+      "Gusack"
+    ],
+    "andrew-adam-gusack": [
+      "Gusack"
+    ],
+    "james-andrew-gusack": [
+      "Gusack"
+    ],
+    "frank-sagadin": [
+      "Gusack"
+    ],
+    "frank-guy-sagadin": [
+      "Gusack"
+    ],
+    "helen-guszak": [
+      "Gusack"
+    ],
+    "george-a-sagadin": [
+      "Gusack"
+    ],
+    "marie-cecile-sagadin-gusack": [
+      "Gusack"
+    ],
+    "michael-guszak": [
+      "Gusack"
+    ],
+    "luna-guszak": [
+      "Gusack"
+    ],
+    "sophia-koziol-guszak": [
+      "Gusack"
+    ],
+    "anna-mesaric-sagadin": [
+      "Gusack"
+    ],
+    "anna-brustmacker-schaefer": [
+      "Schaefer"
+    ],
+    "sophia-russo-carrier": [
+      "Schaefer"
+    ],
+    "unknown-rautenberg-father": [
+      "Schaefer"
+    ],
+    "joseph-schaefer-jr": [
+      "Schaefer"
+    ],
+    "michael-schaefer-sr": [
+      "Schaefer"
+    ],
+    "mary-frances-wiedyk-schaefer": [
+      "Schaefer"
+    ],
+    "flora-carrier-tackman": [
+      "Schaefer"
+    ],
+    "rudolph-rautenberg-tackman": [
+      "Schaefer"
+    ],
+    "louise-rautenberg-tackman": [
+      "Schaefer"
+    ],
+    "john-carrier": [
+      "Schaefer"
+    ],
+    "joseph-j-schaefer": [
+      "Schaefer"
+    ],
+    "mabel-may-tackman-schaefer": [
+      "Schaefer"
+    ],
+    "ursula-catherine-schaefer-reou": [
+      "Schaefer"
+    ],
+    "john-j-tackmann": [
+      "Schaefer"
+    ],
+    "joseph-schaefer-father-of-michael": [
+      "Schaefer"
+    ],
+    "lila-l-schaefer-gusack": [
+      "Schaefer"
+    ]
+  },
+  "branch_pages": {
+    "Ralston": {
+      "title": "The Ralston branch",
+      "start": "john-j-ralston-sr",
+      "families": [
+        "Ralston",
+        "Emerson",
+        "Kahl",
+        "McAuliffe",
+        "Haberle"
+      ],
+      "summary": "From the mountains of western Virginia and West Virginia to Brooklyn, New York, and then to northern Virginia.",
+      "sections": [
+        {
+          "heading": "The Ralstons of Highland County",
+          "paragraphs": [
+            "The furthest-back Ralston in this tree is the elder Samuel Ralston. Morton’s 1911 history of Highland County, Virginia, says he married a Curry and places a Samuel Ralston from Augusta about 1815 on the Bullpasture, three miles northwest of McDowell. Morton’s guess that he was “perhaps descended from the Robert who proved his importation in 1741” is a guess in the source itself.",
+            "Their son Samuel married Eliza Hook on 20 October 1840 in Pendleton County. The 1850 and 1860 Highland County censuses list the couple with their children, including Thomas J."
+          ],
+          "people": [
+            "samuel-ralston-elder",
+            "ann-curry-ralston",
+            "samuel-ralston",
+            "eliza-hook-ralston"
+          ]
+        },
+        {
+          "heading": "Thomas Jefferson Ralston and a move to Maryland",
+          "paragraphs": [
+            "Thomas Jefferson Ralston was a son of Samuel and Eliza, confirmed as Thomas J., age 7, in their 1850 household. A FamilySearch tree gives his birth as 16 May 1843 in Pendleton County and his death as 16 August 1899 at Deer Park, Garrett County, Maryland. Morton’s history lists “Jefferson – Md.” among Samuel and Eliza’s children.",
+            "Morton also lists a Thomas J. Ralston of Company E, 31st Virginia Infantry, wounded at Gettysburg and held prisoner. Identifying him as this Thomas Jefferson is probable but not proved.",
+            "His wife was Anna Elizabeth Kahl. She is likely the Elizabeth Ralston, widow, born February 1846 in Germany, counted in 1900 in Garrett County, Maryland. Her own parents, Peter Kehl and Katharina Elisabetha Schmehl, are tree-reported."
+          ],
+          "people": [
+            "thomas-jefferson-ralston",
+            "anna-elizabeth-kahl",
+            "peter-kehl",
+            "katharina-elisabetha-schmehl"
+          ]
+        },
+        {
+          "heading": "Jefferson L. Ralston and the Emersons of Newburg",
+          "paragraphs": [
+            "Jefferson L. (Lee) Ralston was a commercial traveler and an early associate of Babcock Lumber Co. at Douglas and Davis, West Virginia. His 1936 obituary in The Republican of Oakland, Maryland, names his late wife Cora Emerson of Newburg, West Virginia. His 1936 obituary and his sister Catherine’s 1937 obituary both name his father as Thomas Jefferson Ralston. His mother is not named in either obituary; Anna Elizabeth Kahl is the tree-reported mother.",
+            "Cora was born 20 October 1876 in Preston County, West Virginia, daughter of Mitchell Emerson and Mary (Shuttleworth) Emerson of the Newburg area. Mitchell was a farmer who died at Newburg in 1909.",
+            "Mitchell’s father, Shadrach Emerson, is the furthest-back Emerson documented here. Morton’s 1914 county history says he came from Pennsylvania in 1829 and lived on the Mitchell Emerson farm north of Newburg."
+          ],
+          "people": [
+            "jefferson-l-ralston",
+            "cora-emerson-ralston",
+            "mitchell-emerson",
+            "mary-shuttleworth-emerson",
+            "shadrach-emerson"
+          ]
+        },
+        {
+          "heading": "The McAuliffes and Haberles",
+          "paragraphs": [
+            "Eileen M. McAuliffe was born 21 November 1896 in Illinois, daughter of John F. McAuliffe and Sophia (Haberle) McAuliffe. John F. was born in Indiana, and the 1910 census says his parents were born in Ireland. Online trees name those parents as John McAuliffe and Catherine Clifford, married in 1843 in Castleisland, County Kerry; that is not yet confirmed by a register image.",
+            "Sophia was born 3 June 1864 in Indiana, daughter of Joseph A. Haberle, born in Germany, and Cynthia Gast Haberle. Both are buried at Saint Paul’s Cemetery, Valparaiso, Indiana. John and Sophia married on 2 May 1881 in Porter County, Indiana.",
+            "The McAuliffe family was in New York by about 1901–1902 and in Brooklyn by 1905. John F. and Sophia are named on the McAuliffe monument at Saint John Cemetery, Queens."
+          ],
+          "people": [
+            "eileen-m-mcauliffe-ralston",
+            "john-f-mcauliffe",
+            "sophia-haberle-mcauliffe",
+            "joseph-a-haberle",
+            "cynthia-gast-haberle"
+          ]
+        },
+        {
+          "heading": "Brooklyn, then Virginia",
+          "paragraphs": [
+            "Emery Ellsworth Ralston was born 29 July 1901 in Douglas, West Virginia, son of Jefferson L. and Cora. By 1930 he was in Brooklyn with his wife Eileen. In 1950 he was a manager in shoe sales at 442 86th Street, Bay Ridge, and Eileen was a grammar-school teacher. A marriage record for Emery and Eileen has not been found.",
+            "Their son John J. Ralston Sr. was born in Brooklyn on 21 July 1930. He married Mary Bernadette Barrett in Alexandria, Virginia, on 24 November 1956, and is buried with her at Saint Mary’s Catholic Cemetery, Alexandria."
+          ],
+          "people": [
+            "emery-ellsworth-ralston",
+            "john-j-ralston-sr"
+          ]
+        }
+      ],
+      "open_questions": [
+        "Who was Jefferson L. Ralston’s mother? His father, Thomas Jefferson Ralston, is named in two obituaries, but neither names his mother. Anna Elizabeth Kahl is the tree-reported mother.",
+        "Emery’s birth year: the draft card and SSDI support 1901, but the McAuliffe monument says 1900.",
+        "John J. Ralston Sr.’s middle name: his Social Security record says Jefferson, his marriage certificate says Joseph."
+      ]
+    },
+    "Barrett": {
+      "title": "The Barrett branch",
+      "start": "mary-bernadette-barrett-ralston",
+      "families": [
+        "Barrett",
+        "Costello",
+        "Doherty",
+        "Murphy",
+        "Rourke"
+      ],
+      "summary": "From Ireland and Prince Edward Island to Boston, then through Rhode Island and California to Alexandria, Virginia.",
+      "sections": [
+        {
+          "heading": "From County Waterford to Boston",
+          "paragraphs": [
+            "Tobias A. Barrett was born 17 March 1867 in County Waterford, Ireland, arrived in Boston in 1891, and was naturalized on 19 November 1895. His parents, James and Mary, are named on his 1893 Boston marriage.",
+            "He married Mary Costello on 10 September 1893 in Boston. She was born in Ireland, the daughter of Michael Costello and Mary Welch. She died in 1900 and was buried in Malden. Tobias later married Mary A. Doherty, who was born in Ireland and died in Boston in 1925.",
+            "Tobias worked as a freight handler and laborer and lived in East Boston. A death-claim index records his death on 28 November 1927."
+          ],
+          "people": [
+            "tobias-a-barrett",
+            "mary-costello-barrett",
+            "mary-a-doherty-barrett",
+            "james-barrett",
+            "mary-mother-of-tobias-barrett"
+          ]
+        },
+        {
+          "heading": "The Murphys and Rourkes",
+          "paragraphs": [
+            "Margaret Mary Murphy was born 20 November 1901 in Cambridge, Massachusetts, daughter of William F. Murphy and Elizabeth A. Rourke.",
+            "William was born in Prince Edward Island, son of Thomas Murphy and Bridget Fisher, and was baptized on 27 August 1871 at St. Paul’s, Sturgeon. Elizabeth was born in Ireland, daughter of Martin Rourke and Margaret Dunn. William and Elizabeth married on 1 June 1897 in Cambridge."
+          ],
+          "people": [
+            "margaret-mary-murphy-barrett",
+            "william-f-murphy",
+            "elizabeth-a-rourke-murphy",
+            "thomas-murphy",
+            "bridget-fisher-murphy"
+          ]
+        },
+        {
+          "heading": "A Navy family moves to Alexandria",
+          "paragraphs": [
+            "Michael Joseph Barrett was born 22 August 1898 in Boston, son of Tobias and Mary Costello. He married Margaret Mary Murphy on 1 October 1923 in Medford, Massachusetts. He served in the U.S. Navy, became a Lieutenant Commander, and had retired by the 1950 Navy Register.",
+            "The Barretts lived in Massachusetts, Rhode Island and California before settling in Alexandria, Virginia, in 1934. Michael died in 1984 and Margaret in 1997; both are buried at Saint Mary’s Catholic Cemetery, Alexandria."
+          ],
+          "people": [
+            "michael-joseph-barrett",
+            "margaret-mary-murphy-barrett",
+            "betty-barrett-maag",
+            "william-j-barrett"
+          ]
+        },
+        {
+          "heading": "Mary Bernadette “Tinny” Barrett",
+          "paragraphs": [
+            "Known in the family as Tinny, Mary Bernadette was born 4 September 1931 in Providence County, Rhode Island, the youngest documented child of Michael and Margaret. She married John J. Ralston in Alexandria on 24 November 1956 and is buried with him at Saint Mary’s."
+          ],
+          "people": [
+            "mary-bernadette-barrett-ralston"
+          ]
+        }
+      ],
+      "open_questions": [
+        "Tobias’s death: a death-claim index gives 28 November 1927, but a civil death record was not found.",
+        "The Irish origins of the Costello, Doherty and Rourke families have not been traced."
+      ]
+    },
+    "Gusack": {
+      "title": "The Gusack branch",
+      "start": "james-andrew-gusack",
+      "families": [
+        "Gusack (Guszak)",
+        "Koziol",
+        "Sagadin",
+        "Nemeth",
+        "Kmetec"
+      ],
+      "summary": "From Austria and Galicia to Chicago, then to Grand Rapids, Michigan, and later Virginia.",
+      "sections": [
+        {
+          "heading": "From Austria to Chicago",
+          "paragraphs": [
+            "Michael Guszak and Sophia Koziol were both recorded as born in “Kszyszuw,” Austria, on their son Andrew’s delayed birth certificate. The 1920 census says Galicia. The village as written has not been identified; Krzeszów is a phonetic guess only.",
+            "Michael was naturalized in 1916. The censuses disagree on the year the couple arrived: 1900 in 1910, and 1901 in 1920. The family lived in Chicago’s Ward 11."
+          ],
+          "people": [
+            "michael-guszak",
+            "sophia-koziol-guszak",
+            "helen-guszak",
+            "luna-guszak"
+          ]
+        },
+        {
+          "heading": "The Sagadins",
+          "paragraphs": [
+            "George Sagadin was born 31 March 1884; his 1905 marriage record says Austria and the 1930 census says Yugoslavia. His parents, Frank Sagadin and Anna Mesaric, are named on his 2 December 1905 Milwaukee marriage to Mary Nemeth.",
+            "George and Mary Nemeth’s daughter Marie Cecile was born in Wisconsin. George later married Mary Kmetec in Chicago in 1922, and he is buried with her at Saint Leo’s Cemetery, Pound, Wisconsin."
+          ],
+          "people": [
+            "george-sagadin",
+            "mary-nemeth-sagadin",
+            "mary-kmetec-sagadin",
+            "frank-sagadin",
+            "anna-mesaric-sagadin"
+          ]
+        },
+        {
+          "heading": "Andrew and Marie, Chicago to Grand Rapids",
+          "paragraphs": [
+            "Andrew Adam Gusack was born in Chicago in January 1906, son of Michael and Sophia. The surname appears as Guszak, Gusak, Gushak and Gusack. He married Marie Sagadin on 21 September 1929 in Cook County, Illinois.",
+            "In 1940 the couple lived in Cicero, Illinois. By 1950 they were in Grand Rapids, Michigan, where Andrew was a radio-store repairman; a ham-radio card gives his call sign W8IV. Andrew died in 2002 and is buried at Holy Cross Cemetery, Grand Rapids."
+          ],
+          "people": [
+            "andrew-adam-gusack",
+            "marie-cecile-sagadin-gusack"
+          ]
+        },
+        {
+          "heading": "James Andrew Gusack",
+          "paragraphs": [
+            "James Andrew Gusack was born 7 February 1931 in Chicago. He married Lila Loretta Schaefer on 5 October 1957. He became a mechanical engineer and inventor with many patents. He and Lila raised their children in Williamsburg, Virginia. He died in 2024 and was buried beside Lila at Saint Patrick Cemetery, Bay City, Michigan."
+          ],
+          "people": [
+            "james-andrew-gusack"
+          ]
+        }
+      ],
+      "open_questions": [
+        "Where was “Kszyszuw”? The village has not been identified.",
+        "Marie’s burial: Find a Grave reports Grandville Cemetery, while Andrew is at Holy Cross Cemetery. The difference is left as reported."
+      ]
+    },
+    "Schaefer": {
+      "title": "The Schaefer branch",
+      "start": "lila-l-schaefer-gusack",
+      "families": [
+        "Schaefer",
+        "Wiedyk",
+        "Tackman",
+        "Rautenberg",
+        "Carrier"
+      ],
+      "summary": "Farm families around Bay City and Essexville, Michigan, with roots in Germany.",
+      "sections": [
+        {
+          "heading": "The Schaefers of Bay County",
+          "paragraphs": [
+            "Michael Schaefer Sr. was born in February 1859 in Michigan; his death record says Detroit. His parents, Joseph Schaefer and Anna Brustmacker, are named on his 1951 death record, and the 1900 census says his parents were born in Germany.",
+            "The 1919 Bay County farm directory lists Mike Schaefer, wife Mary Frances, with 145 acres near Essexville. The 1900 census calls his wife Emily. It is a flagged guess that Mary Frances Wiedyk and Emily are the same woman.",
+            "Michael’s son Joseph J. Schaefer was a farmer in Hampton Township. In 1950 his household included his wife Mabel, Lila, and grandfather Micheal Schaefer Sr., age 91."
+          ],
+          "people": [
+            "michael-schaefer-sr",
+            "mary-frances-wiedyk-schaefer",
+            "joseph-schaefer-father-of-michael",
+            "anna-brustmacker-schaefer",
+            "joseph-j-schaefer"
+          ]
+        },
+        {
+          "heading": "The Tackmans, Rautenbergs and Carriers",
+          "paragraphs": [
+            "Mabel May Tackman was the daughter of Rudolph and Flora. Rudolph was born in Germany and first recorded as Rudolph Rautenberg. He married Flora Carrier on 26 March 1902 in Bay City; Flora was born in Essexville, daughter of John Carrier and Sophia Russo.",
+            "Rudolph later used the surname Tackman, and no record read so far explains the change. Three Find a Grave memorial biographies call John J. Tackmann, who immigrated from Germany in 1867, Rudolph’s stepfather, after Rudolph’s mother Louise remarried. That is probable, but no civil record read so far confirms it.",
+            "Rudolph was a farmer with 60 acres near Bay City. He is buried at Green Ridge Cemetery, and Flora at Saint Patrick Cemetery."
+          ],
+          "people": [
+            "mabel-may-tackman-schaefer",
+            "rudolph-rautenberg-tackman",
+            "flora-carrier-tackman",
+            "louise-rautenberg-tackman",
+            "john-j-tackmann",
+            "john-carrier",
+            "sophia-russo-carrier"
+          ]
+        },
+        {
+          "heading": "Lila Loretta Schaefer",
+          "paragraphs": [
+            "Lila was born 1 February 1934 in Essexville, Michigan, daughter of Joseph J. Schaefer and Mabel May Tackman. She was a licensed practical nurse. She married James Andrew Gusack on 5 October 1957 and later lived in Williamsburg, Virginia. She died in 1998 and is buried at Saint Patrick Cemetery, Bay City."
+          ],
+          "people": [
+            "lila-l-schaefer-gusack",
+            "ursula-catherine-schaefer-reou"
+          ]
+        }
+      ],
+      "open_questions": [
+        "Why did Rudolph Rautenberg become Tackman? Memorial biographies say John J. Tackmann was his stepfather, but no civil record confirms it yet.",
+        "Are Mary Frances Wiedyk and the Emily of the 1900 census the same woman?"
+      ]
+    }
+  },
+  "extras": {
+    "emery-ellsworth-ralston": [
+      {
+        "label": "Work",
+        "text": "Manager in shoe sales (1950 census); employed by Frank Bros., New York City, in 1942.",
+        "from": "fact",
+        "fact": 4,
+        "confidence": "CONFIRMED"
+      },
+      {
+        "label": "Military",
+        "text": "Registered for the WWII draft on 15 February 1942 in Brooklyn (Local Board 171).",
+        "from": "fact",
+        "fact": 0,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "eileen-m-mcauliffe-ralston": [
+      {
+        "label": "Work",
+        "text": "Grammar-school teacher (1950 census).",
+        "from": "fact",
+        "fact": 2,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "jefferson-l-ralston": [
+      {
+        "label": "Work",
+        "text": "Commercial traveler and an early associate of Babcock Lumber Co. at Douglas and Davis, West Virginia (1936 obituary).",
+        "from": "fact",
+        "fact": 0,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "cora-emerson-ralston": [
+      {
+        "label": "Work",
+        "text": "Housewife (1927 death certificate).",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "mitchell-emerson": [
+      {
+        "label": "Work",
+        "text": "Farmer (1909 death record).",
+        "from": "fact",
+        "fact": 0,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "thomas-jefferson-ralston": [
+      {
+        "label": "Military",
+        "text": "Probably the Thomas J. Ralston of Company E, 31st Virginia Infantry, wounded at Gettysburg and held prisoner at Fort Delaware and Point Lookout (Morton, 1911). Not proved by a service or pension record.",
+        "from": "fact",
+        "fact": 5,
+        "confidence": "GUESS"
+      }
+    ],
+    "michael-joseph-barrett": [
+      {
+        "label": "Military",
+        "text": "U.S. Navy: came onto the officer list from enlisted service, Lieutenant by 1943, Lieutenant Commander by 1947, retired as LCDR by the 1950 Navy Register.",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          5
+        ]
+      },
+      {
+        "label": "Work",
+        "text": "Listed with occupation U.S.N. in the 1925 Boston List of Residents.",
+        "from": "fact",
+        "fact": 3,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "william-j-barrett": [
+      {
+        "label": "Work",
+        "text": "Federal career: Navy Department from 1949, later the U.S. Government Printing Office, where he served as acting Public Printer in 1984 (Congressional Record tribute, 2009).",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "arthur-f-maag": [
+      {
+        "label": "Military",
+        "text": "U.S. Marine Corps (Betty’s obituary). A WWII Marine casualty listing for an Arthur Fred Maag is a possible match only.",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "tobias-a-barrett": [
+      {
+        "label": "Immigration",
+        "text": "Arrived in Boston from Ireland in 1891 (passenger list); naturalized 19 November 1895.",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          1
+        ]
+      },
+      {
+        "label": "Work",
+        "text": "Freight handler and laborer in East Boston.",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          5,
+          6
+        ]
+      }
+    ],
+    "mary-a-doherty-barrett": [
+      {
+        "label": "Immigration",
+        "text": "Born in Ireland; arrived 1889 (1920 census).",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "james-j-barrett": [
+      {
+        "label": "Work",
+        "text": "Electrician at 7 Antrim Street, East Boston, in 1924 and 1925.",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "agnes-m-mcauliffe": [
+      {
+        "label": "Work",
+        "text": "Deputy Collector, IRS (1942 death record).",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "james-andrew-gusack": [
+      {
+        "label": "Work",
+        "text": "Mechanical engineer and inventor, awarded many patents (funeral-home obituary).",
+        "from": "fact",
+        "fact": 4,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "lila-l-schaefer-gusack": [
+      {
+        "label": "Work",
+        "text": "Licensed practical nurse (1998 notice).",
+        "from": "fact",
+        "fact": 0,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "andrew-adam-gusack": [
+      {
+        "label": "Work",
+        "text": "Radio-store repairman in Grand Rapids, Michigan (1950 census); ham-radio operator, call sign W8IV.",
+        "from": "fact",
+        "fact": 4,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "michael-guszak": [
+      {
+        "label": "Immigration",
+        "text": "Born in Austria; immigrated 1900 (1910 census) or 1901 (1920 census); naturalized 1916.",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          1
+        ]
+      }
+    ],
+    "sophia-koziol-guszak": [
+      {
+        "label": "Immigration",
+        "text": "Born in Austria / Galicia; arrived 1900 (1910 and 1920 censuses).",
+        "from": "fact",
+        "fact": 1,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "george-sagadin": [
+      {
+        "label": "Immigration",
+        "text": "Born in Austria (1905 marriage record). Naturalized in 1908 (index).",
+        "from": "fact",
+        "fact": 5,
+        "confidence": "CONFIRMED"
+      },
+      {
+        "label": "Military",
+        "text": "WWI and WWII draft registrations are indexed (images not yet read).",
+        "from": "fact",
+        "fact": 5,
+        "confidence": "CONFIRMED"
+      }
+    ],
+    "joseph-j-schaefer": [
+      {
+        "label": "Work",
+        "text": "Farmer in Hampton Township, Bay County, Michigan (1950 census).",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "michael-schaefer-sr": [
+      {
+        "label": "Work",
+        "text": "Farmer; 145 acres near Essexville, Bay County, Michigan (1919 farm directory).",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          1
+        ]
+      }
+    ],
+    "rudolph-rautenberg-tackman": [
+      {
+        "label": "Work",
+        "text": "Farmer; 60 acres near Bay City, Michigan (1919 farm directory).",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          2
+        ]
+      }
+    ],
+    "john-j-tackmann": [
+      {
+        "label": "Immigration",
+        "text": "Born in Germany; immigrated 1867 (1900 census).",
+        "from": "bio",
+        "confidence": "CONFIRMED",
+        "fact_indexes": [
+          0
+        ]
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where was John J. Ralston Sr. born?",
+      "choices": [
+        "Brooklyn, New York",
+        "Alexandria, Virginia",
+        "Boston, Massachusetts",
+        "Chicago, Illinois"
+      ],
+      "answer": 0,
+      "person": "john-j-ralston-sr"
+    },
+    {
+      "id": "q2",
+      "question": "What was Mary Bernadette Barrett Ralston called in the family?",
+      "choices": [
+        "Tinny",
+        "Mamie",
+        "Lila",
+        "Betty"
+      ],
+      "answer": 0,
+      "person": "mary-bernadette-barrett-ralston"
+    },
+    {
+      "id": "q3",
+      "question": "In which state was Emery Ellsworth Ralston born?",
+      "choices": [
+        "West Virginia",
+        "New York",
+        "Illinois",
+        "Virginia"
+      ],
+      "answer": 0,
+      "person": "emery-ellsworth-ralston"
+    },
+    {
+      "id": "q4",
+      "question": "What work did Eileen M. McAuliffe Ralston do in 1950?",
+      "choices": [
+        "Grammar-school teacher",
+        "Nurse",
+        "Seamstress",
+        "Shop owner"
+      ],
+      "answer": 0,
+      "person": "eileen-m-mcauliffe-ralston"
+    },
+    {
+      "id": "q5",
+      "question": "In which Irish county was Tobias A. Barrett born?",
+      "choices": [
+        "County Waterford",
+        "County Kerry",
+        "County Cork",
+        "County Galway"
+      ],
+      "answer": 0,
+      "person": "tobias-a-barrett"
+    },
+    {
+      "id": "q6",
+      "question": "In which branch of the military did Michael Joseph Barrett serve?",
+      "choices": [
+        "U.S. Navy",
+        "U.S. Army",
+        "U.S. Marines",
+        "U.S. Air Force"
+      ],
+      "answer": 0,
+      "person": "michael-joseph-barrett"
+    },
+    {
+      "id": "q7",
+      "question": "Where was Margaret Mary Murphy born?",
+      "choices": [
+        "Cambridge, Massachusetts",
+        "Boston, Massachusetts",
+        "Providence, Rhode Island",
+        "Alexandria, Virginia"
+      ],
+      "answer": 0,
+      "person": "margaret-mary-murphy-barrett"
+    },
+    {
+      "id": "q8",
+      "question": "Where was James Andrew Gusack born?",
+      "choices": [
+        "Chicago, Illinois",
+        "Grand Rapids, Michigan",
+        "Milwaukee, Wisconsin",
+        "Bay City, Michigan"
+      ],
+      "answer": 0,
+      "person": "james-andrew-gusack"
+    },
+    {
+      "id": "q9",
+      "question": "What was James Andrew Gusack’s career?",
+      "choices": [
+        "Mechanical engineer and inventor",
+        "Farmer",
+        "Radio repairman",
+        "Teacher"
+      ],
+      "answer": 0,
+      "person": "james-andrew-gusack"
+    },
+    {
+      "id": "q10",
+      "question": "What was Lila Loretta Schaefer’s occupation?",
+      "choices": [
+        "Licensed practical nurse",
+        "Teacher",
+        "Seamstress",
+        "Bookkeeper"
+      ],
+      "answer": 0,
+      "person": "lila-l-schaefer-gusack"
+    },
+    {
+      "id": "q11",
+      "question": "Which country was Rudolph Rautenberg born in?",
+      "choices": [
+        "Germany",
+        "Ireland",
+        "Austria",
+        "Poland"
+      ],
+      "answer": 0,
+      "person": "rudolph-rautenberg-tackman"
+    },
+    {
+      "id": "q12",
+      "question": "What was Andrew Adam Gusack’s ham-radio call sign?",
+      "choices": [
+        "W8IV",
+        "K2ABC",
+        "W1XYZ",
+        "N4RAL"
+      ],
+      "answer": 0,
+      "person": "andrew-adam-gusack"
+    },
+    {
+      "id": "q13",
+      "question": "Where was Lila Loretta Schaefer born?",
+      "choices": [
+        "Essexville, Michigan",
+        "Chicago, Illinois",
+        "Bay City, Michigan",
+        "Williamsburg, Virginia"
+      ],
+      "answer": 0,
+      "person": "lila-l-schaefer-gusack"
+    },
+    {
+      "id": "q14",
+      "question": "In which cemetery are John J. Ralston Sr. and Mary Bernadette buried together?",
+      "choices": [
+        "Saint Mary’s Catholic Cemetery, Alexandria",
+        "Saint John Cemetery, Queens",
+        "Saint Patrick Cemetery, Bay City",
+        "Holy Cross Cemetery, Grand Rapids"
+      ],
+      "answer": 0,
+      "person": "john-j-ralston-sr"
+    },
+    {
+      "id": "q15",
+      "question": "Shadrach Emerson came to Preston County, West Virginia, from which state?",
+      "choices": [
+        "Pennsylvania",
+        "Maryland",
+        "New York",
+        "Ohio"
+      ],
+      "answer": 0,
+      "person": "shadrach-emerson"
+    },
+    {
+      "id": "q16",
+      "question": "What was Jefferson L. Ralston’s work, as his 1936 obituary described it?",
+      "choices": [
+        "Commercial traveler",
+        "Farmer",
+        "Navy officer",
+        "Teacher"
+      ],
+      "answer": 0,
+      "person": "jefferson-l-ralston"
+    },
+    {
+      "id": "q17",
+      "question": "Where did the McAuliffe family live by 1905?",
+      "choices": [
+        "Brooklyn, New York",
+        "Bay City, Michigan",
+        "Boston, Massachusetts",
+        "Alexandria, Virginia"
+      ],
+      "answer": 0,
+      "person": "john-f-mcauliffe"
+    },
+    {
+      "id": "q18",
+      "question": "In which year did the Barretts settle in Alexandria, Virginia?",
+      "choices": [
+        "1934",
+        "1923",
+        "1945",
+        "1956"
+      ],
+      "answer": 0,
+      "person": "mary-bernadette-barrett-ralston"
+    },
+    {
+      "id": "q19",
+      "question": "Where was William F. Murphy born?",
+      "choices": [
+        "Prince Edward Island",
+        "Ireland",
+        "Massachusetts",
+        "Germany"
+      ],
+      "answer": 0,
+      "person": "william-f-murphy"
+    },
+    {
+      "id": "q20",
+      "question": "Where was Eileen M. McAuliffe born?",
+      "choices": [
+        "Illinois",
+        "New York",
+        "Indiana",
+        "West Virginia"
+      ],
+      "answer": 0,
+      "person": "eileen-m-mcauliffe-ralston"
+    }
+  ]
+}

@@ -1,2201 +1,2201 @@
 {
- "note": "Family events built only from dates in data/people.json. Living relatives are not included.",
- "entries": [
-  {
-   "year": 1794,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1794",
-   "people": [
-    "shadrach-emerson"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1801,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1801",
-   "people": [
-    "john-mcauliffe-ireland"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1805,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1805",
-   "people": [
-    "katharina-elisabetha-schmehl"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1811,
-   "month": 9,
-   "day": 10,
-   "kind": "marriage",
-   "date_label": "10 September 1811",
-   "people": [
-    "samuel-ralston-elder",
-    "ann-curry-ralston"
-   ],
-   "text": "married",
-   "place": "Augusta County, Virginia",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1812,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1812",
-   "people": [
-    "peter-kehl"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1817,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1817",
-   "people": [
-    "catherine-clifford-mcauliffe"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1821,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1821",
-   "people": [
-    "samuel-ralston"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Tree: 1821–1895 (FamilySearch L7G4-VNW). Age 31 in 1850 and 39 in 1860 (born Highland, per the 1860 index). A DNA-project page has used 1819–1894. Those compiled years are not treated as exact.",
-   "place_full": ""
-  },
-  {
-   "year": 1821,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1821",
-   "people": [
-    "eliza-hook-ralston"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Tree: 1821–1887 (LCR4-MPF). Age 31 in 1850.",
-   "place_full": ""
-  },
-  {
-   "year": 1824,
-   "month": 2,
-   "day": 4,
-   "kind": "birth",
-   "date_label": "4 February 1824",
-   "people": [
-    "cynthia-gast-haberle"
-   ],
-   "place": "Germany",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Germany (per Sophia’s death certificate)"
-  },
-  {
-   "year": 1825,
-   "month": 11,
-   "day": 11,
-   "kind": "birth",
-   "date_label": "11 November 1825",
-   "people": [
-    "joseph-a-haberle"
-   ],
-   "place": "Germany",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Germany"
-  },
-  {
-   "year": 1827,
-   "month": 3,
-   "day": 28,
-   "kind": "birth",
-   "date_label": "28 March 1827",
-   "people": [
-    "mitchell-emerson"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Calculated from the death record (age 81 years, 11 months, 12 days on 12 Mar 1909). Morton’s sketch gives the birth year 1828, one year off from this calculation. Find a Grave uses 28 March 1827.",
-   "place_full": ""
-  },
-  {
-   "year": 1829,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1829",
-   "people": [
-    "shadrach-emerson"
-   ],
-   "text": "came from Pennsylvania and lived on the Mitchell Emerson farm north of Newburg (Morton’s Preston County history)",
-   "place": "Newburg, Preston County, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1835,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1835",
-   "people": [
-    "shadrach-emerson"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1839,
-   "month": 8,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "August 1839",
-   "people": [
-    "john-j-tackmann"
-   ],
-   "place": "Germany",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "1900 census: August 1839, Germany, immigrated 1867. Find a Grave uses 1839–1917.",
-   "place_full": "Germany"
-  },
-  {
-   "year": 1840,
-   "month": 10,
-   "day": 20,
-   "kind": "marriage",
-   "date_label": "20 October 1840",
-   "people": [
-    "samuel-ralston",
-    "eliza-hook-ralston"
-   ],
-   "text": "married",
-   "place": "Pendleton County",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "A user tree gives 22 October 1840, and Morton’s Highland County history gives 1841."
-  },
-  {
-   "year": 1843,
-   "month": 2,
-   "day": 14,
-   "kind": "marriage",
-   "date_label": "14 February 1843",
-   "people": [
-    "john-mcauliffe-ireland",
-    "catherine-clifford-mcauliffe"
-   ],
-   "text": "married",
-   "place": "Castleisland, County Kerry, Ireland",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1843,
-   "month": 5,
-   "day": 16,
-   "kind": "birth",
-   "date_label": "16 May 1843",
-   "people": [
-    "thomas-jefferson-ralston"
-   ],
-   "place": "Pendleton County, Virginia",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Exact date and Pendleton County birthplace are tree-reported. Age 7 in the 1850 Highland County census is consistent with a birth about 1843, and that census now confirms him as a son of Samuel and Eliza.",
-   "place_full": "Pendleton County, Virginia (now West Virginia)"
-  },
-  {
-   "year": 1845,
-   "month": 1,
-   "day": 20,
-   "kind": "birth",
-   "date_label": "20 January 1845",
-   "people": [
-    "anna-elizabeth-kahl"
-   ],
-   "place": "Appenrod, Maulbach, Alsfeld, Hessen, Germany",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Census February 1846 versus tree 20 January 1845 is a slight discrepancy; both are kept.",
-   "place_full": "Appenrod, Maulbach, Alsfeld, Hessen, Germany (tree); 1900 census: February 1846, Germany"
-  },
-  {
-   "year": 1853,
-   "month": 2,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "February 1853",
-   "people": [
-    "louise-rautenberg-tackman"
-   ],
-   "place": "Germany",
-   "confidence": "GUESS",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "1900 census: February 1853, Germany, age 47. Find a Grave uses 1852–1936.",
-   "place_full": "Germany"
-  },
-  {
-   "year": 1856,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1856",
-   "people": [
-    "john-carrier"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "Find a Grave–reported 1856–1920, pending a certificate.",
-   "place_full": ""
-  },
-  {
-   "year": 1858,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1858",
-   "people": [
-    "sophia-russo-carrier"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "Find a Grave–reported 1858–1939, pending a certificate.",
-   "place_full": ""
-  },
-  {
-   "year": 1859,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1859",
-   "people": [
-    "john-f-mcauliffe"
-   ],
-   "place": "Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "The monument gives 1859–1931. Tree dates (December 1858; died 4 May 1931, Brooklyn) remain tree-reported for the exact days.",
-   "place_full": "Indiana (1910 census); tree: December 1858, Valparaiso, Porter County, Indiana"
-  },
-  {
-   "year": 1859,
-   "month": 2,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "February 1859",
-   "people": [
-    "michael-schaefer-sr"
-   ],
-   "place": "Detroit, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Detroit, Michigan (death index); 1900 census: February 1859, Michigan, parents born Germany"
-  },
-  {
-   "year": 1859,
-   "month": 10,
-   "day": 3,
-   "kind": "birth",
-   "date_label": "3 October 1859",
-   "people": [
-    "cynthia-e-haberle"
-   ],
-   "place": "Valparaiso, Indiana area",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Valparaiso, Indiana area"
-  },
-  {
-   "year": 1864,
-   "month": 6,
-   "day": 3,
-   "kind": "birth",
-   "date_label": "3 June 1864",
-   "people": [
-    "sophia-haberle-mcauliffe"
-   ],
-   "place": "Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Indiana"
-  },
-  {
-   "year": 1867,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1867",
-   "people": [
-    "john-j-tackmann"
-   ],
-   "text": "immigrated, as recorded in the 1900 census",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ]
-  },
-  {
-   "year": 1867,
-   "month": 3,
-   "day": 17,
-   "kind": "birth",
-   "date_label": "17 March 1867",
-   "people": [
-    "tobias-a-barrett"
-   ],
-   "place": "County Waterford, Ireland",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "County Waterford, Ireland"
-  },
-  {
-   "year": 1868,
-   "month": 12,
-   "day": 25,
-   "kind": "marriage",
-   "date_label": "25 December 1868",
-   "people": [
-    "thomas-jefferson-ralston",
-    "anna-elizabeth-kahl"
-   ],
-   "text": "married",
-   "place": "Accident, Maryland",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1869,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1869",
-   "people": [
-    "mary-a-doherty-barrett"
-   ],
-   "place": "Ireland",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Age 56 at death on 12 January 1925, born about 1869.",
-   "place_full": "Ireland"
-  },
-  {
-   "year": 1871,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1871",
-   "people": [
-    "william-f-murphy"
-   ],
-   "place": "Prince Edward Island",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Age 25 at his 1 June 1897 marriage (born about 1872), consistent with the 1871 baptism.",
-   "place_full": "Prince Edward Island (baptized 27 August 1871, St. Paul’s, Sturgeon)"
-  },
-  {
-   "year": 1873,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1873",
-   "people": [
-    "michael-guszak"
-   ],
-   "place": "“Kszyszuw,” Austria / Galicia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "Illinois Northern District naturalization index: born 1873, Austria. Age 32 when Andrew was born in January 1906 (about 1873–74). 1910: age 38. 1920: age 49 (about 1871).",
-   "place_full": "“Kszyszuw,” Austria / Galicia (as written on the delayed certificate and later census)"
-  },
-  {
-   "year": 1874,
-   "month": 6,
-   "day": 20,
-   "kind": "birth",
-   "date_label": "20 June 1874",
-   "people": [
-    "george-robert-ralston"
-   ],
-   "place": "Meyersdale, Pennsylvania",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Meyersdale, Pennsylvania"
-  },
-  {
-   "year": 1876,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1876",
-   "people": [
-    "john-mcauliffe-ireland"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1876,
-   "month": 10,
-   "day": 20,
-   "kind": "birth",
-   "date_label": "20 October 1876",
-   "people": [
-    "cora-emerson-ralston"
-   ],
-   "place": "Preston County, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Her 1927 death certificate recorded the birth year as 1878 and her age as 49. The Preston County birth register (20 Oct 1876) is the better evidence.",
-   "place_full": "Preston County, West Virginia"
-  },
-  {
-   "year": 1878,
-   "month": 7,
-   "day": 27,
-   "kind": "birth",
-   "date_label": "27 July 1878",
-   "people": [
-    "blanche-alice-ralston"
-   ],
-   "place": "Mountain Lake Park, Maryland",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "A tree profile of Alice Blanche is dated 1876–1940; name order and year differ.",
-   "place_full": "Mountain Lake Park, Maryland"
-  },
-  {
-   "year": 1880,
-   "month": 5,
-   "day": 27,
-   "kind": "birth",
-   "date_label": "27 May 1880",
-   "people": [
-    "rudolph-rautenberg-tackman"
-   ],
-   "place": "Germany",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "The 1902 marriage gives age 21, born Germany. The 1910 census gives born 1881, Germany. The stone gives the years 1880–1953. Find a Grave’s New York County birthplace conflicts with the marriage and census and is not preferred.",
-   "place_full": "Germany (1902 marriage and 1910 census); Find a Grave has said New York County, 27 May 1880 — a conflict left standing"
-  },
-  {
-   "year": 1881,
-   "month": 5,
-   "day": 2,
-   "kind": "marriage",
-   "date_label": "2 May 1881",
-   "people": [
-    "john-f-mcauliffe",
-    "sophia-haberle-mcauliffe"
-   ],
-   "text": "married (Indiana marriage license)",
-   "place": "Porter County, Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1882,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1882",
-   "people": [
-    "catherine-mcauliffe"
-   ],
-   "place": "Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Indiana"
-  },
-  {
-   "year": 1882,
-   "month": 6,
-   "day": 23,
-   "kind": "death",
-   "date_label": "23 June 1882",
-   "people": [
-    "cynthia-e-haberle"
-   ],
-   "place": "Valparaiso, Porter County, Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Valparaiso, Porter County, Indiana"
-  },
-  {
-   "year": 1883,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1883",
-   "people": [
-    "katharina-elisabetha-schmehl"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1884,
-   "month": 3,
-   "day": 31,
-   "kind": "birth",
-   "date_label": "31 March 1884",
-   "people": [
-    "george-sagadin"
-   ],
-   "place": "Austria",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "A Cirkovce, Slovenia, parish-search lead exists because Sagadin and Mesarič are associated with that village and his second wife is placed there on Find a Grave; the village itself is unproved as his birthplace.",
-   "place_full": "Austria (1905 marriage); later census: Yugoslavia"
-  },
-  {
-   "year": 1885,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1885",
-   "people": [
-    "peter-kehl"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1885,
-   "month": 3,
-   "day": 2,
-   "kind": "birth",
-   "date_label": "2 March 1885",
-   "people": [
-    "flora-carrier-tackman"
-   ],
-   "place": "Essexville, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "The 1902 marriage gives birthplace Essexville and age 18. Exact day 2 March 1885 is Find a Grave–reported pending a birth certificate; the stone confirms the years 1885–1940.",
-   "place_full": "Essexville, Michigan (marriage); Find a Grave also gives 2 March 1885, Bay City"
-  },
-  {
-   "year": 1887,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1887",
-   "people": [
-    "mary-kmetec-sagadin"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "Years 1887–1964 are confirmed from the joint stone at Saint Leo’s. Find a Grave has placed her birth in Cirkovce — useful as a parish-search lead, not treated as proved here.",
-   "place_full": ""
-  },
-  {
-   "year": 1887,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1887",
-   "people": [
-    "eliza-hook-ralston"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1889,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1889",
-   "people": [
-    "mary-a-doherty-barrett"
-   ],
-   "text": "arrived in the United States, as recorded in the 1920 census",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1891,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1891",
-   "people": [
-    "tobias-a-barrett"
-   ],
-   "text": "arrived in Boston from Ireland (passenger list)",
-   "place": "Boston, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1893,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1893",
-   "people": [
-    "tobias-a-barrett"
-   ],
-   "text": "arrived, as recorded in the 1920 census (the passenger list gives 1891)",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1893,
-   "month": 9,
-   "day": 10,
-   "kind": "marriage",
-   "date_label": "10 September 1893",
-   "people": [
-    "tobias-a-barrett",
-    "mary-costello-barrett"
-   ],
-   "text": "married",
-   "place": "Boston, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1895,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1895",
-   "people": [
-    "samuel-ralston"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1895,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1895",
-   "people": [
-    "mary-barrett-1895"
-   ],
-   "place": "Boston, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Massachusetts vital record vol. 456, p. 353.",
-   "place_full": "Boston, Massachusetts"
-  },
-  {
-   "year": 1895,
-   "month": 11,
-   "day": 19,
-   "kind": "move",
-   "date_label": "19 November 1895",
-   "people": [
-    "tobias-a-barrett"
-   ],
-   "text": "became a naturalized citizen",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1896,
-   "month": 4,
-   "day": 1,
-   "kind": "birth",
-   "date_label": "1 April 1896",
-   "people": [
-    "james-j-barrett"
-   ],
-   "place": "Boston",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Boston (East Boston), Suffolk County, Massachusetts"
-  },
-  {
-   "year": 1896,
-   "month": 11,
-   "day": 21,
-   "kind": "birth",
-   "date_label": "21 November 1896",
-   "people": [
-    "eileen-m-mcauliffe-ralston"
-   ],
-   "place": "Illinois",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "The 1910 census and some FamilySearch tree / memorial titles use the middle initial L (“Eilleen L.”); the stone and the 1950 census say M. Both are recorded.",
-   "place_full": "Illinois"
-  },
-  {
-   "year": 1897,
-   "month": 6,
-   "day": 1,
-   "kind": "marriage",
-   "date_label": "1 June 1897",
-   "people": [
-    "william-f-murphy",
-    "elizabeth-a-rourke-murphy"
-   ],
-   "text": "married",
-   "place": "Cambridge, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1898,
-   "month": 8,
-   "day": 22,
-   "kind": "birth",
-   "date_label": "22 August 1898",
-   "people": [
-    "michael-joseph-barrett"
-   ],
-   "place": "Boston",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "A Basilica of Saint Mary parish article wrote 1896–1984. The stone, SSDI, Navy Registers, birth record, and death certificate all support 1898. The 1896 figure is a discrepancy in a secondary parish article, not a second birth record.",
-   "place_full": "Boston (East Boston), Suffolk County, Massachusetts"
-  },
-  {
-   "year": 1899,
-   "month": 8,
-   "day": 16,
-   "kind": "death",
-   "date_label": "16 August 1899",
-   "people": [
-    "thomas-jefferson-ralston"
-   ],
-   "place": "Deer Park, Garrett County, Maryland",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Exact date is tree-reported. A 1900 census shows his likely wife Elizabeth as a widow, so he died before 1 June 1900 if he is that husband.",
-   "place_full": "Deer Park, Garrett County, Maryland"
-  },
-  {
-   "year": 1899,
-   "month": 9,
-   "day": 2,
-   "kind": "birth",
-   "date_label": "2 September 1899",
-   "people": [
-    "beulah-virginia-ralston-yourison"
-   ],
-   "place": "Douglas, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Douglas, West Virginia"
-  },
-  {
-   "year": 1900,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1900",
-   "people": [
-    "michael-guszak",
-    "sophia-koziol-guszak"
-   ],
-   "text": "immigrated, as recorded in the 1910 census (the 1920 census says 1901)",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ]
-  },
-  {
-   "year": 1900,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1900",
-   "people": [
-    "mary-costello-barrett"
-   ],
-   "place": "Boston, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Massachusetts vital record vol. 507, p. 458.",
-   "place_full": "Boston, Massachusetts; burial Malden"
-  },
-  {
-   "year": 1901,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1901",
-   "people": [
-    "agnes-m-mcauliffe"
-   ],
-   "place": "New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "New York"
-  },
-  {
-   "year": 1901,
-   "month": 7,
-   "day": 29,
-   "kind": "birth",
-   "date_label": "29 July 1901",
-   "people": [
-    "emery-ellsworth-ralston"
-   ],
-   "place": "Douglas, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "The McAuliffe monument gives the year 1900; the 1950 census age 50 would point to about 1899–1900. The WWII draft card and SSDI support 29 July 1901.",
-   "place_full": "Douglas, West Virginia"
-  },
-  {
-   "year": 1901,
-   "month": 11,
-   "day": 20,
-   "kind": "birth",
-   "date_label": "20 November 1901",
-   "people": [
-    "margaret-mary-murphy-barrett"
-   ],
-   "place": "Cambridge, Middlesex County, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Cambridge, Middlesex County, Massachusetts"
-  },
-  {
-   "year": 1902,
-   "month": 3,
-   "day": 26,
-   "kind": "marriage",
-   "date_label": "26 March 1902",
-   "people": [
-    "rudolph-rautenberg-tackman",
-    "flora-carrier-tackman"
-   ],
-   "text": "married",
-   "place": "Bay City, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ]
-  },
-  {
-   "year": 1905,
-   "month": 12,
-   "day": 2,
-   "kind": "marriage",
-   "date_label": "2 December 1905",
-   "people": [
-    "george-sagadin",
-    "mary-nemeth-sagadin"
-   ],
-   "text": "married",
-   "place": "Milwaukee, Wisconsin",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ]
-  },
-  {
-   "year": 1906,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1906",
-   "people": [
-    "mabel-may-tackman-schaefer"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "note": "Find a Grave link 1906–1988; census ages (33 in 1940, 43 in 1950) are consistent with about 1906–07. Exact days not confirmed from a certificate in the research file.",
-   "place_full": ""
-  },
-  {
-   "year": 1906,
-   "month": 1,
-   "day": 26,
-   "kind": "birth",
-   "date_label": "26 January 1906",
-   "people": [
-    "andrew-adam-gusack"
-   ],
-   "place": "Chicago, Cook County, Illinois",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "A delayed birth certificate filed 28 October 1941 (certificate 94817) uses 26 January 1906. Find a Grave and earlier notes used 24 January 1906. Treated as the same man, with a two-day conflict left standing. Prefer neither day until a contemporary 1906 record or the certificate image is read.",
-   "place_full": "Chicago, Cook County, Illinois"
-  },
-  {
-   "year": 1907,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1907",
-   "people": [
-    "frank-guy-sagadin"
-   ],
-   "place": "Wisconsin",
-   "confidence": null,
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": "Wisconsin (1910 census age 2; a query gives 11 Nov 1907, West Allis — not independently confirmed here)"
-  },
-  {
-   "year": 1908,
-   "month": 3,
-   "day": 18,
-   "kind": "death",
-   "date_label": "18 March 1908",
-   "people": [
-    "joseph-a-haberle"
-   ],
-   "place": "Valparaiso, Porter County, Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Valparaiso, Porter County, Indiana"
-  },
-  {
-   "year": 1908,
-   "month": 4,
-   "day": 11,
-   "kind": "death",
-   "date_label": "11 April 1908",
-   "people": [
-    "cynthia-gast-haberle"
-   ],
-   "place": "Valparaiso, Porter County, Indiana",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Valparaiso, Porter County, Indiana"
-  },
-  {
-   "year": 1909,
-   "month": 3,
-   "day": 12,
-   "kind": "death",
-   "date_label": "12 March 1909",
-   "people": [
-    "mitchell-emerson"
-   ],
-   "place": "Newburg, Preston County, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Newburg, Preston County, West Virginia"
-  },
-  {
-   "year": 1909,
-   "month": 10,
-   "day": 19,
-   "kind": "birth",
-   "date_label": "19 October 1909",
-   "people": [
-    "marie-cecile-sagadin-gusack"
-   ],
-   "place": "West Allis, Milwaukee County, Wisconsin",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "Find a Grave–reported pending a certificate; consistent with the 1910 census infant Mary, age 0, in George Sagadin’s household, and with James’s 1931 birth (mother Marie Sagadin, 21, born Milwaukee).",
-   "place_full": "West Allis, Milwaukee County, Wisconsin"
-  },
-  {
-   "year": 1915,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1915",
-   "people": [
-    "catherine-clifford-mcauliffe"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1917,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1917",
-   "people": [
-    "john-j-tackmann"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1918,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1918",
-   "people": [
-    "george-a-sagadin"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1920,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1920",
-   "people": [
-    "george-a-sagadin"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1920,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1920",
-   "people": [
-    "john-carrier"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1921,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1921",
-   "people": [
-    "arthur-f-maag"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1922,
-   "month": 10,
-   "day": 31,
-   "kind": "marriage",
-   "date_label": "31 October 1922",
-   "people": [
-    "george-sagadin",
-    "mary-kmetec-sagadin"
-   ],
-   "text": "married (his second marriage)",
-   "place": "Chicago, Illinois",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ]
-  },
-  {
-   "year": 1923,
-   "month": 10,
-   "day": 1,
-   "kind": "marriage",
-   "date_label": "1 October 1923",
-   "people": [
-    "michael-joseph-barrett",
-    "margaret-mary-murphy-barrett"
-   ],
-   "text": "married",
-   "place": "Medford, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1924,
-   "month": 9,
-   "day": 10,
-   "kind": "birth",
-   "date_label": "10 September 1924",
-   "people": [
-    "betty-barrett-maag"
-   ],
-   "place": "Medford, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Medford, Massachusetts"
-  },
-  {
-   "year": 1925,
-   "month": 1,
-   "day": 12,
-   "kind": "death",
-   "date_label": "12 January 1925",
-   "people": [
-    "mary-a-doherty-barrett"
-   ],
-   "place": "Boston, Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Boston, Massachusetts"
-  },
-  {
-   "year": 1926,
-   "month": 0,
-   "day": 0,
-   "kind": "marriage",
-   "date_label": "1926",
-   "people": [
-    "beulah-virginia-ralston-yourison",
-    "frank-b-yourison"
-   ],
-   "text": "married",
-   "place": "Ohio County, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ]
-  },
-  {
-   "year": 1927,
-   "month": 9,
-   "day": 2,
-   "kind": "death",
-   "date_label": "2 September 1927",
-   "people": [
-    "cora-emerson-ralston"
-   ],
-   "place": "Spencer, Roane County, West Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Spencer, Roane County, West Virginia (State Hospital); burial place recorded as Newburg (Newbery)"
-  },
-  {
-   "year": 1927,
-   "month": 11,
-   "day": 23,
-   "kind": "birth",
-   "date_label": "23 November 1927",
-   "people": [
-    "william-j-barrett"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Birthplace was not found in the research file (the 1927 gap between Medford and Providence County remains open).",
-   "place_full": ""
-  },
-  {
-   "year": 1927,
-   "month": 11,
-   "day": 28,
-   "kind": "death",
-   "date_label": "28 November 1927",
-   "people": [
-    "tobias-a-barrett"
-   ],
-   "place": "Massachusetts",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "Massachusetts Catholic Order of Foresters death-claim index; a civil death certificate has not yet been read.",
-   "place_full": "Massachusetts (East Boston court; exact place of death not on the index)"
-  },
-  {
-   "year": 1928,
-   "month": 0,
-   "day": 0,
-   "kind": "birth",
-   "date_label": "1928",
-   "people": [
-    "betty-gillum-barrett"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1929,
-   "month": 9,
-   "day": 21,
-   "kind": "marriage",
-   "date_label": "21 September 1929",
-   "people": [
-    "andrew-adam-gusack",
-    "marie-cecile-sagadin-gusack"
-   ],
-   "text": "married",
-   "place": "Cook County, Illinois",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ]
-  },
-  {
-   "year": 1930,
-   "month": 7,
-   "day": 21,
-   "kind": "birth",
-   "date_label": "21 July 1930",
-   "people": [
-    "john-j-ralston-sr"
-   ],
-   "place": "Brooklyn, New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Brooklyn, New York"
-  },
-  {
-   "year": 1931,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1931",
-   "people": [
-    "john-f-mcauliffe"
-   ],
-   "place": "Brooklyn, New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Brooklyn, New York (monument; tree: 4 May 1931)"
-  },
-  {
-   "year": 1931,
-   "month": 2,
-   "day": 7,
-   "kind": "birth",
-   "date_label": "7 February 1931",
-   "people": [
-    "james-andrew-gusack"
-   ],
-   "place": "Chicago",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": "Chicago (Cicero), Cook County, Illinois"
-  },
-  {
-   "year": 1931,
-   "month": 9,
-   "day": 4,
-   "kind": "birth",
-   "date_label": "4 September 1931",
-   "people": [
-    "mary-bernadette-barrett-ralston"
-   ],
-   "place": "Providence County, Rhode Island",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Providence County, Rhode Island"
-  },
-  {
-   "year": 1934,
-   "month": 0,
-   "day": 0,
-   "kind": "move",
-   "date_label": "1934",
-   "people": [
-    "michael-joseph-barrett",
-    "margaret-mary-murphy-barrett",
-    "mary-bernadette-barrett-ralston",
-    "betty-barrett-maag"
-   ],
-   "text": "moved to Alexandria, Virginia (from Betty Barrett Maag’s 2017 obituary)",
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1934,
-   "month": 2,
-   "day": 1,
-   "kind": "birth",
-   "date_label": "1 February 1934",
-   "people": [
-    "lila-l-schaefer-gusack"
-   ],
-   "place": "Essexville, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Essexville, Michigan"
-  },
-  {
-   "year": 1934,
-   "month": 3,
-   "day": 6,
-   "kind": "death",
-   "date_label": "6 March 1934",
-   "people": [
-    "anna-elizabeth-kahl"
-   ],
-   "place": "Johnstown, Pennsylvania",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Johnstown, Pennsylvania; buried Deer Park (tree)"
-  },
-  {
-   "year": 1936,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1936",
-   "people": [
-    "louise-rautenberg-tackman"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1936,
-   "month": 12,
-   "day": 0,
-   "kind": "death",
-   "date_label": "December 1936",
-   "people": [
-    "jefferson-l-ralston"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Found dead in bed at the Bishoff House; death in December 1936 is supported by the 24 December 1936 notice. Memorial/tree date 18 December 1936 remains memorial/tree.",
-   "place_full": ""
-  },
-  {
-   "year": 1939,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1939",
-   "people": [
-    "sophia-russo-carrier"
-   ],
-   "place": "",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1939,
-   "month": 2,
-   "day": 5,
-   "kind": "birth",
-   "date_label": "5 February 1939",
-   "people": [
-    "ursula-catherine-schaefer-reou"
-   ],
-   "place": "Bay City, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Bay City, Michigan"
-  },
-  {
-   "year": 1940,
-   "month": 11,
-   "day": 27,
-   "kind": "death",
-   "date_label": "27 November 1940",
-   "people": [
-    "flora-carrier-tackman"
-   ],
-   "place": "Bay City, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Bay City, Michigan (Find a Grave; year 1940 confirmed from the stone)"
-  },
-  {
-   "year": 1942,
-   "month": 1,
-   "day": 7,
-   "kind": "death",
-   "date_label": "7 January 1942",
-   "people": [
-    "sophia-haberle-mcauliffe"
-   ],
-   "place": "Brooklyn, New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Brooklyn, New York"
-  },
-  {
-   "year": 1942,
-   "month": 9,
-   "day": 12,
-   "kind": "death",
-   "date_label": "12 September 1942",
-   "people": [
-    "agnes-m-mcauliffe"
-   ],
-   "place": "Brooklyn, New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Brooklyn, New York"
-  },
-  {
-   "year": 1945,
-   "month": 0,
-   "day": 0,
-   "kind": "marriage",
-   "date_label": "1945",
-   "people": [
-    "betty-barrett-maag",
-    "arthur-f-maag"
-   ],
-   "text": "married after his return from overseas duty",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1951,
-   "month": 2,
-   "day": 16,
-   "kind": "death",
-   "date_label": "16 February 1951",
-   "people": [
-    "michael-schaefer-sr"
-   ],
-   "place": "Bay City, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Bay City, Michigan"
-  },
-  {
-   "year": 1953,
-   "month": 5,
-   "day": 6,
-   "kind": "death",
-   "date_label": "6 May 1953",
-   "people": [
-    "rudolph-rautenberg-tackman"
-   ],
-   "place": "Bay City, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Bay City, Michigan (Find a Grave; year 1953 confirmed from the stone)"
-  },
-  {
-   "year": 1956,
-   "month": 11,
-   "day": 24,
-   "kind": "marriage",
-   "date_label": "24 November 1956",
-   "people": [
-    "john-j-ralston-sr",
-    "mary-bernadette-barrett-ralston"
-   ],
-   "text": "married",
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston",
-    "Barrett"
-   ]
-  },
-  {
-   "year": 1957,
-   "month": 10,
-   "day": 5,
-   "kind": "marriage",
-   "date_label": "5 October 1957",
-   "people": [
-    "james-andrew-gusack",
-    "lila-l-schaefer-gusack"
-   ],
-   "text": "married",
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack",
-    "Schaefer"
-   ],
-   "note": "The place was not indexed in the record used."
-  },
-  {
-   "year": 1958,
-   "month": 5,
-   "day": 2,
-   "kind": "birth",
-   "date_label": "2 May 1958",
-   "people": [
-    "john-joseph-ralston-jr"
-   ],
-   "place": "Washington, District of Columbia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston",
-    "Barrett"
-   ],
-   "place_full": "Washington, District of Columbia"
-  },
-  {
-   "year": 1961,
-   "month": 7,
-   "day": 2,
-   "kind": "death",
-   "date_label": "2 July 1961",
-   "people": [
-    "george-sagadin"
-   ],
-   "place": "Marinette County, Wisconsin",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": "Marinette County, Wisconsin (Wisconsin death index and burial at Saint Leo’s, Pound); an earlier Illinois death index was not discarded and may be a different event, a filing, or a conflict"
-  },
-  {
-   "year": 1963,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1963",
-   "people": [
-    "james-j-barrett"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "A FamilySearch obituary index is dated 16 December 1963; the notice was not opened, so the exact day of death is not treated as proved.",
-   "place_full": ""
-  },
-  {
-   "year": 1964,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1964",
-   "people": [
-    "catherine-mcauliffe"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1964,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1964",
-   "people": [
-    "mary-kmetec-sagadin"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1973,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1973",
-   "people": [
-    "frank-guy-sagadin"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1973,
-   "month": 10,
-   "day": 0,
-   "kind": "death",
-   "date_label": "October 1973",
-   "people": [
-    "emery-ellsworth-ralston"
-   ],
-   "place": "Brooklyn, New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "note": "Some compiled SSDI tables print 1 Oct 1973; in older Death Master File month-only deaths the day 1 is often a default. The stone gives the year 1973.",
-   "place_full": "Brooklyn, New York (last residence ZIP 11209, Bay Ridge)"
-  },
-  {
-   "year": 1984,
-   "month": 12,
-   "day": 14,
-   "kind": "death",
-   "date_label": "14 December 1984",
-   "people": [
-    "michael-joseph-barrett"
-   ],
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Alexandria, Virginia"
-  },
-  {
-   "year": 1987,
-   "month": 6,
-   "day": 6,
-   "kind": "death",
-   "date_label": "6 June 1987",
-   "people": [
-    "eileen-m-mcauliffe-ralston"
-   ],
-   "place": "New York",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "New York (buried Saint John Cemetery, Queens)"
-  },
-  {
-   "year": 1988,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "1988",
-   "people": [
-    "mabel-may-tackman-schaefer"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1990,
-   "month": 3,
-   "day": 7,
-   "kind": "death",
-   "date_label": "7 March 1990",
-   "people": [
-    "beulah-virginia-ralston-yourison"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 1990,
-   "month": 10,
-   "day": 10,
-   "kind": "death",
-   "date_label": "10 October 1990",
-   "people": [
-    "marie-cecile-sagadin-gusack"
-   ],
-   "place": "Grand Rapids Township, Kent County, Michigan",
-   "confidence": "TREE-REPORTED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "Find a Grave–reported pending a certificate or a readable obituary. A Newspapers.com index points to a Grand Rapids Press item on 4 May 1990, page 21, which was not read (and is earlier than the 10 October death date on the memorial — possibly a different item).",
-   "place_full": "Grand Rapids Township, Kent County, Michigan"
-  },
-  {
-   "year": 1996,
-   "month": 4,
-   "day": 3,
-   "kind": "death",
-   "date_label": "3 April 1996",
-   "people": [
-    "john-j-ralston-sr"
-   ],
-   "place": "Springfield, Fairfax County, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston"
-   ],
-   "place_full": "Springfield, Fairfax County, Virginia"
-  },
-  {
-   "year": 1997,
-   "month": 4,
-   "day": 21,
-   "kind": "death",
-   "date_label": "21 April 1997",
-   "people": [
-    "margaret-mary-murphy-barrett"
-   ],
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Alexandria, Virginia (last residence ZIP 22314-4939)"
-  },
-  {
-   "year": 1998,
-   "month": 7,
-   "day": 25,
-   "kind": "death",
-   "date_label": "25 July 1998",
-   "people": [
-    "lila-l-schaefer-gusack"
-   ],
-   "place": "Woodbridge, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Woodbridge, Virginia (of Williamsburg)"
-  },
-  {
-   "year": 1999,
-   "month": 2,
-   "day": 6,
-   "kind": "death",
-   "date_label": "6 February 1999",
-   "people": [
-    "ursula-catherine-schaefer-reou"
-   ],
-   "place": "Bay County, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Schaefer"
-   ],
-   "place_full": "Bay County, Michigan"
-  },
-  {
-   "year": 2000,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "2000",
-   "people": [
-    "arthur-f-maag"
-   ],
-   "place": "",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 2002,
-   "month": 7,
-   "day": 26,
-   "kind": "death",
-   "date_label": "26 July 2002",
-   "people": [
-    "andrew-adam-gusack"
-   ],
-   "place": "Grand Rapids, Kent County, Michigan",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "note": "Find a Grave gives 26 July 2002. An index snippet of the Grand Rapids Press said “Sunday July 27, 2002,” but 27 July 2002 was a Saturday (26 July was a Friday). Age 96 in July 2002 is consistent with a 1906 birth. The flat marker reads only 1906–2002.",
-   "place_full": "Grand Rapids, Kent County, Michigan"
-  },
-  {
-   "year": 2009,
-   "month": 1,
-   "day": 26,
-   "kind": "death",
-   "date_label": "26 January 2009",
-   "people": [
-    "william-j-barrett"
-   ],
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Alexandria, Virginia"
-  },
-  {
-   "year": 2009,
-   "month": 2,
-   "day": 25,
-   "kind": "death",
-   "date_label": "25 February 2009",
-   "people": [
-    "mary-bernadette-barrett-ralston"
-   ],
-   "place": "Alexandria, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "note": "AncientFaces lists Arlington; the Everly-Wheatley stub lists Alexandria. Both can be true (residence vs. funeral city).",
-   "place_full": "Alexandria, Virginia (funeral-home stub); also listed with Arlington, Virginia"
-  },
-  {
-   "year": 2015,
-   "month": 0,
-   "day": 0,
-   "kind": "death",
-   "date_label": "2015",
-   "people": [
-    "betty-gillum-barrett"
-   ],
-   "place": "",
-   "confidence": null,
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": ""
-  },
-  {
-   "year": 2017,
-   "month": 4,
-   "day": 15,
-   "kind": "death",
-   "date_label": "15 April 2017",
-   "people": [
-    "betty-barrett-maag"
-   ],
-   "place": "Alexandria, Virginia area",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Barrett"
-   ],
-   "place_full": "Alexandria, Virginia area (funeral at St. Mary’s Church)"
-  },
-  {
-   "year": 2024,
-   "month": 4,
-   "day": 13,
-   "kind": "death",
-   "date_label": "13 April 2024",
-   "people": [
-    "james-andrew-gusack"
-   ],
-   "place": "Tarpon Springs, Pinellas County, Florida",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Gusack"
-   ],
-   "place_full": "Tarpon Springs, Pinellas County, Florida"
-  },
-  {
-   "year": 2024,
-   "month": 4,
-   "day": 19,
-   "kind": "death",
-   "date_label": "19 April 2024",
-   "people": [
-    "john-joseph-ralston-jr"
-   ],
-   "place": "Arlington, Virginia",
-   "confidence": "CONFIRMED",
-   "branches": [
-    "Ralston",
-    "Barrett"
-   ],
-   "place_full": "Arlington, Virginia (of Arlington; died of complications of pancreatic cancer)"
-  }
- ],
- "world": [
-  {
-   "year": 1861,
-   "text": "The American Civil War begins"
-  },
-  {
-   "year": 1865,
-   "text": "The Civil War ends"
-  },
-  {
-   "year": 1914,
-   "text": "The First World War begins in Europe"
-  },
-  {
-   "year": 1917,
-   "text": "The United States enters the First World War"
-  },
-  {
-   "year": 1918,
-   "text": "The First World War ends"
-  },
-  {
-   "year": 1929,
-   "text": "The stock market crash begins the Great Depression"
-  },
-  {
-   "year": 1939,
-   "text": "The Second World War begins in Europe"
-  },
-  {
-   "year": 1941,
-   "text": "The United States enters the Second World War"
-  },
-  {
-   "year": 1945,
-   "text": "The Second World War ends"
-  }
- ]
+  "note": "Family events built only from dates in data/people.json. Living relatives are not included.",
+  "entries": [
+    {
+      "year": 1794,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1794",
+      "people": [
+        "shadrach-emerson"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1801,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1801",
+      "people": [
+        "john-mcauliffe-ireland"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1805,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1805",
+      "people": [
+        "katharina-elisabetha-schmehl"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1811,
+      "month": 9,
+      "day": 10,
+      "kind": "marriage",
+      "date_label": "10 September 1811",
+      "people": [
+        "samuel-ralston-elder",
+        "ann-curry-ralston"
+      ],
+      "text": "married",
+      "place": "Augusta County, Virginia",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1812,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1812",
+      "people": [
+        "peter-kehl"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1817,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1817",
+      "people": [
+        "catherine-clifford-mcauliffe"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1821,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1821",
+      "people": [
+        "samuel-ralston"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Tree: 1821–1895 (FamilySearch L7G4-VNW). Age 31 in 1850 and 39 in 1860 (born Highland, per the 1860 index). A DNA-project page has used 1819–1894. Those compiled years are not treated as exact.",
+      "place_full": ""
+    },
+    {
+      "year": 1821,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1821",
+      "people": [
+        "eliza-hook-ralston"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Tree: 1821–1887 (LCR4-MPF). Age 31 in 1850.",
+      "place_full": ""
+    },
+    {
+      "year": 1824,
+      "month": 2,
+      "day": 4,
+      "kind": "birth",
+      "date_label": "4 February 1824",
+      "people": [
+        "cynthia-gast-haberle"
+      ],
+      "place": "Germany",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Germany (per Sophia’s death certificate)"
+    },
+    {
+      "year": 1825,
+      "month": 11,
+      "day": 11,
+      "kind": "birth",
+      "date_label": "11 November 1825",
+      "people": [
+        "joseph-a-haberle"
+      ],
+      "place": "Germany",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Germany"
+    },
+    {
+      "year": 1827,
+      "month": 3,
+      "day": 28,
+      "kind": "birth",
+      "date_label": "28 March 1827",
+      "people": [
+        "mitchell-emerson"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Calculated from the death record (age 81 years, 11 months, 12 days on 12 Mar 1909). Morton’s sketch gives the birth year 1828, one year off from this calculation. Find a Grave uses 28 March 1827.",
+      "place_full": ""
+    },
+    {
+      "year": 1829,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1829",
+      "people": [
+        "shadrach-emerson"
+      ],
+      "text": "came from Pennsylvania and lived on the Mitchell Emerson farm north of Newburg (Morton’s Preston County history)",
+      "place": "Newburg, Preston County, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1835,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1835",
+      "people": [
+        "shadrach-emerson"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1839,
+      "month": 8,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "August 1839",
+      "people": [
+        "john-j-tackmann"
+      ],
+      "place": "Germany",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "1900 census: August 1839, Germany, immigrated 1867. Find a Grave uses 1839–1917.",
+      "place_full": "Germany"
+    },
+    {
+      "year": 1840,
+      "month": 10,
+      "day": 20,
+      "kind": "marriage",
+      "date_label": "20 October 1840",
+      "people": [
+        "samuel-ralston",
+        "eliza-hook-ralston"
+      ],
+      "text": "married",
+      "place": "Pendleton County",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "A user tree gives 22 October 1840, and Morton’s Highland County history gives 1841."
+    },
+    {
+      "year": 1843,
+      "month": 2,
+      "day": 14,
+      "kind": "marriage",
+      "date_label": "14 February 1843",
+      "people": [
+        "john-mcauliffe-ireland",
+        "catherine-clifford-mcauliffe"
+      ],
+      "text": "married",
+      "place": "Castleisland, County Kerry, Ireland",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1843,
+      "month": 5,
+      "day": 16,
+      "kind": "birth",
+      "date_label": "16 May 1843",
+      "people": [
+        "thomas-jefferson-ralston"
+      ],
+      "place": "Pendleton County, Virginia",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Exact date and Pendleton County birthplace are tree-reported. Age 7 in the 1850 Highland County census is consistent with a birth about 1843, and that census now confirms him as a son of Samuel and Eliza.",
+      "place_full": "Pendleton County, Virginia (now West Virginia)"
+    },
+    {
+      "year": 1845,
+      "month": 1,
+      "day": 20,
+      "kind": "birth",
+      "date_label": "20 January 1845",
+      "people": [
+        "anna-elizabeth-kahl"
+      ],
+      "place": "Appenrod, Maulbach, Alsfeld, Hessen, Germany",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Census February 1846 versus tree 20 January 1845 is a slight discrepancy; both are kept.",
+      "place_full": "Appenrod, Maulbach, Alsfeld, Hessen, Germany (tree); 1900 census: February 1846, Germany"
+    },
+    {
+      "year": 1853,
+      "month": 2,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "February 1853",
+      "people": [
+        "louise-rautenberg-tackman"
+      ],
+      "place": "Germany",
+      "confidence": "GUESS",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "1900 census: February 1853, Germany, age 47. Find a Grave uses 1852–1936.",
+      "place_full": "Germany"
+    },
+    {
+      "year": 1856,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1856",
+      "people": [
+        "john-carrier"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "Find a Grave–reported 1856–1920, pending a certificate.",
+      "place_full": ""
+    },
+    {
+      "year": 1858,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1858",
+      "people": [
+        "sophia-russo-carrier"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "Find a Grave–reported 1858–1939, pending a certificate.",
+      "place_full": ""
+    },
+    {
+      "year": 1859,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1859",
+      "people": [
+        "john-f-mcauliffe"
+      ],
+      "place": "Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "The monument gives 1859–1931. Tree dates (December 1858; died 4 May 1931, Brooklyn) remain tree-reported for the exact days.",
+      "place_full": "Indiana (1910 census); tree: December 1858, Valparaiso, Porter County, Indiana"
+    },
+    {
+      "year": 1859,
+      "month": 2,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "February 1859",
+      "people": [
+        "michael-schaefer-sr"
+      ],
+      "place": "Detroit, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Detroit, Michigan (death index); 1900 census: February 1859, Michigan, parents born Germany"
+    },
+    {
+      "year": 1859,
+      "month": 10,
+      "day": 3,
+      "kind": "birth",
+      "date_label": "3 October 1859",
+      "people": [
+        "cynthia-e-haberle"
+      ],
+      "place": "Valparaiso, Indiana area",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Valparaiso, Indiana area"
+    },
+    {
+      "year": 1864,
+      "month": 6,
+      "day": 3,
+      "kind": "birth",
+      "date_label": "3 June 1864",
+      "people": [
+        "sophia-haberle-mcauliffe"
+      ],
+      "place": "Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Indiana"
+    },
+    {
+      "year": 1867,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1867",
+      "people": [
+        "john-j-tackmann"
+      ],
+      "text": "immigrated, as recorded in the 1900 census",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ]
+    },
+    {
+      "year": 1867,
+      "month": 3,
+      "day": 17,
+      "kind": "birth",
+      "date_label": "17 March 1867",
+      "people": [
+        "tobias-a-barrett"
+      ],
+      "place": "County Waterford, Ireland",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "County Waterford, Ireland"
+    },
+    {
+      "year": 1868,
+      "month": 12,
+      "day": 25,
+      "kind": "marriage",
+      "date_label": "25 December 1868",
+      "people": [
+        "thomas-jefferson-ralston",
+        "anna-elizabeth-kahl"
+      ],
+      "text": "married",
+      "place": "Accident, Maryland",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1869,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1869",
+      "people": [
+        "mary-a-doherty-barrett"
+      ],
+      "place": "Ireland",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Age 56 at death on 12 January 1925, born about 1869.",
+      "place_full": "Ireland"
+    },
+    {
+      "year": 1871,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1871",
+      "people": [
+        "william-f-murphy"
+      ],
+      "place": "Prince Edward Island",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Age 25 at his 1 June 1897 marriage (born about 1872), consistent with the 1871 baptism.",
+      "place_full": "Prince Edward Island (baptized 27 August 1871, St. Paul’s, Sturgeon)"
+    },
+    {
+      "year": 1873,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1873",
+      "people": [
+        "michael-guszak"
+      ],
+      "place": "“Kszyszuw,” Austria / Galicia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "Illinois Northern District naturalization index: born 1873, Austria. Age 32 when Andrew was born in January 1906 (about 1873–74). 1910: age 38. 1920: age 49 (about 1871).",
+      "place_full": "“Kszyszuw,” Austria / Galicia (as written on the delayed certificate and later census)"
+    },
+    {
+      "year": 1874,
+      "month": 6,
+      "day": 20,
+      "kind": "birth",
+      "date_label": "20 June 1874",
+      "people": [
+        "george-robert-ralston"
+      ],
+      "place": "Meyersdale, Pennsylvania",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Meyersdale, Pennsylvania"
+    },
+    {
+      "year": 1876,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1876",
+      "people": [
+        "john-mcauliffe-ireland"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1876,
+      "month": 10,
+      "day": 20,
+      "kind": "birth",
+      "date_label": "20 October 1876",
+      "people": [
+        "cora-emerson-ralston"
+      ],
+      "place": "Preston County, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Her 1927 death certificate recorded the birth year as 1878 and her age as 49. The Preston County birth register (20 Oct 1876) is the better evidence.",
+      "place_full": "Preston County, West Virginia"
+    },
+    {
+      "year": 1878,
+      "month": 7,
+      "day": 27,
+      "kind": "birth",
+      "date_label": "27 July 1878",
+      "people": [
+        "blanche-alice-ralston"
+      ],
+      "place": "Mountain Lake Park, Maryland",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "A tree profile of Alice Blanche is dated 1876–1940; name order and year differ.",
+      "place_full": "Mountain Lake Park, Maryland"
+    },
+    {
+      "year": 1880,
+      "month": 5,
+      "day": 27,
+      "kind": "birth",
+      "date_label": "27 May 1880",
+      "people": [
+        "rudolph-rautenberg-tackman"
+      ],
+      "place": "Germany",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "The 1902 marriage gives age 21, born Germany. The 1910 census gives born 1881, Germany. The stone gives the years 1880–1953. Find a Grave’s New York County birthplace conflicts with the marriage and census and is not preferred.",
+      "place_full": "Germany (1902 marriage and 1910 census); Find a Grave has said New York County, 27 May 1880 — a conflict left standing"
+    },
+    {
+      "year": 1881,
+      "month": 5,
+      "day": 2,
+      "kind": "marriage",
+      "date_label": "2 May 1881",
+      "people": [
+        "john-f-mcauliffe",
+        "sophia-haberle-mcauliffe"
+      ],
+      "text": "married (Indiana marriage license)",
+      "place": "Porter County, Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1882,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1882",
+      "people": [
+        "catherine-mcauliffe"
+      ],
+      "place": "Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Indiana"
+    },
+    {
+      "year": 1882,
+      "month": 6,
+      "day": 23,
+      "kind": "death",
+      "date_label": "23 June 1882",
+      "people": [
+        "cynthia-e-haberle"
+      ],
+      "place": "Valparaiso, Porter County, Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Valparaiso, Porter County, Indiana"
+    },
+    {
+      "year": 1883,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1883",
+      "people": [
+        "katharina-elisabetha-schmehl"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1884,
+      "month": 3,
+      "day": 31,
+      "kind": "birth",
+      "date_label": "31 March 1884",
+      "people": [
+        "george-sagadin"
+      ],
+      "place": "Austria",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "A Cirkovce, Slovenia, parish-search lead exists because Sagadin and Mesarič are associated with that village and his second wife is placed there on Find a Grave; the village itself is unproved as his birthplace.",
+      "place_full": "Austria (1905 marriage); later census: Yugoslavia"
+    },
+    {
+      "year": 1885,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1885",
+      "people": [
+        "peter-kehl"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1885,
+      "month": 3,
+      "day": 2,
+      "kind": "birth",
+      "date_label": "2 March 1885",
+      "people": [
+        "flora-carrier-tackman"
+      ],
+      "place": "Essexville, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "The 1902 marriage gives birthplace Essexville and age 18. Exact day 2 March 1885 is Find a Grave–reported pending a birth certificate; the stone confirms the years 1885–1940.",
+      "place_full": "Essexville, Michigan (marriage); Find a Grave also gives 2 March 1885, Bay City"
+    },
+    {
+      "year": 1887,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1887",
+      "people": [
+        "mary-kmetec-sagadin"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "Years 1887–1964 are confirmed from the joint stone at Saint Leo’s. Find a Grave has placed her birth in Cirkovce — useful as a parish-search lead, not treated as proved here.",
+      "place_full": ""
+    },
+    {
+      "year": 1887,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1887",
+      "people": [
+        "eliza-hook-ralston"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1889,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1889",
+      "people": [
+        "mary-a-doherty-barrett"
+      ],
+      "text": "arrived in the United States, as recorded in the 1920 census",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1891,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1891",
+      "people": [
+        "tobias-a-barrett"
+      ],
+      "text": "arrived in Boston from Ireland (passenger list)",
+      "place": "Boston, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1893,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1893",
+      "people": [
+        "tobias-a-barrett"
+      ],
+      "text": "arrived, as recorded in the 1920 census (the passenger list gives 1891)",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1893,
+      "month": 9,
+      "day": 10,
+      "kind": "marriage",
+      "date_label": "10 September 1893",
+      "people": [
+        "tobias-a-barrett",
+        "mary-costello-barrett"
+      ],
+      "text": "married",
+      "place": "Boston, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1895,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1895",
+      "people": [
+        "samuel-ralston"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1895,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1895",
+      "people": [
+        "mary-barrett-1895"
+      ],
+      "place": "Boston, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Massachusetts vital record vol. 456, p. 353.",
+      "place_full": "Boston, Massachusetts"
+    },
+    {
+      "year": 1895,
+      "month": 11,
+      "day": 19,
+      "kind": "move",
+      "date_label": "19 November 1895",
+      "people": [
+        "tobias-a-barrett"
+      ],
+      "text": "became a naturalized citizen",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1896,
+      "month": 4,
+      "day": 1,
+      "kind": "birth",
+      "date_label": "1 April 1896",
+      "people": [
+        "james-j-barrett"
+      ],
+      "place": "Boston",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Boston (East Boston), Suffolk County, Massachusetts"
+    },
+    {
+      "year": 1896,
+      "month": 11,
+      "day": 21,
+      "kind": "birth",
+      "date_label": "21 November 1896",
+      "people": [
+        "eileen-m-mcauliffe-ralston"
+      ],
+      "place": "Illinois",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "The 1910 census and some FamilySearch tree / memorial titles use the middle initial L (“Eilleen L.”); the stone and the 1950 census say M. Both are recorded.",
+      "place_full": "Illinois"
+    },
+    {
+      "year": 1897,
+      "month": 6,
+      "day": 1,
+      "kind": "marriage",
+      "date_label": "1 June 1897",
+      "people": [
+        "william-f-murphy",
+        "elizabeth-a-rourke-murphy"
+      ],
+      "text": "married",
+      "place": "Cambridge, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1898,
+      "month": 8,
+      "day": 22,
+      "kind": "birth",
+      "date_label": "22 August 1898",
+      "people": [
+        "michael-joseph-barrett"
+      ],
+      "place": "Boston",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "A Basilica of Saint Mary parish article wrote 1896–1984. The stone, SSDI, Navy Registers, birth record, and death certificate all support 1898. The 1896 figure is a discrepancy in a secondary parish article, not a second birth record.",
+      "place_full": "Boston (East Boston), Suffolk County, Massachusetts"
+    },
+    {
+      "year": 1899,
+      "month": 8,
+      "day": 16,
+      "kind": "death",
+      "date_label": "16 August 1899",
+      "people": [
+        "thomas-jefferson-ralston"
+      ],
+      "place": "Deer Park, Garrett County, Maryland",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Exact date is tree-reported. A 1900 census shows his likely wife Elizabeth as a widow, so he died before 1 June 1900 if he is that husband.",
+      "place_full": "Deer Park, Garrett County, Maryland"
+    },
+    {
+      "year": 1899,
+      "month": 9,
+      "day": 2,
+      "kind": "birth",
+      "date_label": "2 September 1899",
+      "people": [
+        "beulah-virginia-ralston-yourison"
+      ],
+      "place": "Douglas, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Douglas, West Virginia"
+    },
+    {
+      "year": 1900,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1900",
+      "people": [
+        "michael-guszak",
+        "sophia-koziol-guszak"
+      ],
+      "text": "immigrated, as recorded in the 1910 census (the 1920 census says 1901)",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ]
+    },
+    {
+      "year": 1900,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1900",
+      "people": [
+        "mary-costello-barrett"
+      ],
+      "place": "Boston, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Massachusetts vital record vol. 507, p. 458.",
+      "place_full": "Boston, Massachusetts; burial Malden"
+    },
+    {
+      "year": 1901,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1901",
+      "people": [
+        "agnes-m-mcauliffe"
+      ],
+      "place": "New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "New York"
+    },
+    {
+      "year": 1901,
+      "month": 7,
+      "day": 29,
+      "kind": "birth",
+      "date_label": "29 July 1901",
+      "people": [
+        "emery-ellsworth-ralston"
+      ],
+      "place": "Douglas, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "The McAuliffe monument gives the year 1900; the 1950 census age 50 would point to about 1899–1900. The WWII draft card and SSDI support 29 July 1901.",
+      "place_full": "Douglas, West Virginia"
+    },
+    {
+      "year": 1901,
+      "month": 11,
+      "day": 20,
+      "kind": "birth",
+      "date_label": "20 November 1901",
+      "people": [
+        "margaret-mary-murphy-barrett"
+      ],
+      "place": "Cambridge, Middlesex County, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Cambridge, Middlesex County, Massachusetts"
+    },
+    {
+      "year": 1902,
+      "month": 3,
+      "day": 26,
+      "kind": "marriage",
+      "date_label": "26 March 1902",
+      "people": [
+        "rudolph-rautenberg-tackman",
+        "flora-carrier-tackman"
+      ],
+      "text": "married",
+      "place": "Bay City, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ]
+    },
+    {
+      "year": 1905,
+      "month": 12,
+      "day": 2,
+      "kind": "marriage",
+      "date_label": "2 December 1905",
+      "people": [
+        "george-sagadin",
+        "mary-nemeth-sagadin"
+      ],
+      "text": "married",
+      "place": "Milwaukee, Wisconsin",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ]
+    },
+    {
+      "year": 1906,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1906",
+      "people": [
+        "mabel-may-tackman-schaefer"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "note": "Find a Grave link 1906–1988; census ages (33 in 1940, 43 in 1950) are consistent with about 1906–07. Exact days not confirmed from a certificate in the research file.",
+      "place_full": ""
+    },
+    {
+      "year": 1906,
+      "month": 1,
+      "day": 26,
+      "kind": "birth",
+      "date_label": "26 January 1906",
+      "people": [
+        "andrew-adam-gusack"
+      ],
+      "place": "Chicago, Cook County, Illinois",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "A delayed birth certificate filed 28 October 1941 (certificate 94817) uses 26 January 1906. Find a Grave and earlier notes used 24 January 1906. Treated as the same man, with a two-day conflict left standing. Prefer neither day until a contemporary 1906 record or the certificate image is read.",
+      "place_full": "Chicago, Cook County, Illinois"
+    },
+    {
+      "year": 1907,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1907",
+      "people": [
+        "frank-guy-sagadin"
+      ],
+      "place": "Wisconsin",
+      "confidence": null,
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": "Wisconsin (1910 census age 2; a query gives 11 Nov 1907, West Allis — not independently confirmed here)"
+    },
+    {
+      "year": 1908,
+      "month": 3,
+      "day": 18,
+      "kind": "death",
+      "date_label": "18 March 1908",
+      "people": [
+        "joseph-a-haberle"
+      ],
+      "place": "Valparaiso, Porter County, Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Valparaiso, Porter County, Indiana"
+    },
+    {
+      "year": 1908,
+      "month": 4,
+      "day": 11,
+      "kind": "death",
+      "date_label": "11 April 1908",
+      "people": [
+        "cynthia-gast-haberle"
+      ],
+      "place": "Valparaiso, Porter County, Indiana",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Valparaiso, Porter County, Indiana"
+    },
+    {
+      "year": 1909,
+      "month": 3,
+      "day": 12,
+      "kind": "death",
+      "date_label": "12 March 1909",
+      "people": [
+        "mitchell-emerson"
+      ],
+      "place": "Newburg, Preston County, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Newburg, Preston County, West Virginia"
+    },
+    {
+      "year": 1909,
+      "month": 10,
+      "day": 19,
+      "kind": "birth",
+      "date_label": "19 October 1909",
+      "people": [
+        "marie-cecile-sagadin-gusack"
+      ],
+      "place": "West Allis, Milwaukee County, Wisconsin",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "Find a Grave–reported pending a certificate; consistent with the 1910 census infant Mary, age 0, in George Sagadin’s household, and with James’s 1931 birth (mother Marie Sagadin, 21, born Milwaukee).",
+      "place_full": "West Allis, Milwaukee County, Wisconsin"
+    },
+    {
+      "year": 1915,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1915",
+      "people": [
+        "catherine-clifford-mcauliffe"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1917,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1917",
+      "people": [
+        "john-j-tackmann"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1918,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1918",
+      "people": [
+        "george-a-sagadin"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1920,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1920",
+      "people": [
+        "george-a-sagadin"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1920,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1920",
+      "people": [
+        "john-carrier"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1921,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1921",
+      "people": [
+        "arthur-f-maag"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1922,
+      "month": 10,
+      "day": 31,
+      "kind": "marriage",
+      "date_label": "31 October 1922",
+      "people": [
+        "george-sagadin",
+        "mary-kmetec-sagadin"
+      ],
+      "text": "married (his second marriage)",
+      "place": "Chicago, Illinois",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ]
+    },
+    {
+      "year": 1923,
+      "month": 10,
+      "day": 1,
+      "kind": "marriage",
+      "date_label": "1 October 1923",
+      "people": [
+        "michael-joseph-barrett",
+        "margaret-mary-murphy-barrett"
+      ],
+      "text": "married",
+      "place": "Medford, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1924,
+      "month": 9,
+      "day": 10,
+      "kind": "birth",
+      "date_label": "10 September 1924",
+      "people": [
+        "betty-barrett-maag"
+      ],
+      "place": "Medford, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Medford, Massachusetts"
+    },
+    {
+      "year": 1925,
+      "month": 1,
+      "day": 12,
+      "kind": "death",
+      "date_label": "12 January 1925",
+      "people": [
+        "mary-a-doherty-barrett"
+      ],
+      "place": "Boston, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Boston, Massachusetts"
+    },
+    {
+      "year": 1926,
+      "month": 0,
+      "day": 0,
+      "kind": "marriage",
+      "date_label": "1926",
+      "people": [
+        "beulah-virginia-ralston-yourison",
+        "frank-b-yourison"
+      ],
+      "text": "married",
+      "place": "Ohio County, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ]
+    },
+    {
+      "year": 1927,
+      "month": 9,
+      "day": 2,
+      "kind": "death",
+      "date_label": "2 September 1927",
+      "people": [
+        "cora-emerson-ralston"
+      ],
+      "place": "Spencer, Roane County, West Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Spencer, Roane County, West Virginia (State Hospital); burial place recorded as Newburg (Newbery)"
+    },
+    {
+      "year": 1927,
+      "month": 11,
+      "day": 23,
+      "kind": "birth",
+      "date_label": "23 November 1927",
+      "people": [
+        "william-j-barrett"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Birthplace was not found in the research file (the 1927 gap between Medford and Providence County remains open).",
+      "place_full": ""
+    },
+    {
+      "year": 1927,
+      "month": 11,
+      "day": 28,
+      "kind": "death",
+      "date_label": "28 November 1927",
+      "people": [
+        "tobias-a-barrett"
+      ],
+      "place": "Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Massachusetts Catholic Order of Foresters death-claim index; a civil death certificate has not yet been read.",
+      "place_full": "Massachusetts (East Boston court; exact place of death not on the index)"
+    },
+    {
+      "year": 1928,
+      "month": 0,
+      "day": 0,
+      "kind": "birth",
+      "date_label": "1928",
+      "people": [
+        "betty-gillum-barrett"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1929,
+      "month": 9,
+      "day": 21,
+      "kind": "marriage",
+      "date_label": "21 September 1929",
+      "people": [
+        "andrew-adam-gusack",
+        "marie-cecile-sagadin-gusack"
+      ],
+      "text": "married",
+      "place": "Cook County, Illinois",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ]
+    },
+    {
+      "year": 1930,
+      "month": 7,
+      "day": 21,
+      "kind": "birth",
+      "date_label": "21 July 1930",
+      "people": [
+        "john-j-ralston-sr"
+      ],
+      "place": "Brooklyn, New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Brooklyn, New York"
+    },
+    {
+      "year": 1931,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1931",
+      "people": [
+        "john-f-mcauliffe"
+      ],
+      "place": "Brooklyn, New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Brooklyn, New York (monument; tree: 4 May 1931)"
+    },
+    {
+      "year": 1931,
+      "month": 2,
+      "day": 7,
+      "kind": "birth",
+      "date_label": "7 February 1931",
+      "people": [
+        "james-andrew-gusack"
+      ],
+      "place": "Chicago",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": "Chicago (Cicero), Cook County, Illinois"
+    },
+    {
+      "year": 1931,
+      "month": 9,
+      "day": 4,
+      "kind": "birth",
+      "date_label": "4 September 1931",
+      "people": [
+        "mary-bernadette-barrett-ralston"
+      ],
+      "place": "Providence County, Rhode Island",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Providence County, Rhode Island"
+    },
+    {
+      "year": 1934,
+      "month": 0,
+      "day": 0,
+      "kind": "move",
+      "date_label": "1934",
+      "people": [
+        "michael-joseph-barrett",
+        "margaret-mary-murphy-barrett",
+        "mary-bernadette-barrett-ralston",
+        "betty-barrett-maag"
+      ],
+      "text": "moved to Alexandria, Virginia (from Betty Barrett Maag’s 2017 obituary)",
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1934,
+      "month": 2,
+      "day": 1,
+      "kind": "birth",
+      "date_label": "1 February 1934",
+      "people": [
+        "lila-l-schaefer-gusack"
+      ],
+      "place": "Essexville, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Essexville, Michigan"
+    },
+    {
+      "year": 1934,
+      "month": 3,
+      "day": 6,
+      "kind": "death",
+      "date_label": "6 March 1934",
+      "people": [
+        "anna-elizabeth-kahl"
+      ],
+      "place": "Johnstown, Pennsylvania",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Johnstown, Pennsylvania; buried Deer Park (tree)"
+    },
+    {
+      "year": 1936,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1936",
+      "people": [
+        "louise-rautenberg-tackman"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1936,
+      "month": 12,
+      "day": 18,
+      "kind": "death",
+      "date_label": "18 December 1936",
+      "people": [
+        "jefferson-l-ralston"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Found dead “last Friday morning”, as reported in the Thursday 24 December 1936 notice, which gives Friday 18 December 1936 (computed from the obituary; matches the memorial/tree date).",
+      "place_full": ""
+    },
+    {
+      "year": 1939,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1939",
+      "people": [
+        "sophia-russo-carrier"
+      ],
+      "place": "",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1939,
+      "month": 2,
+      "day": 5,
+      "kind": "birth",
+      "date_label": "5 February 1939",
+      "people": [
+        "ursula-catherine-schaefer-reou"
+      ],
+      "place": "Bay City, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Bay City, Michigan"
+    },
+    {
+      "year": 1940,
+      "month": 11,
+      "day": 27,
+      "kind": "death",
+      "date_label": "27 November 1940",
+      "people": [
+        "flora-carrier-tackman"
+      ],
+      "place": "Bay City, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Bay City, Michigan (Find a Grave; year 1940 confirmed from the stone)"
+    },
+    {
+      "year": 1942,
+      "month": 1,
+      "day": 7,
+      "kind": "death",
+      "date_label": "7 January 1942",
+      "people": [
+        "sophia-haberle-mcauliffe"
+      ],
+      "place": "Brooklyn, New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Brooklyn, New York"
+    },
+    {
+      "year": 1942,
+      "month": 9,
+      "day": 12,
+      "kind": "death",
+      "date_label": "12 September 1942",
+      "people": [
+        "agnes-m-mcauliffe"
+      ],
+      "place": "Brooklyn, New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Brooklyn, New York"
+    },
+    {
+      "year": 1945,
+      "month": 0,
+      "day": 0,
+      "kind": "marriage",
+      "date_label": "1945",
+      "people": [
+        "betty-barrett-maag",
+        "arthur-f-maag"
+      ],
+      "text": "married after his return from overseas duty",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1951,
+      "month": 2,
+      "day": 16,
+      "kind": "death",
+      "date_label": "16 February 1951",
+      "people": [
+        "michael-schaefer-sr"
+      ],
+      "place": "Bay City, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Bay City, Michigan"
+    },
+    {
+      "year": 1953,
+      "month": 5,
+      "day": 6,
+      "kind": "death",
+      "date_label": "6 May 1953",
+      "people": [
+        "rudolph-rautenberg-tackman"
+      ],
+      "place": "Bay City, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Bay City, Michigan (Find a Grave; year 1953 confirmed from the stone)"
+    },
+    {
+      "year": 1956,
+      "month": 11,
+      "day": 24,
+      "kind": "marriage",
+      "date_label": "24 November 1956",
+      "people": [
+        "john-j-ralston-sr",
+        "mary-bernadette-barrett-ralston"
+      ],
+      "text": "married",
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston",
+        "Barrett"
+      ]
+    },
+    {
+      "year": 1957,
+      "month": 10,
+      "day": 5,
+      "kind": "marriage",
+      "date_label": "5 October 1957",
+      "people": [
+        "james-andrew-gusack",
+        "lila-l-schaefer-gusack"
+      ],
+      "text": "married",
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack",
+        "Schaefer"
+      ],
+      "note": "The place was not indexed in the record used."
+    },
+    {
+      "year": 1958,
+      "month": 5,
+      "day": 2,
+      "kind": "birth",
+      "date_label": "2 May 1958",
+      "people": [
+        "john-joseph-ralston-jr"
+      ],
+      "place": "Washington, District of Columbia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston",
+        "Barrett"
+      ],
+      "place_full": "Washington, District of Columbia"
+    },
+    {
+      "year": 1961,
+      "month": 7,
+      "day": 2,
+      "kind": "death",
+      "date_label": "2 July 1961",
+      "people": [
+        "george-sagadin"
+      ],
+      "place": "Marinette County, Wisconsin",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": "Marinette County, Wisconsin (Wisconsin death index and burial at Saint Leo’s, Pound); an earlier Illinois death index was not discarded and may be a different event, a filing, or a conflict"
+    },
+    {
+      "year": 1963,
+      "month": 12,
+      "day": 15,
+      "kind": "death",
+      "date_label": "15 December 1963",
+      "people": [
+        "james-j-barrett"
+      ],
+      "place": "Buried Saint Thomas Cemetery, West Springfield, Massachusetts",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "Death day from his grave marker. The FamilySearch obituary index is dated 16 December 1963 (the notice date).",
+      "place_full": ""
+    },
+    {
+      "year": 1964,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1964",
+      "people": [
+        "catherine-mcauliffe"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1964,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1964",
+      "people": [
+        "mary-kmetec-sagadin"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1973,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1973",
+      "people": [
+        "frank-guy-sagadin"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1973,
+      "month": 10,
+      "day": 0,
+      "kind": "death",
+      "date_label": "October 1973",
+      "people": [
+        "emery-ellsworth-ralston"
+      ],
+      "place": "Brooklyn, New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "note": "Some compiled SSDI tables print 1 Oct 1973; in older Death Master File month-only deaths the day 1 is often a default. The stone gives the year 1973.",
+      "place_full": "Brooklyn, New York (last residence ZIP 11209, Bay Ridge)"
+    },
+    {
+      "year": 1984,
+      "month": 12,
+      "day": 14,
+      "kind": "death",
+      "date_label": "14 December 1984",
+      "people": [
+        "michael-joseph-barrett"
+      ],
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Alexandria, Virginia"
+    },
+    {
+      "year": 1987,
+      "month": 6,
+      "day": 6,
+      "kind": "death",
+      "date_label": "6 June 1987",
+      "people": [
+        "eileen-m-mcauliffe-ralston"
+      ],
+      "place": "New York",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "New York (buried Saint John Cemetery, Queens)"
+    },
+    {
+      "year": 1988,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "1988",
+      "people": [
+        "mabel-may-tackman-schaefer"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1990,
+      "month": 3,
+      "day": 7,
+      "kind": "death",
+      "date_label": "7 March 1990",
+      "people": [
+        "beulah-virginia-ralston-yourison"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 1990,
+      "month": 10,
+      "day": 10,
+      "kind": "death",
+      "date_label": "10 October 1990",
+      "people": [
+        "marie-cecile-sagadin-gusack"
+      ],
+      "place": "Grand Rapids Township, Kent County, Michigan",
+      "confidence": "TREE-REPORTED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "Find a Grave–reported pending a certificate or a readable obituary. A Newspapers.com index points to a Grand Rapids Press item on 4 May 1990, page 21, which was not read (and is earlier than the 10 October death date on the memorial — possibly a different item).",
+      "place_full": "Grand Rapids Township, Kent County, Michigan"
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "day": 3,
+      "kind": "death",
+      "date_label": "3 April 1996",
+      "people": [
+        "john-j-ralston-sr"
+      ],
+      "place": "Springfield, Fairfax County, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston"
+      ],
+      "place_full": "Springfield, Fairfax County, Virginia"
+    },
+    {
+      "year": 1997,
+      "month": 4,
+      "day": 21,
+      "kind": "death",
+      "date_label": "21 April 1997",
+      "people": [
+        "margaret-mary-murphy-barrett"
+      ],
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Alexandria, Virginia (last residence ZIP 22314-4939)"
+    },
+    {
+      "year": 1998,
+      "month": 7,
+      "day": 25,
+      "kind": "death",
+      "date_label": "25 July 1998",
+      "people": [
+        "lila-l-schaefer-gusack"
+      ],
+      "place": "Woodbridge, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Woodbridge, Virginia (of Williamsburg)"
+    },
+    {
+      "year": 1999,
+      "month": 2,
+      "day": 6,
+      "kind": "death",
+      "date_label": "6 February 1999",
+      "people": [
+        "ursula-catherine-schaefer-reou"
+      ],
+      "place": "Bay County, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Schaefer"
+      ],
+      "place_full": "Bay County, Michigan"
+    },
+    {
+      "year": 2000,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "2000",
+      "people": [
+        "arthur-f-maag"
+      ],
+      "place": "",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 2002,
+      "month": 7,
+      "day": 26,
+      "kind": "death",
+      "date_label": "26 July 2002",
+      "people": [
+        "andrew-adam-gusack"
+      ],
+      "place": "Grand Rapids, Kent County, Michigan",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "note": "Find a Grave gives 26 July 2002. An index snippet of the Grand Rapids Press said “Sunday July 27, 2002,” but 27 July 2002 was a Saturday (26 July was a Friday). Age 96 in July 2002 is consistent with a 1906 birth. The flat marker reads only 1906–2002.",
+      "place_full": "Grand Rapids, Kent County, Michigan"
+    },
+    {
+      "year": 2009,
+      "month": 1,
+      "day": 26,
+      "kind": "death",
+      "date_label": "26 January 2009",
+      "people": [
+        "william-j-barrett"
+      ],
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Alexandria, Virginia"
+    },
+    {
+      "year": 2009,
+      "month": 2,
+      "day": 25,
+      "kind": "death",
+      "date_label": "25 February 2009",
+      "people": [
+        "mary-bernadette-barrett-ralston"
+      ],
+      "place": "Alexandria, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "note": "AncientFaces lists Arlington; the Everly-Wheatley stub lists Alexandria. Both can be true (residence vs. funeral city).",
+      "place_full": "Alexandria, Virginia (funeral-home stub); also listed with Arlington, Virginia"
+    },
+    {
+      "year": 2015,
+      "month": 0,
+      "day": 0,
+      "kind": "death",
+      "date_label": "2015",
+      "people": [
+        "betty-gillum-barrett"
+      ],
+      "place": "",
+      "confidence": null,
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": ""
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "day": 15,
+      "kind": "death",
+      "date_label": "15 April 2017",
+      "people": [
+        "betty-barrett-maag"
+      ],
+      "place": "Alexandria, Virginia area",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Barrett"
+      ],
+      "place_full": "Alexandria, Virginia area (funeral at St. Mary’s Church)"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "day": 13,
+      "kind": "death",
+      "date_label": "13 April 2024",
+      "people": [
+        "james-andrew-gusack"
+      ],
+      "place": "Tarpon Springs, Pinellas County, Florida",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Gusack"
+      ],
+      "place_full": "Tarpon Springs, Pinellas County, Florida"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "day": 19,
+      "kind": "death",
+      "date_label": "19 April 2024",
+      "people": [
+        "john-joseph-ralston-jr"
+      ],
+      "place": "Arlington, Virginia",
+      "confidence": "CONFIRMED",
+      "branches": [
+        "Ralston",
+        "Barrett"
+      ],
+      "place_full": "Arlington, Virginia (of Arlington; died of complications of pancreatic cancer)"
+    }
+  ],
+  "world": [
+    {
+      "year": 1861,
+      "text": "The American Civil War begins"
+    },
+    {
+      "year": 1865,
+      "text": "The Civil War ends"
+    },
+    {
+      "year": 1914,
+      "text": "The First World War begins in Europe"
+    },
+    {
+      "year": 1917,
+      "text": "The United States enters the First World War"
+    },
+    {
+      "year": 1918,
+      "text": "The First World War ends"
+    },
+    {
+      "year": 1929,
+      "text": "The stock market crash begins the Great Depression"
+    },
+    {
+      "year": 1939,
+      "text": "The Second World War begins in Europe"
+    },
+    {
+      "year": 1941,
+      "text": "The United States enters the Second World War"
+    },
+    {
+      "year": 1945,
+      "text": "The Second World War ends"
+    }
+  ]
 }

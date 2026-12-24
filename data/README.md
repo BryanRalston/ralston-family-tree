@@ -28,11 +28,11 @@ An array of person objects.
 - `birth`, `death` — objects with `date` (ISO when exact, otherwise a year or year-month), `place`, `precision` (`day`, `month`, `year`, `about`), and sometimes a `note` on conflicts
 - `parents`, `spouses`, `children` — arrays of person `id`s
 - `short_bio`
-- `facts[]` — each with `text`, `confidence` (`CONFIRMED`, `FAMILY-REPORTED`, `TREE-REPORTED`, or `GUESS`), and `sources[]` of `{title, url}`
+- `facts[]` — each with `text`, `confidence` (`CONFIRMED`, `CONFIRMED-BY-OBITUARY`, `PROBABLE`, `FAMILY-REPORTED`, `TREE-REPORTED`, or `GUESS`), and `sources[]` of `{title, url}`
 - `photos[]` — each with `filename` (in `photos/`), `caption`, and `source_url`
 - `living` — always `false` on these records
 
-Confidence labels are collapsed from the research notes as follows: CONFIRMED (record), CONFIRMED (index), CONFIRMED (photograph), CONFIRMED-BY-OBITUARY, and published county histories or directories actually read are `CONFIRMED`. Find a Grave memorial text without a supporting photograph or certificate, FamilySearch user trees, WikiTree, and similar compiled pages are `TREE-REPORTED`. Family oral reports are `FAMILY-REPORTED`. Inferences, possible matches, and unverified identifications are `GUESS`.
+Confidence labels follow the research notes. CONFIRMED (record), CONFIRMED (index), CONFIRMED (photograph), and published county histories or directories actually read are `CONFIRMED`. Since the 24 December 2026 round, `CONFIRMED-BY-OBITUARY` (a newspaper obituary) and `PROBABLE` are kept as their own labels instead of being collapsed. Find a Grave memorial text without a supporting photograph or certificate, FamilySearch user trees, WikiTree, and similar compiled pages are `TREE-REPORTED`. Family oral reports are `FAMILY-REPORTED`. Inferences, possible matches, and unverified identifications are `GUESS`.
 
 **Living people** have only `{id, name: "Living", living: true, parents?, spouses?, children?}`. No given names, dates, places, photos, facts, or records.
 
@@ -40,7 +40,7 @@ Living `id`s are opaque (`living-001`, `living-002`, …) and do not encode give
 
 ### `stories.json`
 
-Checked family stories: the Ralph Waldo Emerson rumor (no evidence of a connection); the American Indian ancestry story on the Ralston side (no record evidence in the sources checked, which is not proof of absence); the New York shoe-store story (partly supported); and the farm story (a farm is documented on the Schaefer side).
+The Stories page holds short life stories written from the records.
 
 ### `photos/`
 
@@ -60,7 +60,7 @@ A deceased niece named in a 2024 obituary is included under her own name, with n
 - `1950_census_brooklyn-ed-24-1277-sheet6_emery-eileen-john-j-ralston_442-86th-st.jpg` — Full 1950 census schedule names a child of Emery and Eileen who is treated as living (no death found).
 - `1950_census_brooklyn-ed-24-1277-sheet6_ralston-mcauliffe-household-crop.jpg` — Crop of the same 1950 schedule; still names that child.
 - `1950_census_emery-ralston-household_familysearch-screenshot.png` — FamilySearch screenshot of the same 1950 household; names that child.
-- `1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png` — 1950 census index of the Joseph Schaefer household names children other than Lila who are treated as living (no deaths found).
+- `1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png` was on this excluded list earlier, but the saved screenshot shows only Lila and her father Joseph, with no siblings, so it is now on the site. The copy on the site has the top browser bar removed.
 - A 1980 marriage-index screenshot (original filename contains PRIVATE and living) — The file names living people and documents their marriage.
 
 ### Records and text excluded
@@ -81,7 +81,7 @@ These are recorded, not forced into one story:
 - **Emery, address:** 442 85th Street, Brooklyn, on the 1942 draft card and in the 1940 census, versus 442 86th Street in 1950 (one block apart; may be a move or a recording error).
 - **Eileen, middle initial:** 1910 census and some memorial titles use L; the stone and the 1950 census use M.
 - **Cora Emerson Ralston:** 1920 census lists Jefferson as widowed; her West Virginia death record is 2 September 1927; the 1936 obituary implied about 1928. Possibly separated; not proved. The death certificate’s birth year 1878 is outweighed by the 20 October 1876 birth register.
-- **Jefferson L. Ralston, birth year:** the 1936 newspaper gave 1879; the memorial says 1870 is correct; the 1920 census age supports about 1870–71. Exact death day 18 December 1936 remains memorial/tree.
+- **Jefferson L. Ralston, birth year:** the 1936 newspaper gave 1879; the memorial says 1870 is correct; the 1920 census age supports about 1870–71. The 24 December 1936 obituary says he was found dead “last Friday morning”, which gives Friday 18 December 1936 (computed; matches the memorial/tree date).
 - **Cynthia Gast vs. Case:** Sophia’s 1942 death certificate uses Case; Cynthia’s 1908 stone uses Gast. Treated as spelling variants of one woman.
 - **Rudolph Rautenberg Tackman, birthplace and surname:** 1902 marriage and 1910 census say born Germany, surname Rautenberg; Find a Grave has said New York County, 27 May 1880, and links John J. Tackmann as father. The Tackman surname change is unexplained; a stepfather guess is flagged.
 - **Andrew Adam Gusack, birth and death days:** delayed certificate 26 January 1906 vs. Find a Grave 24 January 1906; death 26 vs. 27 July 2002 in secondary sources. The marker has years only.
@@ -91,7 +91,7 @@ These are recorded, not forced into one story:
 - **Michael Joseph Barrett, birth year in a parish article:** 1896 in a 2022 Basilica of Saint Mary article vs. confirmed 1898 on the stone, SSDI, Navy Registers, birth record, and death certificate.
 - **Samuel Ralston and Eliza Hook, marriage date:** FamilySearch index 20 October 1840; user tree 22 October 1840; Morton 1841. The index date is used until a register image is read.
 - **Thomas J. Ralston, Civil War service:** Morton’s listing of a Thomas J. Ralston, Co. E, 31st Virginia, is a probable identification, not proved by a compiled service or pension record.
-- **Parents of Jefferson L. Ralston** (Thomas Jefferson Ralston and Anna Elizabeth Kahl) are still tree-reported as *his* parents, partly supported, not confirmed by a record that names them as his father and mother.
+- **Parents of Jefferson L. Ralston:** his father, Thomas Jefferson Ralston, is named in his 24 December 1936 obituary and in his sister Catherine’s 8 July 1937 obituary (CONFIRMED-BY-OBITUARY). His mother, Anna Elizabeth Kahl, is not named in either obituary and remains tree-reported.
 - **Village “Kszyszuw,” Austria / Galicia**, on Andrew Gusack’s delayed birth certificate, is unidentified; a phonetic guess (Krzyżów) is flagged and is not a gazetteer match.
 - **Elder Samuel Ralston, death:** Morton “about 1840” vs. WikiTree 8 August 1835; the WikiTree pension and 1811 marriage citations were not read.
 - **Possible same-person overlaps not silently merged:** Mrs. Blanche Meyers (1936 obituary) may be Blanche Alice Ralston; the George and Rev. Samuel of that obituary may be the George Robert and Samuel H. of other records. Both members of each pair are kept, and some parent links may therefore over-count siblings.

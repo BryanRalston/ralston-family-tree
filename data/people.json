@@ -57,8 +57,18 @@
       "living-011"
     ],
     "children": [
-      "living-001"
-    ]
+      "living-001",
+      "ashleigh-ralston",
+      "living-060",
+      "living-061",
+      "living-062",
+      "living-063",
+      "living-064",
+      "living-065",
+      "living-066",
+      "living-067"
+    ],
+    "shown_name": "Timothy Ralston"
   },
   {
     "id": "living-011",
@@ -72,8 +82,18 @@
       "living-010"
     ],
     "children": [
-      "living-001"
-    ]
+      "living-001",
+      "ashleigh-ralston",
+      "living-060",
+      "living-061",
+      "living-062",
+      "living-063",
+      "living-064",
+      "living-065",
+      "living-066",
+      "living-067"
+    ],
+    "shown_name": "Lisa Ralston"
   },
   {
     "id": "living-012",
@@ -85,7 +105,8 @@
     ],
     "spouses": [
       "living-013"
-    ]
+    ],
+    "shown_name": "James \"Jamie\" Ralston"
   },
   {
     "id": "living-013",
@@ -114,7 +135,8 @@
     ],
     "spouses": [
       "living-021"
-    ]
+    ],
+    "shown_name": "Annette Degnan"
   },
   {
     "id": "living-021",
@@ -134,7 +156,8 @@
     ],
     "spouses": [
       "living-023"
-    ]
+    ],
+    "shown_name": "Christopher Gusack"
   },
   {
     "id": "living-023",
@@ -410,6 +433,9 @@
             "title": "FamilySearch index of the same household",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6XYW-BJM6"
           }
+        ],
+        "pictures": [
+          "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg"
         ]
       },
       {
@@ -447,6 +473,11 @@
         "filename": "ralston-maag_headstone_st-marys-alexandria_findagrave-screenshot.png",
         "caption": "Find a Grave memorial page for John J. Ralston (memorial 105076835), showing the shared Maag/Ralston stone.",
         "source_url": "https://www.findagrave.com/memorial/105076835/john-j-ralston"
+      },
+      {
+        "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
+        "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
+        "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
       }
     ]
   },
@@ -619,10 +650,13 @@
     "death": {
       "note": "Died before 19 April 2024; exact dates not given in the source used here."
     },
-    "parents": [],
+    "parents": [
+      "living-010",
+      "living-011"
+    ],
     "spouses": [],
     "children": [],
-    "short_bio": "Named as a niece who predeceased John Joseph Ralston Jr. (d. 19 April 2024). Dates, parents, and burial were not given in that obituary, and she is not attached to a living parent in this dataset.",
+    "short_bio": "Named as a niece who predeceased John Joseph Ralston Jr. (d. 19 April 2024). Dates, parents, and burial were not given in that obituary. The family says she is one of the ten children of Timothy Ralston and Lisa Ralston, and she is shown with them here.",
     "facts": [
       {
         "text": "Named as a niece who predeceased John Joseph Ralston Jr. The obituary does not give her dates or name her parents.",
@@ -631,6 +665,15 @@
           {
             "title": "Dignity Memorial / Murphy Funeral Homes obituary of John Joseph Ralston Jr.",
             "url": "https://www.dignitymemorial.com/obituaries/arlington-va/john-ralston-11779826"
+          }
+        ]
+      },
+      {
+        "text": "One of the ten children of Timothy Ralston and Lisa Ralston, as the family reports.",
+        "confidence": "FAMILY-REPORTED",
+        "sources": [
+          {
+            "title": "Family report, 24 December 2026"
           }
         ]
       }
@@ -736,16 +779,9 @@
             "title": "FamilySearch index",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6XYW-BJM6"
           }
-        ]
-      },
-      {
-        "text": "A family report said that this man (father of John J. Ralston) owned a shoe store in New York. The 1950 census confirms work as a manager in shoe sales, but the class-of-worker code is private employee, not own business, so ownership of a store remains a family report.",
-        "confidence": "FAMILY-REPORTED",
-        "sources": [
-          {
-            "title": "1950 U.S. Census occupation (shoe sales, private employee)",
-            "url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
-          }
+        ],
+        "pictures": [
+          "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg"
         ]
       },
       {
@@ -803,6 +839,11 @@
         "filename": "2021_mcauliffe-ralston_monument_inscription_st-john-cemetery-queens.jpg",
         "caption": "Closer photograph of the main inscription panel of the McAuliffe monument at Saint John Cemetery, Queens. Photo added by Inis Fada, 26 August 2021.",
         "source_url": "https://images.findagrave.com/photos/2021/238/167349944_231cbea8-bc7e-47be-b2fd-180c57f9a8d6.jpeg"
+      },
+      {
+        "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
+        "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
+        "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
       }
     ]
   },
@@ -881,6 +922,9 @@
             "title": "1950 U.S. Census, Brooklyn ED 24-1277",
             "url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
           }
+        ],
+        "pictures": [
+          "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg"
         ]
       }
     ],
@@ -899,6 +943,11 @@
         "filename": "2021_eileen-m-ralston_1896-1987_base-and-plot-3H69_st-john-cemetery-queens.jpg",
         "caption": "Base of the McAuliffe monument: “EILEEN M. RALSTON / 1896 — 1987,” with plot code 3.H.69 cut into the side of the die. Photo added by Inis Fada, 26 August 2021.",
         "source_url": "https://images.findagrave.com/photos/2021/238/167349944_0d0850e1-88af-4937-919c-ca70568c1282.jpeg"
+      },
+      {
+        "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
+        "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
+        "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
       }
     ]
   },
@@ -917,9 +966,10 @@
       "note": "About 1870–71 (age 49 in the 1920 census). The 1936 newspaper gave birth year 1879; the Find a Grave memorial says 1870 is correct. The conflict is left standing."
     },
     "death": {
-      "date": "1936-12",
-      "precision": "month",
-      "note": "Found dead in bed at the Bishoff House; death in December 1936 is supported by the 24 December 1936 notice. Memorial/tree date 18 December 1936 remains memorial/tree."
+      "date": "1936-12-18",
+      "precision": "day",
+      "note": "Found dead in bed; the 24 December 1936 notice says “last Friday morning”, which gives Friday 18 December 1936 (computed from the obituary, matching the memorial/tree date).",
+      "place": "Died in Oakland, Maryland; buried at Deer Park"
     },
     "parents": [
       "thomas-jefferson-ralston",
@@ -935,7 +985,7 @@
       "jesse-or-jefferson-ralston",
       "thelma-ralston"
     ],
-    "short_bio": "A commercial traveler and early associate of Babcock Lumber Co. at Douglas and Davis, West Virginia. Identified as the father of Emery Ellsworth Ralston by his 1936 obituary in The Republican (Oakland, Maryland), which names a surviving son Emory Ralston, New York, and a late wife Cora Emerson of Newburg, West Virginia. He appears as a widowed boarder in Garrett County, Maryland, in 1920. The link to Thomas Jefferson Ralston and Anna Elizabeth Kahl as his parents is still tree-reported, partly supported by records, and not yet confirmed by a record that names them as his father and mother.",
+    "short_bio": "A commercial traveler and early associate of Babcock Lumber Co. at Douglas and Davis, West Virginia. Identified as the father of Emery Ellsworth Ralston by his 1936 obituary in The Republican (Oakland, Maryland), which names a surviving son Emory Ralston, New York, and a late wife Cora Emerson of Newburg, West Virginia. He appears as a widowed boarder in Garrett County, Maryland, in 1920. His 1936 obituary and his sister Catherine’s 1937 obituary both name his father as Thomas Jefferson Ralston (confirmed by obituary). His mother, Anna Elizabeth Kahl, is not named in either obituary; she remains the tree-reported mother, supported by records of his brothers and sisters that name their parents as Jefferson and Elizabeth Kahl/Kale.",
     "facts": [
       {
         "text": "Identified as Emery’s father by the 24 December 1936 obituary in The Republican, Oakland, Maryland, page 5, which names a surviving son Emory Ralston, New York, and a late wife Cora Emerson of Newburg, West Virginia. He was found dead in bed at the Bishoff House; described as a well-known commercial traveler and an early associate of Babcock Lumber Co. at Douglas and Davis, West Virginia.",
@@ -945,16 +995,35 @@
             "title": "The Republican, 24 Dec 1936, p. 5, on Find a Grave memorial 148103670",
             "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
           }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png"
         ]
       },
       {
-        "text": "The newspaper gave birth year 1879; the memorial says 1870 is correct; his 1920 census age (49) supports about 1870–71. Death in December 1936 is supported by the 24 December notice; memorial/tree date 18 December 1936 and burial at Deer Park Cemetery remain memorial/tree.",
+        "text": "The newspaper gave birth year 1879; the memorial says 1870 is correct; his 1920 census age (49) supports about 1870–71.",
         "confidence": "TREE-REPORTED",
         "sources": [
           {
             "title": "Find a Grave memorial 148103670",
             "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
           }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png"
+        ]
+      },
+      {
+        "text": "Death and burial: the obituary in The Republican, Oakland, Maryland, Thursday 24 December 1936, says he was found dead “last Friday morning”, which gives Friday 18 December 1936 (computed from the obituary). This supports the memorial/tree date of 18 December 1936. The same obituary says “Interment was at Deer Park.” Aged “66 years, 9 months and 11 days”, as printed.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 24 December 1936, page 5 (Internet Archive)",
+            "url": "https://archive.org/details/scm15416/page/n441"
+          }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png"
         ]
       },
       {
@@ -986,13 +1055,25 @@
         ]
       },
       {
-        "text": "Parents Thomas Jefferson Ralston and Anna Elizabeth Kahl are the working next generation, still tree-reported as his parents and partly supported by records (1900 widow census of Elizabeth; NUMIDENT entries of George Robert and Blanche Alice naming Jefferson and Elizabeth Kahl/Kale). Not yet confirmed by a record that names them as his father and mother.",
-        "confidence": "TREE-REPORTED",
+        "text": "Father: Thomas Jefferson Ralston. His obituary in The Republican, Oakland, Maryland, 24 December 1936, page 5, says he was born “a son of Thomas Jefferson Ralston”, and his sister’s obituary (8 July 1937) calls her “a daughter of Thomas Jefferson Ralston”. The 1936 obituary does not name the mother. Mother: Anna Elizabeth Kahl is the tree-reported mother, supported by records of his brothers and sisters (the 1900 census of the widow Elizabeth; NUMIDENT entries of George Robert and Blanche Alice naming Jefferson and Elizabeth Kahl/Kale). No record read so far names her as his mother.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
         "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 24 December 1936, page 5 (Internet Archive)",
+            "url": "https://archive.org/details/scm15416/page/n441"
+          },
+          {
+            "title": "The Republican, Oakland, Maryland, 8 July 1937, front page (Internet Archive)",
+            "url": "https://archive.org/details/scm15416/page/n656"
+          },
           {
             "title": "FamilySearch tree profile 93BY-R6F",
             "url": "https://www.familysearch.org/tree/person/details/93BY-R6F"
           }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png",
+          "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png"
         ]
       },
       {
@@ -1008,6 +1089,19 @@
             "url": "https://archive.wvculture.org/vrr/va_dcdetail.aspx?Id=4861057"
           }
         ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 24 February 1898, lists marriage licenses issued since 1 January, including “Jefferson Ralston, of Grant county, West Va., and Cora Emerson, of Preston county, West Va.” It is a license list, not the marriage record; the ceremony date is not given.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 24 February 1898 (Internet Archive)",
+            "url": "https://archive.org/details/scm15401/page/n64"
+          }
+        ],
+        "pictures": [
+          "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png"
+        ]
       }
     ],
     "photos": [
@@ -1015,6 +1109,21 @@
         "filename": "1936_obituary_jefferson-lee-ralston_republican-oakland-md_findagrave-148103670.png",
         "caption": "Find a Grave memorial page for Jefferson Lee Ralston (memorial 148103670), displaying an obituary clipping from The Republican, Oakland, Maryland, 24 December 1936, page 5.",
         "source_url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
+      },
+      {
+        "filename": "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 24 December 1936, page 5: obituary “DIED — JEFFERSON L. RALSTON”, which calls him “a son of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n441"
+      },
+      {
+        "filename": "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 24 February 1898, list of marriage licenses issued since 1 January: “Jefferson Ralston, of Grant county, West Va., and Cora Emerson, of Preston county, West Va.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15401/page/n64"
+      },
+      {
+        "filename": "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 8 July 1937, front page: obituary “MRS. CATHERINE E. SHANK”, which calls her “a daughter of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n656"
       }
     ]
   },
@@ -1088,6 +1197,9 @@
             "title": "The Republican, 24 Dec 1936, on Find a Grave memorial 148103670",
             "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
           }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png"
         ]
       },
       {
@@ -1113,9 +1225,33 @@
             "url": "https://www.findagrave.com/memorial/266120789/cora-j-ralston"
           }
         ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 24 February 1898, lists marriage licenses issued since 1 January, including “Jefferson Ralston, of Grant county, West Va., and Cora Emerson, of Preston county, West Va.” It is a license list, not the marriage record; the ceremony date is not given.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 24 February 1898 (Internet Archive)",
+            "url": "https://archive.org/details/scm15401/page/n64"
+          }
+        ],
+        "pictures": [
+          "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 24 December 1936, page 5: obituary “DIED — JEFFERSON L. RALSTON”, which calls him “a son of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n441"
+      },
+      {
+        "filename": "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 24 February 1898, list of marriage licenses issued since 1 January: “Jefferson Ralston, of Grant county, West Va., and Cora Emerson, of Preston county, West Va.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15401/page/n64"
+      }
+    ]
   },
   {
     "id": "beulah-virginia-ralston-yourison",
@@ -1376,10 +1512,37 @@
             "title": "The Republican, 24 Dec 1936",
             "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
           }
+        ],
+        "pictures": [
+          "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png"
+        ]
+      },
+      {
+        "text": "Her obituary in The Republican, Oakland, Maryland, 8 July 1937, says she was born at Deep Creek on 31 December 1871, was a daughter of Thomas Jefferson Ralston, died 7 July 1937 at her home in Swanton, and was to be buried in the Deer Park cemetery.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 8 July 1937, front page (Internet Archive)",
+            "url": "https://archive.org/details/scm15416/page/n656"
+          }
+        ],
+        "pictures": [
+          "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png"
         ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1936-12-24_obituary_jefferson-l-ralston_republican-oakland-md_p5_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 24 December 1936, page 5: obituary “DIED — JEFFERSON L. RALSTON”, which calls him “a son of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n441"
+      },
+      {
+        "filename": "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 8 July 1937, front page: obituary “MRS. CATHERINE E. SHANK”, which calls her “a daughter of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n656"
+      }
+    ]
   },
   {
     "id": "horace-r-shank",
@@ -1629,8 +1792,8 @@
         ]
       },
       {
-        "text": "Morton’s Civil War listing (p. 206): “Ralston, Thomas J. – (’61) – E, 31 – w’d, Gettysburg – p’r, F’t Delaware and P’t Lookout.” Company E was “The Highlanders,” Capt. Felix H. Hull, 31st Virginia Infantry. Identification as this Thomas Jefferson is probable from name, place, and age (about 18 in 1861) and is not independently proved by a pension or compiled service record (NARA M324 / index M382).",
-        "confidence": "GUESS",
+        "text": "Morton’s Civil War listing (p. 206): “Ralston, Thomas J. – (’61) – E, 31 – w’d, Gettysburg – p’r, F’t Delaware and P’t Lookout.” Company E was “The Highlanders,” Capt. Felix H. Hull, 31st Virginia Infantry. Identification as this Thomas Jefferson is probable from name, place, and age (about 18 in 1861) and is not independently proved by a pension or compiled service record (NARA M324 / index M382). The National Park Service Civil War Soldiers and Sailors index lists “Ralston, Thomas J.”, Private, Company E, 31st Regiment, Virginia Infantry (Confederacy), and also indexes the same company under the spellings “Raleston, Thomas J.” and “Balston, Thomas J.” The index gives no enlistment, wound or prisoner details. Identifying this soldier as this Thomas Jefferson is probable, not proved.",
+        "confidence": "PROBABLE",
         "sources": [
           {
             "title": "Morton, History of Highland County, p. 206",
@@ -1643,7 +1806,60 @@
           {
             "title": "NPS battle unit page, 31st Virginia Infantry",
             "url": "https://www.nps.gov/civilwar/search-battle-units-detail.htm?battleUnitCode=CVA0031RI"
+          },
+          {
+            "title": "National Park Service, Civil War Soldiers and Sailors index: Ralston, Thomas J.",
+            "url": "https://www.nps.gov/civilwar/search-soldiers-detail.htm?soldierId=B71EEBC5-DC7A-DF11-BF36-B8AC6F5D926A"
           }
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 30 July 1896: “Mr. Jefferson Ralston, of near Deer Park … was stricken with paralysis last Monday night, which affected his whole right side.” That this is Thomas Jefferson rather than his son Jefferson L. (then about 26) is probable, not proved.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 30 July 1896 (Internet Archive)",
+            "url": "https://archive.org/details/scm15400/page/n673"
+          }
+        ],
+        "pictures": [
+          "1896-07-30_notice_jefferson-ralston-near-deer-park-paralysis_republican-oakland-md_internet-archive.png"
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 14 September 1899: “Since the death of Mr. Jeff Ralston the family have rented and moved into Hanson Lewis’ cottage here.” This shows he had died before that date. The exact day, 16 August 1899, is tree-reported.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 14 September 1899 (Internet Archive)",
+            "url": "https://archive.org/details/scm15401/page/n735"
+          }
+        ],
+        "pictures": [
+          "1899-09-14_notice_since-death-of-jeff-ralston_republican-oakland-md_internet-archive.png"
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, about 17 April 1899: a soldier spending his furlough “with his parents near Accident, was the guest of his uncle, Mr. Jeff Ralston, sr., Tuesday.” This shows the older “Jeff” Ralston was alive in April 1899.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, about 17 April 1899 (Internet Archive)",
+            "url": "https://archive.org/details/scm15401/page/n554"
+          }
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 8 July 1937, obituary of Mrs. Catherine E. Shank: she “was a daughter of Thomas Jefferson Ralston”, and “Another brother, Jefferson Ralston, of Oakland, died last December.”",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 8 July 1937, front page (Internet Archive)",
+            "url": "https://archive.org/details/scm15416/page/n656"
+          }
+        ],
+        "pictures": [
+          "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png"
         ]
       }
     ],
@@ -1652,6 +1868,21 @@
         "filename": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+      },
+      {
+        "filename": "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 8 July 1937, front page: obituary “MRS. CATHERINE E. SHANK”, which calls her “a daughter of Thomas Jefferson Ralston”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15416/page/n656"
+      },
+      {
+        "filename": "1896-07-30_notice_jefferson-ralston-near-deer-park-paralysis_republican-oakland-md_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 30 July 1896: “Mr. Jefferson Ralston, of near Deer Park … was stricken with paralysis last Monday night, which affected his whole right side.” Probably Thomas Jefferson Ralston, not his son Jefferson L. Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15400/page/n673"
+      },
+      {
+        "filename": "1899-09-14_notice_since-death-of-jeff-ralston_republican-oakland-md_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 14 September 1899: “Since the death of Mr. Jeff Ralston the family have rented and moved into Hanson Lewis’ cottage here. The eldest son, Mr. S. H. Ralston, is to be the principal of our public school this winter.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15401/page/n735"
       }
     ]
   },
@@ -1844,9 +2075,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:M32W-VR9"
           }
         ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, 14 September 1899, calls “Mr. S. H. Ralston” the eldest son of the late Mr. Jeff Ralston and says he is to be the principal of the public school that winter.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 14 September 1899 (Internet Archive)",
+            "url": "https://archive.org/details/scm15401/page/n735"
+          }
+        ],
+        "pictures": [
+          "1899-09-14_notice_since-death-of-jeff-ralston_republican-oakland-md_internet-archive.png"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1899-09-14_notice_since-death-of-jeff-ralston_republican-oakland-md_internet-archive.png",
+        "caption": "The Republican, Oakland, Maryland, 14 September 1899: “Since the death of Mr. Jeff Ralston the family have rented and moved into Hanson Lewis’ cottage here. The eldest son, Mr. S. H. Ralston, is to be the principal of our public school this winter.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/scm15401/page/n735"
+      }
+    ]
   },
   {
     "id": "ada-v-ralston",
@@ -2708,7 +2958,7 @@
     "children": [
       "mitchell-emerson"
     ],
-    "short_bio": "Furthest-back Emerson ancestor documented in the research file. Morton says he was born 1794, died 1835, married Elizabeth Mitchell, and “came from Pennsylvania in 1829” to live on the Mitchell Emerson farm north of Newburg, Preston County. His parents were not named in any record read for this dataset, and no New England origin was shown. An unverified forum/family-group-sheet identification as “James Shadrach Buchman Emerson,” born 1794 in Maryland, is a lead only, not used as a fact. He is not connected, in the records in hand, to Ralph Waldo Emerson’s New England line.",
+    "short_bio": "Furthest-back Emerson ancestor documented in the research file. Morton says he was born 1794, died 1835, married Elizabeth Mitchell, and “came from Pennsylvania in 1829” to live on the Mitchell Emerson farm north of Newburg, Preston County. His parents were not named in any record read for this dataset, and no New England origin was shown. An unverified forum/family-group-sheet identification as “James Shadrach Buchman Emerson,” born 1794 in Maryland, is a lead only, not used as a fact.",
     "facts": [
       {
         "text": "Morton, History of Preston County, vol. 1: narrative, p. 343 — “Shadrach Emerson came from Pennsylvania in 1829 and lived on the Mitchell Emerson farm north of Newburg.” Genealogical sketch, p. 427 — Shadrach, b. 1794, d. 1835, married Elizabeth Mitchell; children include Nathaniel (Kentucky), Elizabeth, James (Arkansas), Mitchell (b. 1828), and Jane (m. Aaron Richards). Morton does not say that John Emerson (b. 1804, also sketched there) was Shadrach’s brother.",
@@ -3583,9 +3833,10 @@
       "precision": "day"
     },
     "death": {
-      "date": "1963",
-      "precision": "year",
-      "note": "A FamilySearch obituary index is dated 16 December 1963; the notice was not opened, so the exact day of death is not treated as proved."
+      "date": "1963-12-15",
+      "place": "Buried Saint Thomas Cemetery, West Springfield, Massachusetts",
+      "precision": "day",
+      "note": "Death day from the grave marker. The FamilySearch obituary index is dated 16 December 1963 (the notice date)."
     },
     "parents": [
       "tobias-a-barrett",
@@ -3593,7 +3844,7 @@
     ],
     "spouses": [],
     "children": [],
-    "short_bio": "Born 1 April 1896 in Boston, son of Tobias Barrett and Mary (Mary Costello). He appears with his father in the 1910 and 1920 censuses and as an electrician at 7 Antrim Street, East Boston, in 1924 and 1925. A FamilySearch obituary index dated 16 December 1963 names James J. Barrett, born 1 April 1896 in East Boston; the full notice was not read.",
+    "short_bio": "Born 1 April 1896 in Boston, son of Tobias Barrett and Mary (Mary Costello). He appears with his father in the 1910 and 1920 censuses and as an electrician at 7 Antrim Street, East Boston, in 1924 and 1925. A FamilySearch obituary index dated 16 December 1963 names James J. Barrett, born 1 April 1896 in East Boston; the full notice was not read. His grave marker at Saint Thomas Cemetery, West Springfield, Massachusetts, reads “JAMES JOSEPH BARRETT”, gives his death as 15 December 1963, and shows World War I service as SK1, USNR.",
     "facts": [
       {
         "text": "Born 1 April 1896, Boston, Suffolk, Massachusetts; father Tobias Barrett, mother Mary. Massachusetts, Town Clerk, Vital and Town Records, page 12598.",
@@ -3640,13 +3891,26 @@
         ]
       },
       {
-        "text": "FamilySearch obituary index dated 16 December 1963: James J. Barrett, born 1 April 1896, East Boston. The full notice was not opened, so the exact day and place of death and the burial are not treated as proved.",
+        "text": "FamilySearch obituary index dated 16 December 1963: James J. Barrett, born 1 April 1896, East Boston. The full notice was not opened. His grave marker (below) gives the death day, 15 December 1963, and the burial place.",
         "confidence": "CONFIRMED",
         "sources": [
           {
             "title": "FamilySearch obituary index, 16 Dec 1963",
             "url": "https://www.familysearch.org/ark:/61903/1:1:Q53P-DTPD"
           }
+        ]
+      },
+      {
+        "text": "Grave marker, Saint Thomas Cemetery, West Springfield, Hampden County, Massachusetts (plot “Mater Dolorosa Section”): “JAMES JOSEPH BARRETT / MASSACHUSETTS / SK1 USNR / WORLD WAR I / APRIL 1 1896 — DEC 15 1963”. The stone gives his death as 15 December 1963 and shows service in World War I as SK1 (Storekeeper First Class), USNR (U.S. Naval Reserve). The 16 December 1963 date in the obituary index is the notice date. That this is the son of Tobias is probable (same birth date and East Boston birth), not separately proved.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 78071986, James Joseph Barrett",
+            "url": "https://www.findagrave.com/memorial/78071986/james-joseph-barrett"
+          }
+        ],
+        "pictures": [
+          "1963_james-joseph-barrett_grave-marker_st-thomas-cemetery-west-springfield_findagrave-78071986.jpg"
         ]
       }
     ],
@@ -3665,6 +3929,11 @@
         "filename": "1925_list-of-residents_tobias-a-barrett-household_7-antrim-st_east-boston_ward1_crop.jpg",
         "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1925, Antrim Street, house 7: James J. Barrett, electrician, age 29; Margaret M. Barrett, housewife, age 22, previous residence New Hampshire; Michael J. Barrett, U.S. Navy, age 26, previous residence New Hampshire; Tobias A. Barrett, freighthandler, age 58.",
         "source_url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+      },
+      {
+        "filename": "1963_james-joseph-barrett_grave-marker_st-thomas-cemetery-west-springfield_findagrave-78071986.jpg",
+        "caption": "Grave marker at Saint Thomas Cemetery, West Springfield, Massachusetts: “JAMES JOSEPH BARRETT / MASSACHUSETTS / SK1 USNR / WORLD WAR I / APRIL 1 1896 DEC 15 1963.” Find a Grave memorial 78071986 photo.",
+        "source_url": "https://www.findagrave.com/memorial/78071986/james-joseph-barrett"
       }
     ]
   },
@@ -4497,6 +4766,11 @@
         "filename": "2021_mcauliffe-ralston_monument_inscription_st-john-cemetery-queens.jpg",
         "caption": "Closer photograph of the main inscription panel of the McAuliffe monument at Saint John Cemetery, Queens. Photo added by Inis Fada, 26 August 2021.",
         "source_url": "https://images.findagrave.com/photos/2021/238/167349944_231cbea8-bc7e-47be-b2fd-180c57f9a8d6.jpeg"
+      },
+      {
+        "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
+        "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
+        "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
       }
     ]
   },
@@ -4676,7 +4950,7 @@
       "sophia-haberle-mcauliffe",
       "cynthia-e-haberle"
     ],
-    "short_bio": "Born 11 November 1825 in Germany; died 18 March 1908 in Valparaiso, Indiana, and buried at Saint Paul’s Cemetery there. Named as the father of Sophia (Haberle) McAuliffe, born Germany, on her 1942 Brooklyn death certificate. A Porter County death-index snippet seen in research listed Joseph Heberle, 18 March 1908, age 83, born Germany, buried St. Paul.",
+    "short_bio": "Born 11 November 1825 in Germany; died 18 March 1908 in Valparaiso, Indiana, and buried at Saint Paul’s Cemetery there. Named as the father of Sophia (Haberle) McAuliffe, born Germany, on her 1942 Brooklyn death certificate. A Porter County death-index snippet seen in research listed Joseph Heberle, 18 March 1908, age 83, born Germany, buried St. Paul. The 1893 Valparaiso city directory lists “Haberle, Joseph, foreman coal chutes, res 9 Chestnut”, and the 1902 directory lists “Haberle Josep (Cynthia, wife) r 9 Chestnut”.",
     "facts": [
       {
         "text": "Headstone at Saint Paul’s Cemetery, Valparaiso: JOSEPH A. HABERLE / NOV. 11, 1825 / MAR. 18, 1908.",
@@ -4711,6 +4985,32 @@
             "url": "https://www.familysearch.org/tree/person/details/G3JF-BPJ"
           }
         ]
+      },
+      {
+        "text": "Valparaiso, Indiana city directory, 1893: “Haberle, Joseph, foreman coal chutes, res 9 Chestnut.” This gives Joseph’s occupation. That this couple are Sophia’s parents is probable (same town as Sophia’s 1864 Indiana birth and the Haberle stones at Saint Paul’s, Valparaiso), not stated in the directory.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Valparaiso, Indiana city directory, 1893 (Internet Archive)",
+            "url": "https://archive.org/details/valparaisoindian00unse/page/n76"
+          }
+        ],
+        "pictures": [
+          "1893_directory_joseph-haberle-coal-chutes-foreman_valparaiso-indiana_internet-archive.png"
+        ]
+      },
+      {
+        "text": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. The couple were at the same address, 9 Chestnut, in 1893 and 1902, six years before both died in 1908. That this couple are Sophia’s parents is probable, not stated in the directory.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Valparaiso, Indiana city directory, 1902 (Internet Archive)",
+            "url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
+          }
+        ],
+        "pictures": [
+          "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png"
+        ]
       }
     ],
     "photos": [
@@ -4718,6 +5018,16 @@
         "filename": "2017_joseph-a-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
         "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “JOSEPH A. HABERLE / NOV. 11, 1825 / MAR. 18, 1908.”",
         "source_url": "https://images.findagrave.com/photos/2017/226/132751188_1502816736.jpg"
+      },
+      {
+        "filename": "1893_directory_joseph-haberle-coal-chutes-foreman_valparaiso-indiana_internet-archive.png",
+        "caption": "Valparaiso, Indiana city directory, 1893: “Haberle, Joseph, foreman coal chutes, res 9 Chestnut.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/valparaisoindian00unse/page/n76"
+      },
+      {
+        "filename": "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png",
+        "caption": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
       }
     ]
   },
@@ -4748,7 +5058,7 @@
       "sophia-haberle-mcauliffe",
       "cynthia-e-haberle"
     ],
-    "short_bio": "Born 4 February 1824; died 11 April 1908; buried at Saint Paul’s Cemetery, Valparaiso, Indiana. Her stone uses the maiden name Gast. Sophia’s 1942 Brooklyn death certificate recorded her mother as Cynthia Case, born Germany — confirmed as the certificate’s wording. Both spellings are kept. The stone is the better evidence of how Cynthia’s own name was carved in 1908; Case may be a hearing or spelling variant on a certificate written a generation later. It does not by itself prove a different woman.",
+    "short_bio": "Born 4 February 1824; died 11 April 1908; buried at Saint Paul’s Cemetery, Valparaiso, Indiana. Her stone uses the maiden name Gast. Sophia’s 1942 Brooklyn death certificate recorded her mother as Cynthia Case, born Germany — confirmed as the certificate’s wording. Both spellings are kept. The stone is the better evidence of how Cynthia’s own name was carved in 1908; Case may be a hearing or spelling variant on a certificate written a generation later. It does not by itself prove a different woman. The Valparaiso city directories list the couple at 9 Chestnut in 1893 and 1902; in 1893 Joseph was a foreman at the coal chutes.",
     "facts": [
       {
         "text": "Headstone: CYNTHIA GAST. HABERLE / FEB. 4, 1824, / APR. 11, 1908, Saint Paul’s Cemetery, Valparaiso.",
@@ -4773,6 +5083,32 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:2WT6-4S6"
           }
         ]
+      },
+      {
+        "text": "Valparaiso, Indiana city directory, 1893: “Haberle, Joseph, foreman coal chutes, res 9 Chestnut.” This gives Joseph’s occupation. That this couple are Sophia’s parents is probable (same town as Sophia’s 1864 Indiana birth and the Haberle stones at Saint Paul’s, Valparaiso), not stated in the directory.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Valparaiso, Indiana city directory, 1893 (Internet Archive)",
+            "url": "https://archive.org/details/valparaisoindian00unse/page/n76"
+          }
+        ],
+        "pictures": [
+          "1893_directory_joseph-haberle-coal-chutes-foreman_valparaiso-indiana_internet-archive.png"
+        ]
+      },
+      {
+        "text": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. The couple were at the same address, 9 Chestnut, in 1893 and 1902, six years before both died in 1908. That this couple are Sophia’s parents is probable, not stated in the directory.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Valparaiso, Indiana city directory, 1902 (Internet Archive)",
+            "url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
+          }
+        ],
+        "pictures": [
+          "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png"
+        ]
       }
     ],
     "photos": [
@@ -4780,6 +5116,16 @@
         "filename": "2017_cynthia-gast-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
         "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “CYNTHIA GAST. HABERLE / FEB. 4, 1824, / APR. 11, 1908.” The stone uses the maiden name Gast.",
         "source_url": "https://images.findagrave.com/photos/2017/226/132751207_1502816845.jpg"
+      },
+      {
+        "filename": "1893_directory_joseph-haberle-coal-chutes-foreman_valparaiso-indiana_internet-archive.png",
+        "caption": "Valparaiso, Indiana city directory, 1893: “Haberle, Joseph, foreman coal chutes, res 9 Chestnut.” Internet Archive copy.",
+        "source_url": "https://archive.org/details/valparaisoindian00unse/page/n76"
+      },
+      {
+        "filename": "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png",
+        "caption": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. Internet Archive copy.",
+        "source_url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
       }
     ]
   },
@@ -4865,7 +5211,7 @@
       "living-020",
       "living-022"
     ],
-    "short_bio": "Born 7 February 1931 in Chicago, Cook County, Illinois, son of Andrew Gusack (born Chicago) and Marie Sagadin (born Milwaukee). He married Lila Loretta Schaefer on 5 October 1957 (place not indexed). He became a mechanical engineer and inventor, with patents ranging from carpet manufacturing to military-related applications; a specific government employer was not confirmed. He and Lila raised their children in Williamsburg, Virginia, for many years. He converted to Catholicism as a young man. He died 13 April 2024, age 93, of Tarpon Springs, Florida, and was buried beside Lila at Saint Patrick Cemetery, Bay City, Michigan. A family report that he grew up on a farm remains family-reported; the farm that was documented is on Lila’s Schaefer side.",
+    "short_bio": "Born 7 February 1931 in Chicago, Cook County, Illinois, son of Andrew Gusack (born Chicago) and Marie Sagadin (born Milwaukee). He married Lila Loretta Schaefer on 5 October 1957 (place not indexed). He became a mechanical engineer and inventor, with patents ranging from carpet manufacturing to military-related applications; a specific government employer was not confirmed. He and Lila raised their children in Williamsburg, Virginia, for many years. He converted to Catholicism as a young man. He died 13 April 2024, age 93, of Tarpon Springs, Florida, and was buried beside Lila at Saint Patrick Cemetery, Bay City, Michigan.",
     "facts": [
       {
         "text": "Born 7 February 1931, Chicago, Cook County, Illinois, certificate 5445; father Andrew Gusack (24, born Chicago), mother Marie Sagadin (21, born Milwaukee). The family headstone, photographed in 2015, already carved FEB. 7, 1931 under JAMES ANDREW. A funeral-home obituary and Find a Grave also give Cicero, Cook County.",
@@ -4936,11 +5282,6 @@
             "url": "https://www.patentleaderboard.com/badische/james-a-gusack/1065123"
           }
         ]
-      },
-      {
-        "text": "A family report that he grew up on a farm remains family-reported. The 1931 birth is in Cicero / Chicago, not on a farm. The documented farm is the 1950 Hampton Township, Bay County, household of Joseph J. Schaefer Sr., Lila’s father, who was listed as a farmer.",
-        "confidence": "FAMILY-REPORTED",
-        "sources": []
       },
       {
         "text": "The family headstone is carved PRAY THE ROSARY and GO TO CONFESSION, which the obituary quotes as the family’s message of advice and love. The obituary says he converted to Catholicism as a young man.",
@@ -5080,6 +5421,9 @@
             "title": "1950 U.S. Census, Hampton Township",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
           }
+        ],
+        "pictures": [
+          "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png"
         ]
       },
       {
@@ -5098,6 +5442,11 @@
         "filename": "2015_lila-l-schaefer-gusack_headstone_st-patrick-cemetery-bay-city.jpg",
         "caption": "Gusack family headstone at Saint Patrick Cemetery, Bay City, Michigan, photographed 1 October 2015. Inscription includes “PRAY THE ROSARY / GO TO CONFESSION,” Lila L. (Schaefer), 1 Feb 1934–25 Jul 1998, and James Andrew, 7 Feb 1931 (death date not yet carved in 2015).",
         "source_url": "https://images.findagrave.com/photos/2015/273/153108539_1443727300.jpg"
+      },
+      {
+        "filename": "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png",
+        "caption": "FamilySearch index screenshot of the 1950 U.S. Census, Hampton Township, Bay County, Michigan: Lila L. Schaefer, 16, daughter, with her father Joseph J. Schaefer Sr., 46.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
       }
     ]
   },
@@ -6061,11 +6410,15 @@
     ],
     "sex": "M",
     "birth": {
-      "place": "Michigan (census)",
-      "note": "About 1904 (age 36 in 1940, 46 in 1950). Not yet born at the 1900 census of Michael Schaefer’s household, as expected. Death not found."
+      "date": "1903",
+      "place": "Bay County, Michigan (memorial)",
+      "precision": "year",
+      "note": "Stone: 1903 — 1996. Memorial: 18 December 1903. Census ages (36 in 1940, 46 in 1950) fit about 1903–04."
     },
     "death": {
-      "note": "Death, obituary, and stone were not found in the research pass."
+      "date": "1996",
+      "precision": "year",
+      "note": "Stone: 1903 — 1996. Memorial: died 30 April 1996, Bay County."
     },
     "parents": [
       "michael-schaefer-sr",
@@ -6088,7 +6441,7 @@
       "living-047",
       "living-048"
     ],
-    "short_bio": "Farmer of Hampton Township, Bay County, Michigan, and father of Lila Loretta (Schaefer) Gusack. Named with his wife Mabel May Tackman as Lila’s parents in her 1998 notice. In the 1919 Bay County farm directory he appears as a child in Mike Schaefer’s household (wife Mary Frances). In 1950 he was Joseph J. Schaefer Sr., 46, farmer, with Mabel, Lila, and grandfather Micheal Schaefer Sr., 91, in the household. His own birth, marriage, and death records were not found in the research pass.",
+    "short_bio": "Farmer of Hampton Township, Bay County, Michigan, and father of Lila Loretta (Schaefer) Gusack. Named with his wife Mabel May Tackman as Lila’s parents in her 1998 notice. In the 1919 Bay County farm directory he appears as a child in Mike Schaefer’s household (wife Mary Frances). In 1950 he was Joseph J. Schaefer Sr., 46, farmer, with Mabel, Lila, and grandfather Micheal Schaefer Sr., 91, in the household. His shared headstone with Mabel reads “JOSEPH 1903 — 1996”, and Find a Grave memorial text gives 18 December 1903 and 30 April 1996. His marriage record was not found.",
     "facts": [
       {
         "text": "Named as Joseph J. Schaefer, father of Lila Loretta Schaefer, in the 29 July 1998 Daily Press notice, with mother Mabel May Tackman.",
@@ -6118,6 +6471,9 @@
             "title": "1950 census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
           }
+        ],
+        "pictures": [
+          "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png"
         ]
       },
       {
@@ -6133,9 +6489,41 @@
             "url": "https://archive.org/details/baycountymichiga00unse"
           }
         ]
+      },
+      {
+        "text": "Shared headstone, Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / MABEL 1906 — 1988 | JOSEPH 1903 — 1996.”",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave photo of the shared stone of Joseph and Mabel Schaefer"
+          }
+        ],
+        "pictures": [
+          "joseph-and-mabel-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave.jpg"
+        ]
+      },
+      {
+        "text": "Find a Grave memorial text: born 18 December 1903, Bay County; died 30 April 1996, Bay County; parents Michael Schaefer and Mary Frances Wiedyk Schaefer.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 158533270, Joseph James Schaefer",
+            "url": "https://www.findagrave.com/memorial/158533270/joseph-james-schaefer"
+          }
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png",
+        "caption": "FamilySearch index screenshot of the 1950 U.S. Census, Hampton Township, Bay County, Michigan: Lila L. Schaefer, 16, daughter, with her father Joseph J. Schaefer Sr., 46.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
+      },
+      {
+        "filename": "joseph-and-mabel-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave.jpg",
+        "caption": "Shared headstone at Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / MABEL 1906 — 1988 | JOSEPH 1903 — 1996.” Find a Grave photo."
+      }
+    ]
   },
   {
     "id": "mabel-may-tackman-schaefer",
@@ -6150,11 +6538,12 @@
     "birth": {
       "date": "1906",
       "precision": "year",
-      "note": "Find a Grave link 1906–1988; census ages (33 in 1940, 43 in 1950) are consistent with about 1906–07. Exact days not confirmed from a certificate in the research file."
+      "note": "Stone: 1906 — 1988. Memorial: 20 May 1906. Census ages (33 in 1940, 43 in 1950) are consistent."
     },
     "death": {
       "date": "1988",
-      "precision": "year"
+      "precision": "year",
+      "note": "Stone: 1906 — 1988. Memorial: died 5 December 1988, Essexville."
     },
     "parents": [
       "rudolph-rautenberg-tackman",
@@ -6177,7 +6566,7 @@
       "living-047",
       "living-048"
     ],
-    "short_bio": "Mother of Lila Loretta (Schaefer) Gusack, named Mabel May Tackman in Lila’s 1998 notice. In the 1910 Portsmouth, Bay County, census as Mabel, child of Rudolph and Flora; in the 1919 Bay County directory as a child of Rudolph Tackman and Flora. Find a Grave links use 1906–1988. Her own birth, marriage, 1988 obituary, and stone were not found in the research pass.",
+    "short_bio": "Mother of Lila Loretta (Schaefer) Gusack, named Mabel May Tackman in Lila’s 1998 notice. In the 1910 Portsmouth, Bay County, census as Mabel, child of Rudolph and Flora; in the 1919 Bay County directory as a child of Rudolph Tackman and Flora. Find a Grave links use 1906–1988. Her shared headstone with Joseph reads “MABEL 1906 — 1988”, and Find a Grave memorial text gives 20 May 1906 and 5 December 1988. Her marriage record and obituary were not found.",
     "facts": [
       {
         "text": "Named as Mabel May Tackman, mother of Lila Loretta Schaefer, in the 29 July 1998 Daily Press notice, and as Mabel (Tackman) Schaefer in Ursula Reou’s 1999 funeral notice.",
@@ -6222,9 +6611,41 @@
             "url": "https://www.findagrave.com/memorial/79124295/rudolph-rautenberg-tackman"
           }
         ]
+      },
+      {
+        "text": "Shared headstone, Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / MABEL 1906 — 1988 | JOSEPH 1903 — 1996.”",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave photo of the shared stone of Joseph and Mabel Schaefer"
+          }
+        ],
+        "pictures": [
+          "joseph-and-mabel-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave.jpg"
+        ]
+      },
+      {
+        "text": "Find a Grave memorial text: born 20 May 1906, Bay County; died 5 December 1988, Essexville.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 158533344, Mabel May Schaefer",
+            "url": "https://www.findagrave.com/memorial/158533344/mabel-may-schaefer"
+          }
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png",
+        "caption": "FamilySearch index screenshot of the 1950 U.S. Census, Hampton Township, Bay County, Michigan: Lila L. Schaefer, 16, daughter, with her father Joseph J. Schaefer Sr., 46.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
+      },
+      {
+        "filename": "joseph-and-mabel-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave.jpg",
+        "caption": "Shared headstone at Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / MABEL 1906 — 1988 | JOSEPH 1903 — 1996.” Find a Grave photo."
+      }
+    ]
   },
   {
     "id": "michael-schaefer-sr",
@@ -6286,6 +6707,9 @@
             "title": "1950 census",
             "url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
           }
+        ],
+        "pictures": [
+          "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png"
         ]
       },
       {
@@ -6297,9 +6721,33 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:KF4R-FK9"
           }
         ]
+      },
+      {
+        "text": "Shared headstone, Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / FATHER MICHAEL 1859 — 1951 / MOTHER MARY F. 1864 — 1945.”",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 102547903, photo of the shared stone",
+            "url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+          }
+        ],
+        "pictures": [
+          "michael-and-mary-f-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave-102547903.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1950_census_joseph-schaefer-household_hampton-twp-bay-mi_familysearch-index.png",
+        "caption": "FamilySearch index screenshot of the 1950 U.S. Census, Hampton Township, Bay County, Michigan: Lila L. Schaefer, 16, daughter, with her father Joseph J. Schaefer Sr., 46.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:6FS5-SS2Z"
+      },
+      {
+        "filename": "michael-and-mary-f-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave-102547903.jpg",
+        "caption": "Shared headstone at Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / FATHER MICHAEL 1859 — 1951 / MOTHER MARY F. 1864 — 1945.” Find a Grave memorial 102547903 photo.",
+        "source_url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+      }
+    ]
   },
   {
     "id": "mary-frances-wiedyk-schaefer",
@@ -6319,7 +6767,7 @@
     "children": [
       "joseph-j-schaefer"
     ],
-    "short_bio": "Wife of Michael Schaefer Sr. The 1919 directory calls her Mary Frances; the 1900 census calls her Emily, 35. NUMIDENT / related indexes give Mary F. Wiedyk and Emily Wiedyke. It is a flagged guess that these are the same woman (formal vs. familiar name, or both names used). That is not proved by a single record that prints both names together. A marriage record of Michael Schaefer to a Wiedyk / Wiedyke would settle it. Her death was not found.",
+    "short_bio": "Wife of Michael Schaefer Sr. The 1919 directory calls her Mary Frances; the 1900 census calls her Emily, 35. NUMIDENT / related indexes give Mary F. Wiedyk and Emily Wiedyke. It is a flagged guess that these are the same woman (formal vs. familiar name, or both names used). That is not proved by a single record that prints both names together. A marriage record of Michael Schaefer to a Wiedyk / Wiedyke would settle it. The shared headstone with Michael reads “MOTHER MARY F. 1864 — 1945”. Find a Grave memorial text gives her birth as 28 August 1865 and her death as 3 February 1945, and says her father, Nicholas Wiedyk, was born in the Netherlands.",
     "facts": [
       {
         "text": "1919 Bay County directory: wife of Mike Schaefer, Mary Frances.",
@@ -6354,9 +6802,54 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:NQ94-4H6"
           }
         ]
+      },
+      {
+        "text": "Shared headstone, Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / FATHER MICHAEL 1859 — 1951 / MOTHER MARY F. 1864 — 1945.”",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 102547903, photo of the shared stone",
+            "url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+          }
+        ],
+        "pictures": [
+          "michael-and-mary-f-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave-102547903.jpg"
+        ]
+      },
+      {
+        "text": "Find a Grave memorial text: “Mary Frances Wiedyk Schaefer”, born 28 August 1865, died 3 February 1945, Michigan; parents Nicholas Francis Wiedyk and Johanna Catherine DeSmith Wiedyk; married Michael Schaefer in 1881. The memorial’s birth year 1865 differs from the stone’s 1864; both are kept.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 102547903, Mary Frances Schaefer",
+            "url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+          }
+        ]
+      },
+      {
+        "text": "Find a Grave memorial of Nicholas Francis Wiedyk: born 2 June 1840 in Oudkarspel, Noord-Holland, Netherlands, as “Klaas”, son of Joris “George” Wiedyk and Immetje “Amelia” de Waardt; his listed children include Mary Frances Wiedyk Schaefer (1865–1945). This points to a Dutch Wiedyk family. Not checked against a Dutch or Michigan record.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 87333667, Nicholas Francis Wiedyk",
+            "url": "https://www.findagrave.com/memorial/87333667/nicholas_francis-wiedyk"
+          }
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "michael-and-mary-f-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave-102547903.jpg",
+        "caption": "Shared headstone at Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / FATHER MICHAEL 1859 — 1951 / MOTHER MARY F. 1864 — 1945.” Find a Grave memorial 102547903 photo.",
+        "source_url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+      }
+    ],
+    "death": {
+      "date": "1945",
+      "place": "Buried Saint Patrick Cemetery, Bay City, Michigan",
+      "precision": "year",
+      "note": "The shared stone gives 1864 — 1945. The memorial gives 3 February 1945."
+    }
   },
   {
     "id": "joseph-schaefer-father-of-michael",
@@ -6445,7 +6938,7 @@
     "children": [
       "mabel-may-tackman-schaefer"
     ],
-    "short_bio": "Born in Germany (marriage and 1910 census) and first recorded as Rudolph Rautenberg. He married Flora Carrier on 26 March 1902 in Bay City; his parents were recorded as a Rautenberg father and Louise Rautenberg. He later used the surname Tackman — the change is not explained by a record read in the research file. A guess is that John J. Tackmann was a stepfather after Louise’s later marriage, which would fit the 1900 Portsmouth household of John and Louisa Tackman (married about 1883; Rudolph is not in that household). He is buried at Green Ridge Cemetery, Bay City, not at Saint Patrick where Flora is buried. The stone reads RUDOLPH TACKMAN / 1880 † 1953.",
+    "short_bio": "Born in Germany (marriage and 1910 census) and first recorded as Rudolph Rautenberg. He married Flora Carrier on 26 March 1902 in Bay City; his parents were recorded as a Rautenberg father and Louise Rautenberg. He later used the surname Tackman — the change is not explained by a record read in the research file. Three Find a Grave memorial biographies call John J. Tackmann Rudolph’s stepfather, so that explanation is now probable, though no civil record read so far confirms it. It fits the 1900 Portsmouth household of John and Louisa Tackman (married about 1883; Rudolph is not in that household). He is buried at Green Ridge Cemetery, Bay City, not at Saint Patrick where Flora is buried. The stone reads RUDOLPH TACKMAN / 1880 † 1953.",
     "facts": [
       {
         "text": "Married Flora Carrier, 26 March 1902, Bay City, as Rudolph Rautenberg, 21, born Germany; parents ? Rautenberg and Louise Rautenberg. Flora, 18, born Essexville; parents John Carrier and Sophia Russo.",
@@ -6492,8 +6985,8 @@
         ]
       },
       {
-        "text": "1900 U.S. Census, Portsmouth Township, Bay County: John Tackman, born August 1839, Germany, immigrated 1867; Louisa, 47, born February 1853, Germany, married 17 years (about 1883); Charles, 16; Elizabeth, 14. Rudolph is not in this household. Combined with the 1902 marriage (mother Louise Rautenberg), it is a guess that Louisa is Rudolph’s mother and John Tackman is a stepfather. That guess is not proved: no earlier Rautenberg marriage, no death of Rudolph’s father, and no record explicitly calling John a stepfather were read. A RootsWeb “Belgian families” extract that gave Belgium as the parents’ nativity may be a different household or a mis-coded transcription; the FamilySearch index for this household gives Germany.",
-        "confidence": "GUESS",
+        "text": "1900 U.S. Census, Portsmouth Township, Bay County: John Tackman, born August 1839, Germany, immigrated 1867; Louisa, 47, born February 1853, Germany, married 17 years (about 1883); Charles, 16; Elizabeth, 14. Rudolph is not in this household. Combined with the 1902 marriage (mother Louise Rautenberg), it was first a guess that Louisa is Rudolph’s mother and John Tackman is a stepfather. A RootsWeb “Belgian families” extract that gave Belgium as the parents’ nativity may be a different household or a mis-coded transcription; the FamilySearch index for this household gives Germany. Three Find a Grave memorial biographies now say so: Rudolph’s calls him “Stepson of John J. Tackman”; John J. Tackmann’s says “Stepfather of Auguste E. and Rudolph R.”; and Louisa’s says she “Married an unknown in Prussia. From this marriage, Auguste E. and Rudolph were born,” and names John J. Tackman as her second husband, married 9 August 1883 in Bay City. This makes the stepfather explanation probable. No civil record read so far (the 1883 marriage, or a death certificate) confirms it.",
+        "confidence": "PROBABLE",
         "sources": [
           {
             "title": "1900 U.S. Census, Portsmouth Township",
@@ -6718,7 +7211,7 @@
     "children": [
       "rudolph-rautenberg-tackman"
     ],
-    "short_bio": "Named as Louise Rautenberg, mother of Rudolph Rautenberg, on his 26 March 1902 marriage. The 1900 Portsmouth census lists Louisa, 47, born February 1853, Germany, wife of John Tackman, married 17 years (about 1883). It is a guess, not proved, that she is the same Louise and that John was a later husband / stepfather of Rudolph. Find a Grave uses Louisa Rautenberg Tackmann, 1852–1936.",
+    "short_bio": "Named as Louise Rautenberg, mother of Rudolph Rautenberg, on his 26 March 1902 marriage. The 1900 Portsmouth census lists Louisa, 47, born February 1853, Germany, wife of John Tackman, married 17 years (about 1883). Three Find a Grave memorial biographies say Louisa’s first husband was “unknown in Prussia” and that John J. Tackman, whom she married in 1883, was Rudolph’s stepfather; that is probable, though no civil record read so far confirms it. Find a Grave uses Louisa Rautenberg Tackmann, 1852–1936.",
     "facts": [
       {
         "text": "Named as Louise Rautenberg, mother of Rudolph Rautenberg, on the 26 March 1902 Bay City marriage.",
@@ -6749,9 +7242,25 @@
             "url": "https://www.findagrave.com/memorial/79124295/rudolph-rautenberg-tackman"
           }
         ]
+      },
+      {
+        "text": "Find a Grave memorial text for Louisa: “Married an unknown in Prussia. From this marriage, Auguste E. and Rudolph were born. 2nd husband, John J. Tackman whom she married August 9, 1883 in Bay City.” Her parents are given as Gottfried and Caroline (Pukal) Rautenberg, and she is said to have immigrated in 1880.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 79138605, Louisa Tackmann",
+            "url": "https://www.findagrave.com/memorial/79138605/louisa-tackmann"
+          }
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg",
+        "caption": "Shared headstone at Green Ridge Cemetery, Bay City, Michigan: “TACKMANN / LOUISA 1850 — 1936 / JOHN 1840 — 1917.” Find a Grave photo. The memorials give different birth years (Louisa 1852, John 1839).",
+        "source_url": "https://www.findagrave.com/memorial/79138763/john_j-tackmann"
+      }
+    ]
   },
   {
     "id": "unknown-rautenberg-father",
@@ -6804,7 +7313,7 @@
       "louise-rautenberg-tackman"
     ],
     "children": [],
-    "short_bio": "Head of the 1900 Portsmouth Township, Bay County, household: John Tackman, born August 1839, Germany, immigrated 1867, with wife Louisa and children Charles and Elizabeth. Rudolph is not in this household. A guess — not proved — is that he was a stepfather of Rudolph Rautenberg after marrying Louise / Louisa. Find a Grave links him as Rudolph’s father (1839–1917), which may be a formal or a stepfather relationship.",
+    "short_bio": "Head of the 1900 Portsmouth Township, Bay County, household: John Tackman, born August 1839, Germany, immigrated 1867, with wife Louisa and children Charles and Elizabeth. Rudolph is not in this household. Three Find a Grave memorial biographies call him the stepfather of Rudolph Rautenberg, so that is probable, though no civil record read so far confirms it. Find a Grave links him as Rudolph’s father (1839–1917), which may be a formal or a stepfather relationship.",
     "facts": [
       {
         "text": "1900 U.S. Census, Portsmouth Township, Bay County: John Tackman, born August 1839, Germany, immigrated 1867; wife Louisa; children Charles, 16, and Elizabeth, 14. Rudolph is not in the household.",
@@ -6817,8 +7326,8 @@
         ]
       },
       {
-        "text": "Guess, not proved: stepfather of Rudolph Rautenberg after a marriage to Louise / Louisa about 1883 (the 1900 “married 17 years”). No record explicitly calling him a stepfather was read.",
-        "confidence": "GUESS",
+        "text": "Probably stepfather of Rudolph Rautenberg, after marrying Louise / Louisa about 1883 (the 1900 “married 17 years”). Three Find a Grave memorial biographies now say so: Rudolph’s calls him “Stepson of John J. Tackman”; John J. Tackmann’s says “Stepfather of Auguste E. and Rudolph R.”; and Louisa’s says she “Married an unknown in Prussia. From this marriage, Auguste E. and Rudolph were born,” and names John J. Tackman as her second husband, married 9 August 1883 in Bay City. This makes the stepfather explanation probable. No civil record read so far (the 1883 marriage, or a death certificate) confirms it.",
+        "confidence": "PROBABLE",
         "sources": []
       },
       {
@@ -6830,8 +7339,99 @@
             "url": "https://www.findagrave.com/memorial/79124295/rudolph-rautenberg-tackman"
           }
         ]
+      },
+      {
+        "text": "The shared Tackmann stone reads “LOUISA 1850 — 1936 / JOHN 1840 — 1917”, while the memorials give Louisa born 27 September 1852 and John born 9 August 1839. Both are kept.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 79138763, photo of the shared stone",
+            "url": "https://www.findagrave.com/memorial/79138763/john_j-tackmann"
+          }
+        ],
+        "pictures": [
+          "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg",
+        "caption": "Shared headstone at Green Ridge Cemetery, Bay City, Michigan: “TACKMANN / LOUISA 1850 — 1936 / JOHN 1840 — 1917.” Find a Grave photo. The memorials give different birth years (Louisa 1852, John 1839).",
+        "source_url": "https://www.findagrave.com/memorial/79138763/john_j-tackmann"
+      }
+    ]
+  },
+  {
+    "id": "living-060",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-061",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-062",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-063",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-064",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-065",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-066",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
+  },
+  {
+    "id": "living-067",
+    "name": "Living",
+    "living": true,
+    "parents": [
+      "living-010",
+      "living-011"
+    ]
   }
 ]
