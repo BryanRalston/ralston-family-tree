@@ -18,7 +18,7 @@ SHOWN_NAMES = {
     "living-020": "Annette Degnan",
     "living-022": "Christopher Gusack",
 }
-EXPECTED_COUNTS = {"people": 147, "named": 107, "living": 40}
+EXPECTED_COUNTS = {"people": 151, "named": 111, "living": 40}
 CONFIDENCE = {"CONFIRMED", "CONFIRMED-BY-OBITUARY", "PROBABLE", "FAMILY-REPORTED", "TREE-REPORTED", "GUESS"}
 REQUIRED = [
     "index.html",
