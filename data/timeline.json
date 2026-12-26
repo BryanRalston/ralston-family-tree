@@ -1413,13 +1413,13 @@
       "people": [
         "tobias-a-barrett"
       ],
-      "place": "Massachusetts",
+      "place": "Boston, Massachusetts",
       "confidence": "CONFIRMED",
       "branches": [
         "Barrett"
       ],
-      "note": "Massachusetts Catholic Order of Foresters death-claim index; a civil death certificate has not yet been read.",
-      "place_full": "Massachusetts (East Boston court; exact place of death not on the index)"
+      "note": "Boston death certificate no. 10002: died at Boston City Hospital; buried Holy Cross Cemetery, Malden, 30 November 1927. The Massachusetts Catholic Order of Foresters death-claim index gives the same date.",
+      "place_full": "Boston City Hospital, Boston, Massachusetts"
     },
     {
       "year": 1928,

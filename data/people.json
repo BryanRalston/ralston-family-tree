@@ -461,6 +461,19 @@
             "url": "https://www.dignitymemorial.com/obituaries/arlington-va/john-ralston-11779826"
           }
         ]
+      },
+      {
+        "text": "Original 1956 Virginia marriage certificate no. 32364, Alexandria: John Joseph Ralston, 26, single, civil engineer, born Brooklyn, New York, parents Emery E. Ralston and Eileen McAuliffe, of 1447 Martha Custis Drive, Alexandria; and Mary Bernadette Barrett, 25, single, secretary, born Newport, Rhode Island, parents Michael J. Barrett and Margaret Murphy, of 304 Moncure Drive, Alexandria. License issued 20 November 1956; married 24 November 1956 in Alexandria by Rev. Edward S. Hopkins (Roman Catholic). Her birthplace Newport, Rhode Island, is consistent with the memorial’s Providence County.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Virginia marriage certificate no. 32364, John Joseph Ralston and Mary Bernadette Barrett, Alexandria, 24 November 1956",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:QVB1-MQS9"
+          }
+        ],
+        "pictures": [
+          "1956-11-24_marriage-certificate_john-ralston-mary-barrett_alexandria-va_familysearch-QVB1-MQS9.jpg"
+        ]
       }
     ],
     "photos": [
@@ -478,6 +491,11 @@
         "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
         "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
         "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
+      },
+      {
+        "filename": "1956-11-24_marriage-certificate_john-ralston-mary-barrett_alexandria-va_familysearch-QVB1-MQS9.jpg",
+        "caption": "Virginia marriage certificate no. 32364: John Joseph Ralston (26, civil engineer) and Mary Bernadette Barrett (25, secretary), married 24 November 1956 in Alexandria by Rev. Edward S. Hopkins.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:QVB1-MQS9"
       }
     ]
   },
@@ -594,6 +612,19 @@
             "url": "https://www.dignitymemorial.com/obituaries/arlington-va/john-ralston-11779826"
           }
         ]
+      },
+      {
+        "text": "Original 1956 Virginia marriage certificate no. 32364, Alexandria: John Joseph Ralston, 26, single, civil engineer, born Brooklyn, New York, parents Emery E. Ralston and Eileen McAuliffe, of 1447 Martha Custis Drive, Alexandria; and Mary Bernadette Barrett, 25, single, secretary, born Newport, Rhode Island, parents Michael J. Barrett and Margaret Murphy, of 304 Moncure Drive, Alexandria. License issued 20 November 1956; married 24 November 1956 in Alexandria by Rev. Edward S. Hopkins (Roman Catholic). Her birthplace Newport, Rhode Island, is consistent with the memorial’s Providence County.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Virginia marriage certificate no. 32364, John Joseph Ralston and Mary Bernadette Barrett, Alexandria, 24 November 1956",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:QVB1-MQS9"
+          }
+        ],
+        "pictures": [
+          "1956-11-24_marriage-certificate_john-ralston-mary-barrett_alexandria-va_familysearch-QVB1-MQS9.jpg"
+        ]
       }
     ],
     "photos": [
@@ -601,6 +632,11 @@
         "filename": "2013_ralston-maag_shared-headstone_st-marys-alexandria.jpg",
         "caption": "Shared Maag/Ralston headstone at Saint Mary's Catholic Cemetery, Alexandria, Virginia, photographed in 2013. Inscription: MAAG — Arthur F., 1921–2000, and Betty Barrett (no dates on the stone in 2013); RALSTON — John J., 1930–1996, and Mary Barrett, 1931–2009.",
         "source_url": "https://images.findagrave.com/photos/2013/42/105076835_136070356513.jpg"
+      },
+      {
+        "filename": "1956-11-24_marriage-certificate_john-ralston-mary-barrett_alexandria-va_familysearch-QVB1-MQS9.jpg",
+        "caption": "Virginia marriage certificate no. 32364: John Joseph Ralston (26, civil engineer) and Mary Bernadette Barrett (25, secretary), married 24 November 1956 in Alexandria by Rev. Edward S. Hopkins.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:QVB1-MQS9"
       }
     ]
   },
@@ -822,6 +858,32 @@
         "text": "A marriage record for Emery and Eileen has not been found. New York City civil marriage indexes for 1920–1935 were checked without a confirmed hit.",
         "confidence": "CONFIRMED",
         "sources": []
+      },
+      {
+        "text": "Original 1930 census sheet, Brooklyn: Emery Ralston, 29, married at 27, born West Virginia (father born Virginia, mother born West Virginia), typist for a railroad; Eileen, 31, married at 28, born Illinois, teacher in the public schools. No children in the household.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1930 U.S. Census, Brooklyn",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:X4N1-G68"
+          }
+        ],
+        "pictures": [
+          "1930_census_emery-eileen-ralston-household_brooklyn-ny_familysearch-X4N1-G68_crop.jpg"
+        ]
+      },
+      {
+        "text": "Original 1940 census sheet, Brooklyn, ED 24-1095: Emery Ralston, head, 38, born Virginia, teacher in a public school; Eileen, wife, 42, born Illinois; son John, 9, born New York. Emery’s 1940 occupation (public school teacher) differs from his 1930 occupation (railroad typist); both are recorded as written. The picture is cropped below John’s line to leave out a younger family member.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1940 U.S. Census, Brooklyn, ED 24-1095",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:KQ9F-P6C"
+          }
+        ],
+        "pictures": [
+          "1940_census_emery-eileen-john-ralston_brooklyn-ny_crop_daughter-line-removed.jpg"
+        ]
       }
     ],
     "photos": [
@@ -844,6 +906,16 @@
         "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
         "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
         "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
+      },
+      {
+        "filename": "1930_census_emery-eileen-ralston-household_brooklyn-ny_familysearch-X4N1-G68_crop.jpg",
+        "caption": "1930 U.S. Census, Brooklyn (crop): Emery Ralston, 29, railroad typist, and Eileen, 31, public school teacher.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:X4N1-G68"
+      },
+      {
+        "filename": "1940_census_emery-eileen-john-ralston_brooklyn-ny_crop_daughter-line-removed.jpg",
+        "caption": "1940 U.S. Census, Brooklyn (crop, lines below the son John left out for privacy): Emery Ralston, 38, public school teacher; Eileen, 42; John, 9.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:KQ9F-P6C"
       }
     ]
   },
@@ -926,6 +998,32 @@
         "pictures": [
           "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg"
         ]
+      },
+      {
+        "text": "Original 1930 census sheet, Brooklyn: Emery Ralston, 29, married at 27, born West Virginia (father born Virginia, mother born West Virginia), typist for a railroad; Eileen, 31, married at 28, born Illinois, teacher in the public schools. No children in the household.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1930 U.S. Census, Brooklyn",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:X4N1-G68"
+          }
+        ],
+        "pictures": [
+          "1930_census_emery-eileen-ralston-household_brooklyn-ny_familysearch-X4N1-G68_crop.jpg"
+        ]
+      },
+      {
+        "text": "Original 1940 census sheet, Brooklyn, ED 24-1095: Emery Ralston, head, 38, born Virginia, teacher in a public school; Eileen, wife, 42, born Illinois; son John, 9, born New York. Emery’s 1940 occupation (public school teacher) differs from his 1930 occupation (railroad typist); both are recorded as written. The picture is cropped below John’s line to leave out a younger family member.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1940 U.S. Census, Brooklyn, ED 24-1095",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:KQ9F-P6C"
+          }
+        ],
+        "pictures": [
+          "1940_census_emery-eileen-john-ralston_brooklyn-ny_crop_daughter-line-removed.jpg"
+        ]
       }
     ],
     "photos": [
@@ -948,6 +1046,16 @@
         "filename": "1950_census_brooklyn-ed-24-1277_ralston-mcauliffe-household-crop_living-line-removed.jpg",
         "caption": "1950 U.S. Census, Brooklyn, Kings County, New York, enumeration district 24-1277, sheet 6 (crop of the public NARA schedule image): the McAuliffe household at 442 86th Street (Catherine, head) and the Ralston household upstairs (Emery, head; Eileen M., wife; John J., son). The next line, a daughter who may still be living, and the households below were cropped off to keep living relatives private.",
         "source_url": "https://1950census.archives.gov/search/?ed=24-1277&name=Ralston"
+      },
+      {
+        "filename": "1930_census_emery-eileen-ralston-household_brooklyn-ny_familysearch-X4N1-G68_crop.jpg",
+        "caption": "1930 U.S. Census, Brooklyn (crop): Emery Ralston, 29, railroad typist, and Eileen, 31, public school teacher.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:X4N1-G68"
+      },
+      {
+        "filename": "1940_census_emery-eileen-john-ralston_brooklyn-ny_crop_daughter-line-removed.jpg",
+        "caption": "1940 U.S. Census, Brooklyn (crop, lines below the son John left out for privacy): Emery Ralston, 38, public school teacher; Eileen, 42; John, 9.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:KQ9F-P6C"
       }
     ]
   },
@@ -1102,6 +1210,45 @@
         "pictures": [
           "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png"
         ]
+      },
+      {
+        "text": "Deer Park Cemetery, Garrett County, Maryland, stone: “RALSTON / JEFFERSON LEE / 1870 — 1936”. The stone reads 1870, so the 1936 obituary’s birth year 1879 is a misprint; the obituary’s own age (66 years, 9 months, 11 days) and the 1920 census age 49 agree with about 1870. The memorial gives 11 March 1870, Allegany County (tree/memorial detail, not on the stone).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 148103670, Jefferson Lee Ralston",
+            "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
+          }
+        ],
+        "pictures": [
+          "1936_jefferson-lee-ralston_headstone-1870-1936_deer-park-cemetery-md_findagrave-148103670.jpg"
+        ]
+      },
+      {
+        "text": "Original 1920 census sheet, Garrett County, Maryland, Election District 1, household 156: Jefferson L. Ralston, boarder, 49, widowed, farm laborer, born Maryland, parents born Maryland, in the household of Henry A. Miller and Levada Miller.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1920 U.S. Census, Garrett County, Maryland",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M6QP-QS2"
+          }
+        ],
+        "pictures": [
+          "1920_census_jefferson-l-ralston-boarder_garrett-md_familysearch-M6QP-QS2_crop.jpg"
+        ]
+      },
+      {
+        "text": "Mother: his brother Rev. Samuel Henry Ralston’s obituary (The Sentinel, Carlisle, Pennsylvania, 24 July 1953, as transcribed on Find a Grave) calls Samuel “Son of the late Jefferson and Elizabeth Kahl Ralston”, and Jefferson Lee’s 1936 obituary names Rev. Samuel Ralston as his brother. With his father named in two obituaries and the family buried together at Deer Park, Elizabeth (Kahl) Ralston as Jefferson Lee’s mother is probable (very strong), but no record naming Jefferson Lee’s own mother has been read.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 140846118, Rev. Samuel Henry Ralston",
+            "url": "https://www.findagrave.com/memorial/140846118/samuel_henry-ralston"
+          }
+        ],
+        "pictures": [
+          "1953-07-24_obituary-transcription_rev-samuel-henry-ralston_son-of-jefferson-and-elizabeth-kahl-ralston_findagrave-140846118.jpg"
+        ]
       }
     ],
     "photos": [
@@ -1124,6 +1271,21 @@
         "filename": "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png",
         "caption": "The Republican, Oakland, Maryland, 8 July 1937, front page: obituary “MRS. CATHERINE E. SHANK”, which calls her “a daughter of Thomas Jefferson Ralston”. Internet Archive copy.",
         "source_url": "https://archive.org/details/scm15416/page/n656"
+      },
+      {
+        "filename": "1936_jefferson-lee-ralston_headstone-1870-1936_deer-park-cemetery-md_findagrave-148103670.jpg",
+        "caption": "Deer Park Cemetery, Maryland: “RALSTON / JEFFERSON LEE / 1870 — 1936”.",
+        "source_url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
+      },
+      {
+        "filename": "1920_census_jefferson-l-ralston-boarder_garrett-md_familysearch-M6QP-QS2_crop.jpg",
+        "caption": "1920 U.S. Census, Garrett County, Maryland (crop): Jefferson L. Ralston, boarder, 49, widowed, farm laborer.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M6QP-QS2"
+      },
+      {
+        "filename": "1953-07-24_obituary-transcription_rev-samuel-henry-ralston_son-of-jefferson-and-elizabeth-kahl-ralston_findagrave-140846118.jpg",
+        "caption": "Find a Grave memorial of Rev. Samuel Henry Ralston, quoting his 1953 obituary: “Son of the late Jefferson and Elizabeth Kahl Ralston”.",
+        "source_url": "https://www.findagrave.com/memorial/140846118/samuel_henry-ralston"
       }
     ]
   },
@@ -1238,6 +1400,19 @@
         "pictures": [
           "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png"
         ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, September 1927: “MRS. JEFF RALSTON. Mrs. Jeff Ralston, 48 years of age, wife of Mr. Jeff Ralston, of Swanton, died Friday morning at Spencer, W. Va. Funeral services were held Sunday at Newburg, W. Va., interment being made Tuesday in the cemetery there.” She is survived by her husband and five children. This fits her death certificate (Friday 2 September 1927) and places her burial at Newburg; the cemetery is not named.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, September 1927 (Internet Archive)",
+            "url": "https://archive.org/details/scm15411/page/n716"
+          }
+        ],
+        "pictures": [
+          "1927-09_death-notice_mrs-jeff-ralston-cora-emerson_spencer-wva_republican-oakland-md_internet-archive.jpg"
+        ]
       }
     ],
     "photos": [
@@ -1250,6 +1425,11 @@
         "filename": "1898-02-24_marriage-licenses_jefferson-ralston_cora-emerson_republican-oakland-md_internet-archive.png",
         "caption": "The Republican, Oakland, Maryland, 24 February 1898, list of marriage licenses issued since 1 January: “Jefferson Ralston, of Grant county, West Va., and Cora Emerson, of Preston county, West Va.” Internet Archive copy.",
         "source_url": "https://archive.org/details/scm15401/page/n64"
+      },
+      {
+        "filename": "1927-09_death-notice_mrs-jeff-ralston-cora-emerson_spencer-wva_republican-oakland-md_internet-archive.jpg",
+        "caption": "The Republican, Oakland, Maryland, September 1927: death notice of Mrs. Jeff Ralston, buried at Newburg, West Virginia.",
+        "source_url": "https://archive.org/details/scm15411/page/n716"
       }
     ]
   },
@@ -1588,9 +1768,28 @@
             "url": "https://www.findagrave.com/memorial/148103670/jefferson-lee-ralston"
           }
         ]
+      },
+      {
+        "text": "Find a Grave memorial 140846118 quotes The Sentinel (Carlisle, Pennsylvania), 24 July 1953: Rev. Samuel Henry Ralston, “Son of the late Jefferson and Elizabeth Kahl Ralston”; and his 7 June 1911 Johnstown marriage abstract: “Samuel H. Ralston, 38, son of Thomas J. & Elizabeth”. Conflicts kept: death 23 July 1953 (memorial and newspaper) vs 3 July 1953 (FamilySearch tree); burial Trindle Springs Lutheran Cemetery vs “Mechanicsburg Cemetery” (FamilySearch tree).",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 140846118, Rev. Samuel Henry Ralston",
+            "url": "https://www.findagrave.com/memorial/140846118/samuel_henry-ralston"
+          }
+        ],
+        "pictures": [
+          "1953-07-24_obituary-transcription_rev-samuel-henry-ralston_son-of-jefferson-and-elizabeth-kahl-ralston_findagrave-140846118.jpg"
+        ]
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "filename": "1953-07-24_obituary-transcription_rev-samuel-henry-ralston_son-of-jefferson-and-elizabeth-kahl-ralston_findagrave-140846118.jpg",
+        "caption": "Find a Grave memorial of Rev. Samuel Henry Ralston, quoting his 1953 obituary.",
+        "source_url": "https://www.findagrave.com/memorial/140846118/samuel_henry-ralston"
+      }
+    ],
     "sex": "M"
   },
   {
@@ -1861,6 +2060,19 @@
         "pictures": [
           "1937-07-08_obituary_catherine-e-ralston-shank_republican-oakland-md_p1_internet-archive.png"
         ]
+      },
+      {
+        "text": "Deer Park Cemetery, Garrett County, Maryland, stone: “THOMAS JEFFERSON RALSTON / Born May 16, 1843 / Died Aug 16, 1899”. This is the first reading of the 16 August 1899 death day from something other than a tree; the memorial notes the stone is worn and the dates are hard to read. It fits the Republican of 14 September 1899 (“Since the death of Mr. Jeff Ralston”).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 26564579, Thomas Jefferson Ralston",
+            "url": "https://www.findagrave.com/memorial/26564579/thomas-jefferson-ralston"
+          }
+        ],
+        "pictures": [
+          "1899_thomas-jefferson-ralston_headstone_deer-park-cemetery-md_findagrave-26564579.jpg"
+        ]
       }
     ],
     "photos": [
@@ -1883,6 +2095,11 @@
         "filename": "1899-09-14_notice_since-death-of-jeff-ralston_republican-oakland-md_internet-archive.png",
         "caption": "The Republican, Oakland, Maryland, 14 September 1899: “Since the death of Mr. Jeff Ralston the family have rented and moved into Hanson Lewis’ cottage here. The eldest son, Mr. S. H. Ralston, is to be the principal of our public school this winter.” Internet Archive copy.",
         "source_url": "https://archive.org/details/scm15401/page/n735"
+      },
+      {
+        "filename": "1899_thomas-jefferson-ralston_headstone_deer-park-cemetery-md_findagrave-26564579.jpg",
+        "caption": "Deer Park Cemetery, Maryland: Thomas Jefferson Ralston, born May 16, 1843, died Aug 16, 1899.",
+        "source_url": "https://www.findagrave.com/memorial/26564579/thomas-jefferson-ralston"
       }
     ]
   },
@@ -1971,9 +2188,119 @@
             "url": "https://www.familysearch.org/tree/person/details/2TBT-289"
           }
         ]
+      },
+      {
+        "text": "Deer Park Cemetery, Garrett County, Maryland, stone: “ELIZABETH RALSTON / 1846 — 1934” (memorial: “Wife of Thomas Jefferson Ralson”). The 1846 birth year agrees with the 1900 census (February 1846) rather than the tree’s 20 January 1845.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 26564537, Elizabeth Ralston",
+            "url": "https://www.findagrave.com/memorial/26564537/elizabeth-ralston"
+          }
+        ],
+        "pictures": [
+          "1934_elizabeth-kahl-ralston_headstone_deer-park-cemetery-md_findagrave-26564537.jpg"
+        ]
+      },
+      {
+        "text": "Original 1900 census sheet, Garrett County, Maryland: Elizabeth Ralston, head, born February 1846, Germany, immigrated 1847, widowed, 9 children born, 9 living, farm; Samuel H. (born March 1875, school teacher), Blanch A. (born July 1875, dressmaker), Ada V. (born September 1882), Elsie M. (born April 1890).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1900 U.S. Census, Garrett County, Maryland",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M32W-VR9"
+          }
+        ],
+        "pictures": [
+          "1900_census_elizabeth-ralston-household_garrett-md_familysearch-M32W-VR9_crop.jpg"
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland, autumn 1886: Circuit Court for Garrett County, In Equity No. 360, “Elizabeth Ralston and others” against “Elizabeth Kahl”, trustee’s sale of lots 4 and 5 on Flat Street, Accident, conveyed in 1865 to “Valentine Kahl and others”, and a quarter-acre lot from “Valentine Kahl and wife to Catharine E. Kahl” (1877). The Order Nisi reports the sale made to Elizabeth Kahl. The plaintiff is probably Anna Elizabeth (Kahl) Ralston; how she was related to the Kahls named is not stated.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland, 1886, trustee’s sale (Internet Archive)",
+            "url": "https://archive.org/details/scm15395-3/page/n8"
+          },
+          {
+            "title": "The Republican, Oakland, Maryland, 1886, Order Nisi (Internet Archive)",
+            "url": "https://archive.org/details/scm15395-3/page/n38"
+          }
+        ],
+        "pictures": [
+          "1886-10_trustees-sale_elizabeth-ralston-and-others-v-elizabeth-kahl_lots-4-5-accident_republican-oakland-md_internet-archive.jpg",
+          "1886-11_order-nisi_elizabeth-ralston-and-others-v-elizabeth-kahl_equity-360_republican-oakland-md_internet-archive.jpg"
+        ]
+      },
+      {
+        "text": "Pennsylvania death index, 1934: “ELIZABETH RALSTON, JHNSTN, … 3 6 34, 26656”, read as died 6 March 1934, Johnstown, certificate 26656. Johnstown Tribune obituary index 1930–1934, p. 272: “RALSTON Elizabeth 1934-3-7”. Neither gives age or maiden name; that this is our Elizabeth is a strong probable match, because the tree gives her death as 6 March 1934, Johnstown. The certificate itself is not on FamilySearch.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Pennsylvania State Archives death index 1934, R–S, p. 1717",
+            "url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/vital-records/death-records"
+          },
+          {
+            "title": "Johnstown Tribune obituary index 1930–34, p. 272",
+            "url": "http://genindex.cclsys.org/Obituary_Tribune_Index/Obit_Index_1930_34.pdf"
+          }
+        ],
+        "pictures": [
+          "1934-03-06_death-index_elizabeth-ralston_johnstown-cambria-pa_pa-state-archives-d34-rs-p1717.jpg",
+          "1934-03-07_obituary-index_elizabeth-ralston_tribune-johnstown-pa_hemminger-index-1930-34-p272.jpg"
+        ]
+      },
+      {
+        "text": "The Republican, Oakland, Maryland (year probably 1925): Valentine Kahl of Accident died Saturday 11 April, nearly 87, leaving his aged widow, four children and seven grandchildren; buried from Zion Lutheran church. He is probably the tree’s Valentine Kehl (1838–1925), a brother of Anna Elizabeth Kahl, not a parent.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "The Republican, Oakland, Maryland (Internet Archive scm15410, leaf 565)",
+            "url": "https://archive.org/details/scm15410"
+          }
+        ],
+        "pictures": [
+          "1925-04_obituary_valentine-kahl-accident_republican-oakland-md_internet-archive-scm15410.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1934_elizabeth-kahl-ralston_headstone_deer-park-cemetery-md_findagrave-26564537.jpg",
+        "caption": "Deer Park Cemetery, Maryland: “ELIZABETH RALSTON / 1846 — 1934”.",
+        "source_url": "https://www.findagrave.com/memorial/26564537/elizabeth-ralston"
+      },
+      {
+        "filename": "1900_census_elizabeth-ralston-household_garrett-md_familysearch-M32W-VR9_crop.jpg",
+        "caption": "1900 U.S. Census, Garrett County, Maryland (crop): Elizabeth Ralston, widowed, with Samuel H., Blanch A., Ada V. and Elsie M.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M32W-VR9"
+      },
+      {
+        "filename": "1886-10_trustees-sale_elizabeth-ralston-and-others-v-elizabeth-kahl_lots-4-5-accident_republican-oakland-md_internet-archive.jpg",
+        "caption": "The Republican, Oakland, 1886: trustee’s sale, Elizabeth Ralston and others vs. Elizabeth Kahl, Equity No. 360.",
+        "source_url": "https://archive.org/details/scm15395-3/page/n8"
+      },
+      {
+        "filename": "1886-11_order-nisi_elizabeth-ralston-and-others-v-elizabeth-kahl_equity-360_republican-oakland-md_internet-archive.jpg",
+        "caption": "The Republican, Oakland, 1886: Order Nisi, Elizabeth Ralston and others vs. Elizabeth Kahl.",
+        "source_url": "https://archive.org/details/scm15395-3/page/n38"
+      },
+      {
+        "filename": "1934-03-06_death-index_elizabeth-ralston_johnstown-cambria-pa_pa-state-archives-d34-rs-p1717.jpg",
+        "caption": "Pennsylvania death index 1934: Elizabeth Ralston, Johnstown, 6 March 1934, certificate 26656."
+      },
+      {
+        "filename": "1934-03-07_obituary-index_elizabeth-ralston_tribune-johnstown-pa_hemminger-index-1930-34-p272.jpg",
+        "caption": "Johnstown Tribune obituary index: Ralston, Elizabeth, 7 March 1934.",
+        "source_url": "http://genindex.cclsys.org/Obituary_Tribune_Index/Obit_Index_1930_34.pdf"
+      },
+      {
+        "filename": "1925-04_obituary_valentine-kahl-accident_republican-oakland-md_internet-archive-scm15410.jpg",
+        "caption": "The Republican, Oakland: obituary of Valentine Kahl of Accident.",
+        "source_url": "https://archive.org/details/scm15410"
+      }
+    ]
   },
   {
     "id": "george-robert-ralston",
@@ -2238,7 +2565,9 @@
     },
     "death": {
       "date": "1895",
-      "precision": "year"
+      "place": "Near McDowell, Highland County, Virginia; buried McDowell Cemetery",
+      "precision": "year",
+      "note": "Conflict kept: the Highland Recorder of 29 November 1895 reports he was found dead on the morning of 23 November 1895, aged about 80 (born about 1815), and his son’s 1897 deposition shows he was alive on 20 April 1895. The shared stone reads 1821 — 1896. The chancery bill leaves the year blank (“189_”)."
     },
     "parents": [
       "samuel-ralston-elder",
@@ -2309,6 +2638,93 @@
             "url": "https://archive.org/details/historyofhighlan00mort"
           }
         ]
+      },
+      {
+        "text": "Shared stone, McDowell Cemetery, Highland County, Virginia: “SAMUEL RALSTON / 1821 — 1896 / ELIZA His Wife / 1821 — 1887”.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 104931009, Samuel Ralston",
+            "url": "https://www.findagrave.com/memorial/104931009/samuel-ralston"
+          }
+        ],
+        "pictures": [
+          "samuel-ralston-1821-1896-and-eliza-hook-1821-1887_shared-headstone_mcdowell-cemetery-highland-va_findagrave-104931009.jpg"
+        ]
+      },
+      {
+        "text": "Highland Recorder, 29 November 1895, p. 2 (Virginia Chronicle OCR text): “On the morning of the 23rd inst, Samuel Ralston, aged about 80 yrs., was found dead in the woods near his home on Cowpasture, not far from McDowell.” It says he had kept a blacksmith shop at the Sulphur Spring and had been living with his son, Mr. Jas. Ralston. This puts his death about 22–23 November 1895 and his birth about 1815, which conflicts with the stone (1821 — 1896). Both are kept.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Highland Recorder, 29 November 1895, p. 2 (Virginia Chronicle)",
+            "url": "https://www.virginiachronicle.com/?a=d&d=HR18951129.1.2"
+          }
+        ],
+        "pictures": [
+          "1895-11-29_highland-recorder_p2_found-dead_samuel-ralston_virginia-chronicle-ocr.jpg"
+        ]
+      },
+      {
+        "text": "Original 1850 census sheet, Highland County, Virginia, dwelling 572: Samuel Ralston, 31, blacksmith; Eliza, 30 (index says 31); Mary C., 9; Thos J., 7; Susan A., 5; Robert M., 3; James M., 2/12.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1850 U.S. Census, Highland County, Virginia",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-29R"
+          }
+        ],
+        "pictures": [
+          "1850_census_samuel-eliza-ralston-household_highland-va_familysearch-M8D4-29R_crop.jpg"
+        ]
+      },
+      {
+        "text": "Original 1860 census sheet, Highland County, Virginia (McDowell P.O.), dwelling 7: Samuel Ralston, 39, blacksmith; Eliza, 37 (index says 39); Thomas J., 17; Susan, 15; Louisa, 14; Robert, 12; James, 10; Daniel, 7; George, 6; John, 4.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1860 U.S. Census, Highland County, Virginia",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M41C-52W"
+          }
+        ],
+        "pictures": [
+          "1860_census_samuel-eliza-ralston-household_highland-va_familysearch-M41C-52W_crop.jpg"
+        ]
+      },
+      {
+        "text": "Highland County chancery case 1903-010 (Library of Virginia): the bill says “Same Ralston, late of the County of Highland departed this life on the ___ day of ___ 189_” (Same read as Sam’l), owing $2,088 due 27 September 1892, with E. M. Arbogast as administrator; it names the heirs “James M. Ralston, Daniel C. Ralston, Jno Ralston, Mrs Mary Cook and all the other heirs of Same Ralston decd”. These heirs match the children of Samuel and Eliza. The death year is left blank, so it does not settle 1895 vs 1896.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Library of Virginia, Highland chancery 1903-010, image 2",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0002.pdf"
+          },
+          {
+            "title": "Library of Virginia, Highland chancery 1903-010, image 4",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0004.pdf"
+          }
+        ],
+        "pictures": [
+          "1903_chancery-bill_e-m-arbogast-vs-heirs-of-same-ralston_highland_lva-1903-010-img02.jpg",
+          "1903_chancery-bill_heirs-james-m-daniel-c-jno-ralston-mrs-mary-cook_highland_lva-1903-010-img04.jpg"
+        ]
+      },
+      {
+        "text": "Same chancery case: Daniel C. Ralston, deposed and sworn 6 September 1897 as a son of “Saml Ralston decd”, said: “On the 20th day of April 1895, my father being in capable of doing business on account of age and infirmity, we, James M. Ralston & myself … sold his personal effects”. So Samuel was alive on 20 April 1895. No exact death date was found in the pages read.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Library of Virginia, Highland chancery 1903-010, image 25",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0025.pdf"
+          },
+          {
+            "title": "Library of Virginia, Highland chancery 1903-010, image 26"
+          }
+        ],
+        "pictures": [
+          "1897-09-06_chancery-deposition_daniel-c-ralston-son-of-saml-ralston-decd_highland_lva-1903-010-img25.jpg",
+          "1895-04-20_chancery-deposition_daniel-c-ralston-father-samuel-living-sale-of-effects_highland_lva-1903-010-img26.jpg"
+        ]
       }
     ],
     "photos": [
@@ -2316,6 +2732,45 @@
         "filename": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+      },
+      {
+        "filename": "samuel-ralston-1821-1896-and-eliza-hook-1821-1887_shared-headstone_mcdowell-cemetery-highland-va_findagrave-104931009.jpg",
+        "caption": "McDowell Cemetery, Highland County, Virginia: Samuel Ralston 1821 — 1896, Eliza his wife 1821 — 1887.",
+        "source_url": "https://www.findagrave.com/memorial/104931009/samuel-ralston"
+      },
+      {
+        "filename": "1850_census_samuel-eliza-ralston-household_highland-va_familysearch-M8D4-29R_crop.jpg",
+        "caption": "1850 U.S. Census, Highland County, Virginia (crop): Samuel Ralston, blacksmith, and Eliza, with Mary C., Thos J., Susan A., Robert M. and James M.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-29R"
+      },
+      {
+        "filename": "1860_census_samuel-eliza-ralston-household_highland-va_familysearch-M41C-52W_crop.jpg",
+        "caption": "1860 U.S. Census, Highland County, Virginia (crop): Samuel and Eliza Ralston with eight children.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M41C-52W"
+      },
+      {
+        "filename": "1895-11-29_highland-recorder_p2_found-dead_samuel-ralston_virginia-chronicle-ocr.jpg",
+        "caption": "Highland Recorder, 29 November 1895 (OCR text image): Samuel Ralston found dead near McDowell.",
+        "source_url": "https://www.virginiachronicle.com/?a=d&d=HR18951129.1.2"
+      },
+      {
+        "filename": "1903_chancery-bill_e-m-arbogast-vs-heirs-of-same-ralston_highland_lva-1903-010-img02.jpg",
+        "caption": "Highland County chancery 1903-010, bill: “Same Ralston” died in 189_.",
+        "source_url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0002.pdf"
+      },
+      {
+        "filename": "1903_chancery-bill_heirs-james-m-daniel-c-jno-ralston-mrs-mary-cook_highland_lva-1903-010-img04.jpg",
+        "caption": "Highland County chancery 1903-010: heirs James M., Daniel C., Jno Ralston, Mrs Mary Cook and others.",
+        "source_url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0004.pdf"
+      },
+      {
+        "filename": "1897-09-06_chancery-deposition_daniel-c-ralston-son-of-saml-ralston-decd_highland_lva-1903-010-img25.jpg",
+        "caption": "Highland County chancery 1903-010: deposition of Daniel C. Ralston, son of Saml Ralston decd (1897).",
+        "source_url": "http://www.lva.virginia.gov/ChanceryImg/091-Highland/Box074_Highland/091_1903_010_0025.pdf"
+      },
+      {
+        "filename": "1895-04-20_chancery-deposition_daniel-c-ralston-father-samuel-living-sale-of-effects_highland_lva-1903-010-img26.jpg",
+        "caption": "Highland County chancery 1903-010: Daniel C. Ralston’s deposition, father living on 20 April 1895."
       }
     ]
   },
@@ -2397,6 +2852,37 @@
             "url": "https://archive.org/details/historyofhighlan00mort"
           }
         ]
+      },
+      {
+        "text": "Shared stone, McDowell Cemetery, Highland County, Virginia: “ELIZA His Wife / 1821 — 1887”, beside Samuel Ralston.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Find a Grave memorial 104931009, Samuel Ralston",
+            "url": "https://www.findagrave.com/memorial/104931009/samuel-ralston"
+          }
+        ],
+        "pictures": [
+          "samuel-ralston-1821-1896-and-eliza-hook-1821-1887_shared-headstone_mcdowell-cemetery-highland-va_findagrave-104931009.jpg"
+        ]
+      },
+      {
+        "text": "Original 1850 and 1860 census sheets, Highland County, Virginia: Eliza, 30 in 1850 (index 31) and 37 in 1860 (index 39), in Samuel Ralston’s household.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1850 U.S. Census, Highland County, Virginia",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-29R"
+          },
+          {
+            "title": "1860 U.S. Census, Highland County, Virginia",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M41C-52W"
+          }
+        ],
+        "pictures": [
+          "1850_census_samuel-eliza-ralston-household_highland-va_familysearch-M8D4-29R_crop.jpg",
+          "1860_census_samuel-eliza-ralston-household_highland-va_familysearch-M41C-52W_crop.jpg"
+        ]
       }
     ],
     "photos": [
@@ -2404,6 +2890,21 @@
         "filename": "1840_marriage_samuel-ralston_eliza-hook_pendleton_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 20 October 1840 Pendleton County marriage of Samuel Ralston and Eliza Hook.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FRXS-1QG"
+      },
+      {
+        "filename": "samuel-ralston-1821-1896-and-eliza-hook-1821-1887_shared-headstone_mcdowell-cemetery-highland-va_findagrave-104931009.jpg",
+        "caption": "McDowell Cemetery: Samuel Ralston 1821 — 1896, Eliza his wife 1821 — 1887.",
+        "source_url": "https://www.findagrave.com/memorial/104931009/samuel-ralston"
+      },
+      {
+        "filename": "1850_census_samuel-eliza-ralston-household_highland-va_familysearch-M8D4-29R_crop.jpg",
+        "caption": "1850 U.S. Census, Highland County, Virginia (crop): Samuel and Eliza Ralston household.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-29R"
+      },
+      {
+        "filename": "1860_census_samuel-eliza-ralston-household_highland-va_familysearch-M41C-52W_crop.jpg",
+        "caption": "1860 U.S. Census, Highland County, Virginia (crop): Samuel and Eliza Ralston household.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M41C-52W"
       }
     ]
   },
@@ -2643,9 +3144,28 @@
             "url": "https://archive.org/details/historyofhighlan00mort"
           }
         ]
+      },
+      {
+        "text": "Highland County chancery 1903-010: Daniel C. Ralston deposed in 1897 as a son of “Saml Ralston decd”, and said that on 20 April 1895 he and his brother James M. Ralston sold their father’s personal effects. He is also named as an heir in the bill.",
+        "confidence": "CONFIRMED",
+        "sources": [],
+        "pictures": [
+          "1897-09-06_chancery-deposition_daniel-c-ralston-son-of-saml-ralston-decd_highland_lva-1903-010-img25.jpg",
+          "1895-04-20_chancery-deposition_daniel-c-ralston-father-samuel-living-sale-of-effects_highland_lva-1903-010-img26.jpg",
+          "1903_chancery-bill_heirs-james-m-daniel-c-jno-ralston-mrs-mary-cook_highland_lva-1903-010-img04.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1897-09-06_chancery-deposition_daniel-c-ralston-son-of-saml-ralston-decd_highland_lva-1903-010-img25.jpg",
+        "caption": "Highland County chancery 1903-010: deposition of Daniel C. Ralston."
+      },
+      {
+        "filename": "1895-04-20_chancery-deposition_daniel-c-ralston-father-samuel-living-sale-of-effects_highland_lva-1903-010-img26.jpg",
+        "caption": "Highland County chancery 1903-010: deposition of Daniel C. Ralston."
+      }
+    ]
   },
   {
     "id": "george-n-ralston",
@@ -2738,14 +3258,17 @@
     "death": {
       "note": "Morton: died about 1840 (“D. 40c”). WikiTree: 8 August 1835, Pendleton County — sources cited there were not opened in the research pass."
     },
-    "parents": [],
+    "parents": [
+      "samuel-ralston-sr",
+      "agnes-hall-ralston"
+    ],
     "spouses": [
       "ann-curry-ralston"
     ],
     "children": [
       "samuel-ralston"
     ],
-    "short_bio": "The elder Samuel of Morton’s 1911 Highland County history, who married a Curry and whose children include Samuel (who married Eliza Hook). Morton’s pioneer list places a Samuel Ralston from Augusta about 1815 on the Bullpasture, three miles northwest of McDowell. Morton adds that he was “perhaps descended from the Robert who proved his importation in 1741” — a guess in the source itself, and a typical Ulster-Scots / headright process, not a Native-origin claim. Earlier compiled generations (Ralston DNA Project and others) were not verified and are not merged in as fact.",
+    "short_bio": "The elder Samuel of Morton’s 1911 Highland County history, who married a Curry and whose children include Samuel (who married Eliza Hook). The original Augusta County marriage register records “Samuel Rolston to Ann Curry” on 10 September 1811, performed by Wright Burgess. In 1850 his widow Ann headed a household in Highland County with sons Andrew and Josiah. Compiled trees make him a son of Samuel Ralston Sr. of Mossy Creek, Augusta County, but the 1830 chancery bill naming Samuel Sr.’s children does not say which Samuel married Ann Curry, so that link stays tree-reported. Morton’s pioneer list places a Samuel Ralston from Augusta about 1815 on the Bullpasture, three miles northwest of McDowell.",
     "facts": [
       {
         "text": "Morton, History of Highland County (1911), p. 328: Samuel Ralston married — Curry; died about 1840. Children include Samuel, who married Eliza Hook, 1841. Pioneer list (p. 252): Samuel – from Augusta? – about 1815 – Bullpasture, 3 miles NW of McDowell.",
@@ -2766,9 +3289,59 @@
             "url": "https://www.wikitree.com/wiki/Ralston-2538"
           }
         ]
+      },
+      {
+        "text": "Original Augusta County, Virginia marriage register (film 30415, image 82): “1811 Sept 10, Samuel Rolston to Ann Curry”, performed by Wright Burgess. No parents or bondsmen are listed.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Augusta County, Virginia marriage register, Samuel Rolston and Ann Curry, 10 September 1811",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XR7Q-7HC"
+          }
+        ],
+        "pictures": [
+          "1811-09-10_marriage-record_samuel-rolston-ann-curry_augusta-va_familysearch-XR7Q-7HC.jpg"
+        ]
+      },
+      {
+        "text": "Original 1850 census sheet, Highland County, Virginia, dwelling 560: Ann Ralston, 50, farming, $1,000 real estate, born Pendleton; Andrew, 21; Josiah, 24; both born Pendleton. Ann is the widow; her age 50 (born about 1800) conflicts with her 1870 age of 81 (born about 1789). Both are kept.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1850 U.S. Census, Highland County, Virginia, Ann Ralston household",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-XCL"
+          }
+        ],
+        "pictures": [
+          "1850_census_ann-ralston-household_highland-va_familysearch-M8D4-XCL_crop.jpg"
+        ]
+      },
+      {
+        "text": "Parents: compiled trees name Samuel Ralston Sr. and Agnes Hall of Augusta County as his parents. The 1830 Augusta chancery bill names a son Samuel among Samuel Sr.’s ten children, but does not identify which Samuel married Ann Curry. The link stays tree-reported.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Library of Virginia, Augusta chancery 1830-103, bill of William Miller",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/015-Augusta/Box826/015_1830_103_0002.pdf"
+          }
+        ],
+        "pictures": [
+          "1830_chancery-bill_samuel-ralston-sr-heirs-mossy-creek_augusta_lva-1830-103-img02.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1811-09-10_marriage-record_samuel-rolston-ann-curry_augusta-va_familysearch-XR7Q-7HC.jpg",
+        "caption": "Augusta County, Virginia marriage register: 1811 Sept 10, Samuel Rolston to Ann Curry, by Wright Burgess.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XR7Q-7HC"
+      },
+      {
+        "filename": "1850_census_ann-ralston-household_highland-va_familysearch-M8D4-XCL_crop.jpg",
+        "caption": "1850 U.S. Census, Highland County, Virginia (crop): Ann Ralston, 50, with Andrew and Josiah.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-XCL"
+      }
+    ]
   },
   {
     "id": "ann-curry-ralston",
@@ -2779,14 +3352,17 @@
       "— Curry"
     ],
     "sex": "F",
-    "parents": [],
+    "parents": [
+      "james-curry",
+      "margaret-francis-curry"
+    ],
     "spouses": [
       "samuel-ralston-elder"
     ],
     "children": [
       "samuel-ralston"
     ],
-    "short_bio": "Named only as “— Curry,” wife of the elder Samuel Ralston, in Morton’s 1911 Highland history. WikiTree identifies her as Ann Curry, married 10 September 1811 in Augusta County, with a War of 1812 widow’s pension; those details were not verified from the underlying records in the research pass used here.",
+    "short_bio": "Wife of the elder Samuel Ralston. Morton’s 1911 Highland history names her only as “— Curry”; the original Augusta County marriage register records “Samuel Rolston to Ann Curry” on 10 September 1811, performed by Wright Burgess. In the 1850 Highland County census she headed a household, aged 50, farming, with $1,000 real estate, born Pendleton, with Andrew (21) and Josiah (24). Compiled trees name her parents as James Curry and Margaret Francis, who married in Augusta County in 1788, but no record read so far names her parents, so that link stays tree-reported.",
     "facts": [
       {
         "text": "Morton: the elder Samuel married — Curry.",
@@ -2807,9 +3383,73 @@
             "url": "https://www.wikitree.com/wiki/Ralston-2538"
           }
         ]
+      },
+      {
+        "text": "Original Augusta County, Virginia marriage register: “1811 Sept 10, Samuel Rolston to Ann Curry”, performed by Wright Burgess. This confirms the marriage date and her name, Ann Curry, previously known from the index and compiled trees.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Augusta County, Virginia marriage register, Samuel Rolston and Ann Curry, 10 September 1811",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XR7Q-7HC"
+          }
+        ],
+        "pictures": [
+          "1811-09-10_marriage-record_samuel-rolston-ann-curry_augusta-va_familysearch-XR7Q-7HC.jpg"
+        ]
+      },
+      {
+        "text": "Original 1850 census sheet, Highland County, Virginia, dwelling 560: Ann Ralston, 50, F, farming, $1,000 real estate, born Pendleton; Andrew, 21, and Josiah, 24, born Pendleton. Conflict kept: age 50 in 1850 (born about 1800) vs age 81 in 1870 (born about 1789).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1850 U.S. Census, Highland County, Virginia, Ann Ralston household",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-XCL"
+          }
+        ],
+        "pictures": [
+          "1850_census_ann-ralston-household_highland-va_familysearch-M8D4-XCL_crop.jpg"
+        ]
+      },
+      {
+        "text": "Parents: compiled trees name James Curry and Margaret Francis. The 1788 Augusta marriage of James Curry and Margaret Francis is confirmed, but it does not name children. The 1838 Augusta chancery bill of the heirs of a James Curry who died in February 1815 names Robert and Polly Erwin, Leonard and Jane Herring, Richard, Elizabeth and James H. Curry, and does not name Ann. It neither proves nor disproves the link, which stays tree-reported.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Augusta County, Virginia marriage register, James Curry and Margaret Francis, 28 October 1788",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+          },
+          {
+            "title": "Library of Virginia, Augusta chancery 1838-013, bill",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/015-Augusta/Box859/015_1838_013_0002.pdf"
+          }
+        ],
+        "pictures": [
+          "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg",
+          "1838_chancery-bill_heirs-of-james-curry-vs-jacob-bright_james-curry-died-feb-1815_augusta_lva-1838-013-img02.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1811-09-10_marriage-record_samuel-rolston-ann-curry_augusta-va_familysearch-XR7Q-7HC.jpg",
+        "caption": "Augusta County, Virginia marriage register: 1811 Sept 10, Samuel Rolston to Ann Curry.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XR7Q-7HC"
+      },
+      {
+        "filename": "1850_census_ann-ralston-household_highland-va_familysearch-M8D4-XCL_crop.jpg",
+        "caption": "1850 U.S. Census, Highland County, Virginia (crop): Ann Ralston, 50, farming, born Pendleton, with Andrew and Josiah.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-XCL"
+      },
+      {
+        "filename": "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg",
+        "caption": "Augusta County, Virginia marriage register: 1788 October 28th, James Curry to Margaret Francis.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+      },
+      {
+        "filename": "1838_chancery-bill_heirs-of-james-curry-vs-jacob-bright_james-curry-died-feb-1815_augusta_lva-1838-013-img02.jpg",
+        "caption": "Augusta County chancery 1838-013: heirs of James Curry, who died February 1815."
+      }
+    ]
   },
   {
     "id": "mitchell-emerson",
@@ -3589,10 +4229,12 @@
   },
   {
     "id": "tobias-a-barrett",
-    "name": "Tobias A. Barrett",
+    "name": "Tobias Aloysius Barrett",
     "living": false,
     "alt_spellings": [
-      "Tobias Barrett"
+      "Tobias Barrett",
+      "Tobias A. Barrett",
+      "Tobias E. Barrett"
     ],
     "sex": "M",
     "birth": {
@@ -3602,9 +4244,9 @@
     },
     "death": {
       "date": "1927-11-28",
-      "place": "Massachusetts (East Boston court; exact place of death not on the index)",
+      "place": "Boston City Hospital, Boston, Massachusetts",
       "precision": "day",
-      "note": "Massachusetts Catholic Order of Foresters death-claim index; a civil death certificate has not yet been read."
+      "note": "Boston death certificate no. 10002 (died 4 a.m., 28 November 1927); burial Holy Cross Cemetery, Malden, 30 November 1927. The Massachusetts Catholic Order of Foresters death-claim index gives the same date."
     },
     "parents": [
       "james-barrett",
@@ -3619,7 +4261,7 @@
       "james-j-barrett",
       "michael-joseph-barrett"
     ],
-    "short_bio": "Born 17 March 1867 in County Waterford, Ireland; arrived in Boston in 1891 and was naturalized 19 November 1895. He married Mary Costello on 10 September 1893 in Boston; she died in 1900. Their children were Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898). He later married Mary A. Doherty, who died 12 January 1925 in Boston. A freight handler and laborer, he lived at 259 Everett Street, East Boston, by 1916, and at 7 Antrim Street from 1924 through at least 1 April 1926. The Massachusetts Catholic Order of Foresters death-claim index records his death on 28 November 1927 (Court 19 Williams, East Boston, claim 13362). A civil 1927 death record was not found on FamilySearch.",
+    "short_bio": "Born 17 March 1867 in County Waterford, Ireland; arrived in Boston in 1891 and was naturalized 19 November 1895. He married Mary Costello on 10 September 1893 in Boston; she died in 1900. Their children were Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898). He later married Mary A. Doherty, who died 12 January 1925 in Boston. A freight handler and laborer, he lived at 259 Everett Street, East Boston, by 1916, and at 7 Antrim Street from 1924 through at least 1 April 1926. His Boston death certificate (no. 10002) records that Tobias Aloysius Barrett died at 4 a.m. on 28 November 1927 at Boston City Hospital, aged 61, a widower and janitor for the Boston & Albany Railroad, and was buried at Holy Cross Cemetery, Malden, on 30 November 1927. The same date is in the Massachusetts Catholic Order of Foresters death-claim index. His parents were James Barrett and Mary Murphy, both of Waterford, Ireland.",
     "facts": [
       {
         "text": "Married Mary Costello on 10 September 1893 in Boston; he was 28; parents James and Mary.",
@@ -3714,7 +4356,7 @@
         ]
       },
       {
-        "text": "Massachusetts Catholic Order of Foresters death-claim index: Tobias A. Barrett, Court 19 Williams, East Boston; initiated 17 April 1893 at age 26 (matches a 17 March 1867 birth); died 28 November 1927; claim 13362. He is in the 1 April 1927 Ward 1 resident list and absent from the 1 April 1928 list. A civil death certificate was not found on FamilySearch and has not yet been read.",
+        "text": "Massachusetts Catholic Order of Foresters death-claim index: Tobias A. Barrett, Court 19 Williams, East Boston; initiated 17 April 1893 at age 26 (matches a 17 March 1867 birth); died 28 November 1927; claim 13362. He is listed at 259 Everett Street in the 1927 Ward 1 resident list (residence as of 1 April 1926). The 1928 volume, whose Everett Street page is headed “Reported Residence, April 1, 1927”, has no Barrett at 259 Everett, so by April 1927 he had moved or was not listed; that absence does not show he had died. His civil death certificate (no. 10002) was later read and confirms the date 28 November 1927.",
         "confidence": "CONFIRMED",
         "sources": [
           {
@@ -3756,6 +4398,118 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
           }
         ]
+      },
+      {
+        "text": "Boston death certificate no. 10002: Tobias Aloysius Barrett, 259 Everett Street, East Boston; male, white, widowed, husband of Mary J.; age 61; janitor, Boston & Albany Railroad; born Waterford, Ireland; in Boston and the United States 34 years; father James Barrett (born Waterford, Ireland), mother unknown (born Waterford, Ireland); informant his son James J. Barrett, 259 Everett Street; died 28 November 1927 at 4 a.m. at Boston City Hospital (a patient there from 24 November); cause auricular fibrillation with bronchopneumonia; buried Holy Cross Cemetery, Malden, 30 November 1927.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Standard Certificate of Death no. 10002 (1927), Tobias Aloysius Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B352-K4MV"
+          }
+        ],
+        "pictures": [
+          "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg"
+        ]
+      },
+      {
+        "text": "Boston Consolidated Index of Deaths, 1921–1930: “Barrett, Tobias A”, 1927, certificate 10002, age 61.",
+        "confidence": "CONFIRMED",
+        "sources": [],
+        "pictures": [
+          "1927-11-28_death-index_tobias-barrett_boston-ma_familysearch-009155592.jpg"
+        ]
+      },
+      {
+        "text": "Boston marriage certificate no. 5824: Tobias A. Barrett, 379 Maverick Street, age 39, freight handler, born Ireland, second marriage (widowed), father James Barrett, mother Mary Murphy, married Johanna Doherty, age 38, born Ireland, on 25 November 1903 in Boston, by Rev. Daniel H. Cronin. This confirms his parents as James Barrett and Mary Murphy.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg"
+        ]
+      },
+      {
+        "text": "Boston passenger arrival index card: Tobias Barrett, 24, laborer, arrived Boston 9 June 1891 on the S.S. Samaria, from Ireland, last residence Waterford, destination Massachusetts. The 1920 census gives his arrival as 1893, which conflicts with this card and with the 1910 census (1891).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch Boston passenger arrival index card",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:QV5B-R5DK"
+          }
+        ],
+        "pictures": [
+          "passenger-list_tobias-barrett_familysearch-QV5B-R5DK.jpg"
+        ]
+      },
+      {
+        "text": "Original 1910 census sheet, Boston Ward 2: Tobias A. Barrett, head, 50, Ireland, immigrated 1891; wife Mary, 44; sons James J., 14, and Micheal J., 11; boarders Patrick Costalo, James Murphy and Micheal Doherty.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1910 U.S. Census, Boston Ward 2",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
+          }
+        ],
+        "pictures": [
+          "1910_census_tobias-a-barrett-household_boston-ward2_familysearch-M2KJ-QY4_crop.jpg"
+        ]
+      },
+      {
+        "text": "Original 1920 census sheet, East Boston Ward 2: Tobias E. Barrett, head, 49, Ireland, immigrated 1893; wife Mary A., 51; son James J., 23.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1920 U.S. Census, East Boston Ward 2",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
+          }
+        ],
+        "pictures": [
+          "1920_census_tobias-e-barrett-household_boston-ward2_familysearch-MFMC-VDK_crop.jpg"
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1926 (residence as of 1 April 1926), 7 Antrim Street: Margaret M. Barrett, housewife, 24; Tobias Barrett, freight handler, 58.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents 1926, Ward 1",
+            "url": "https://archive.org/details/listofresidentst192601bost/page/n857"
+          }
+        ],
+        "pictures": [
+          "1926_boston-list-of-residents_ward1_7-antrim-st_tobias-and-margaret-m-barrett_internet-archive.jpg"
+        ]
+      },
+      {
+        "text": "Boston List of Residents, Ward 1, 1927 (residence as of 1 April 1926), 259 Everett Street: Tobias Barrett, janitor, 55; previous residence printed “29 Antrim”. Identification as Tobias A. Barrett is probable.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Boston List of Residents 1927, Ward 1",
+            "url": "https://archive.org/details/listofresidentst192701bost/page/n153"
+          }
+        ],
+        "pictures": [
+          "1927_boston-list-of-residents_ward1_259-everett-st_tobias-barrett-janitor_internet-archive.jpg"
+        ]
+      },
+      {
+        "text": "Boston List of Residents 1928, Ward 1, Everett Street page headed “Reported Residence, April 1, 1927”: no Barrett at 259 Everett (the household begins with Nickerson). Since he died on 28 November 1927, this shows only that he had moved or was not listed by April 1927.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston List of Residents 1928, Ward 1",
+            "url": "https://archive.org/details/listofresidentst192801bost/page/n142"
+          }
+        ],
+        "pictures": [
+          "1928_boston-list-of-residents_ward1_everett-st-259-no-barrett_p15_internet-archive.jpg"
+        ]
       }
     ],
     "photos": [
@@ -3783,6 +4537,50 @@
         "filename": "1925_list-of-residents_tobias-a-barrett-household_7-antrim-st_east-boston_ward1_crop.jpg",
         "caption": "City of Boston List of Residents, Ward 1, as of 1 April 1925, Antrim Street, house 7: James J. Barrett, electrician, age 29; Margaret M. Barrett, housewife, age 22, previous residence New Hampshire; Michael J. Barrett, U.S. Navy, age 26, previous residence New Hampshire; Tobias A. Barrett, freighthandler, age 58.",
         "source_url": "https://archive.org/details/listofresidentst192501bost/page/leaf9"
+      },
+      {
+        "filename": "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg",
+        "caption": "Boston death certificate no. 10002: Tobias Aloysius Barrett died 28 November 1927 at Boston City Hospital, aged 61, widowed, janitor for the Boston & Albany Railroad; father James Barrett, born Waterford, Ireland; informant son James J. Barrett; buried Holy Cross, Malden, 30 November 1927.",
+        "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B352-K4MV"
+      },
+      {
+        "filename": "1927-11-28_death-index_tobias-barrett_boston-ma_familysearch-009155592.jpg",
+        "caption": "Boston Consolidated Index of Deaths 1921–1930: Barrett, Tobias A, 1927, no. 10002, age 61."
+      },
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 25 November 1903: Tobias A. Barrett (second marriage, widowed; parents James Barrett and Mary Murphy) and Johanna Doherty (parents James Doherty and Ann Houghton).",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      },
+      {
+        "filename": "passenger-list_tobias-barrett_familysearch-QV5B-R5DK.jpg",
+        "caption": "Boston passenger arrival index card: Tobias Barrett, 24, laborer, arrived 9 June 1891 on the S.S. Samaria, last residence Waterford.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:QV5B-R5DK"
+      },
+      {
+        "filename": "1910_census_tobias-a-barrett-household_boston-ward2_familysearch-M2KJ-QY4_crop.jpg",
+        "caption": "1910 U.S. Census, Boston Ward 2 (crop): Tobias A. Barrett household, with wife Mary, sons James J. and Micheal J., and three boarders.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
+      },
+      {
+        "filename": "1920_census_tobias-e-barrett-household_boston-ward2_familysearch-MFMC-VDK_crop.jpg",
+        "caption": "1920 U.S. Census, East Boston Ward 2 (crop): Tobias E. Barrett, wife Mary A., son James J.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:MFMC-VDK"
+      },
+      {
+        "filename": "1926_boston-list-of-residents_ward1_7-antrim-st_tobias-and-margaret-m-barrett_internet-archive.jpg",
+        "caption": "Boston List of Residents, Ward 1, 1926, 7 Antrim Street: Margaret M. Barrett and Tobias Barrett, freight handler.",
+        "source_url": "https://archive.org/details/listofresidentst192601bost/page/n857"
+      },
+      {
+        "filename": "1927_boston-list-of-residents_ward1_259-everett-st_tobias-barrett-janitor_internet-archive.jpg",
+        "caption": "Boston List of Residents, Ward 1, 1927, 259 Everett Street: Tobias Barrett, janitor.",
+        "source_url": "https://archive.org/details/listofresidentst192701bost/page/n153"
+      },
+      {
+        "filename": "1928_boston-list-of-residents_ward1_everett-st-259-no-barrett_p15_internet-archive.jpg",
+        "caption": "Boston List of Residents 1928, Ward 1, Everett Street (headed “Reported Residence, April 1, 1927”): no Barrett at 259 Everett.",
+        "source_url": "https://archive.org/details/listofresidentst192801bost/page/n142"
       }
     ]
   },
@@ -3950,10 +4748,10 @@
       "note": "Age 29 at her 1893 marriage (born about 1864) and age 35 at death in 1900."
     },
     "death": {
-      "date": "1900",
-      "place": "Boston, Massachusetts; burial Malden",
-      "precision": "year",
-      "note": "Massachusetts vital record vol. 507, p. 458."
+      "date": "1900-09-17",
+      "place": "Boston, Massachusetts; buried Malden",
+      "precision": "day",
+      "note": "Boston Death Register 1900, no. 8675 (Massachusetts vital record vol. 507, p. 458)."
     },
     "parents": [
       "michael-costello",
@@ -3967,7 +4765,7 @@
       "james-j-barrett",
       "michael-joseph-barrett"
     ],
-    "short_bio": "Born in Ireland; married Tobias Barrett on 10 September 1893 in Boston, age 29; parents Michael and Mary (later identified on her death record as Michael Costello and Mary Welch). She died in 1900 in Boston, age 35, and was buried in Malden. Mother of Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898).",
+    "short_bio": "Born in Ireland about 1865; married Tobias Barrett on 10 September 1893 in Boston, age 29. Her 1900 Boston death register names her parents as Michael Costello and Mary Welch, both born in Ireland. She died on 17 September 1900 in Boston, aged 35 years 6 months, and was buried in Malden. Mother of Mary (died 1895), James J. (born 1 April 1896), and Michael Joseph (born 22 August 1898).",
     "facts": [
       {
         "text": "Married Tobias Barrett, 10 September 1893, Boston; she was 29; parents Michael and Mary.",
@@ -4016,6 +4814,19 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
           }
         ]
+      },
+      {
+        "text": "Boston Death Register 1900, p. 458, no. 8675: Mary Barrett, née Costello, wife of Tobias Barrett, died 17 September 1900, age 35 years 6 months, housewife, born Ireland; cause probably phthisis; buried Malden; parents Michael Costello and Mary Welch, both born Ireland.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Death Register 1900, p. 458, no. 8675, Mary Barrett née Costello",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
+          }
+        ],
+        "pictures": [
+          "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg"
+        ]
       }
     ],
     "photos": [
@@ -4028,6 +4839,11 @@
         "filename": "1896_birth_james-j-barrett_ma-town-records_familysearch.png",
         "caption": "FamilySearch index screenshot of the 1 April 1896 Boston town-clerk birth of James J. Barrett, son of Tobias Barrett and Mary.",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHXG-R88"
+      },
+      {
+        "filename": "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg",
+        "caption": "Boston Death Register 1900, no. 8675: Mary Barrett, née Costello, wife of Tobias Barrett, died 17 September 1900, aged 35 years 6 months; buried Malden; parents Michael Costello and Mary Welch.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
       }
     ]
   },
@@ -4036,7 +4852,9 @@
     "name": "Mary A. Doherty Barrett",
     "living": false,
     "alt_spellings": [
-      "Mary A. Doherty"
+      "Mary A. Doherty",
+      "Johanna Doherty",
+      "Mary A. (Doherty) Barrett"
     ],
     "sex": "F",
     "birth": {
@@ -4089,13 +4907,50 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:M2KJ-QY4"
           }
         ]
+      },
+      {
+        "text": "Boston marriage certificate no. 5824 (25 November 1903): Johanna Doherty, age 38, at home, born Ireland, first marriage; father James Doherty, mother Ann Houghton. She is the same woman recorded later as Mary A. Doherty Barrett.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg"
+        ]
+      },
+      {
+        "text": "Boston Death Ledger 1925, no. 431: Mary A. (Doherty) Barrett, wife of Tobias A. Barrett, died 12 January 1925, age 56, 7 Antrim Street, born Ireland; parents Doherty and Houghton (Ireland); cause cerebral hemorrhage; informant her husband; buried Holy Cross, Malden, 15 January 1925.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Death Ledger 1925, no. 431, Mary A. (Doherty) Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
+          }
+        ],
+        "pictures": [
+          "1924-1925_death-record_mary-a-johanna-barrett_boston-ma_familysearch.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1924-1925_death-record_mary-a-johanna-barrett_boston-ma_familysearch.jpg",
+        "caption": "Boston Death Ledger 1925, no. 431: Mary A. (Doherty) Barrett, wife of Tobias A. Barrett, died 12 January 1925; buried Holy Cross, Malden.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
+      },
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 25 November 1903: Johanna Doherty, parents James Doherty and Ann Houghton, married Tobias A. Barrett.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      }
+    ]
   },
   {
     "id": "doherty-father-of-mary-a",
-    "name": "Doherty",
+    "name": "James Doherty",
     "living": false,
     "sex": "M",
     "parents": [],
@@ -4105,7 +4960,7 @@
     "children": [
       "mary-a-doherty-barrett"
     ],
-    "short_bio": "Surname only, from the 1925 death record of Mary A. Doherty Barrett. Given name not recorded in the research notes.",
+    "short_bio": "Father of Johanna (Mary A.) Doherty Barrett. Named as James Doherty on her 1903 Boston marriage certificate; her 1925 death ledger gives only the surname Doherty, born Ireland.",
     "facts": [
       {
         "text": "Named as father (surname Doherty) on the 12 January 1925 Boston death record of Mary A. Doherty Barrett.",
@@ -4116,13 +4971,32 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
           }
         ]
+      },
+      {
+        "text": "Named as James Doherty, father of Johanna Doherty, on her 1903 Boston marriage certificate (no. 5824). The 1925 death ledger gives only the surname Doherty.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 1903: Johanna Doherty, father James Doherty.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      }
+    ]
   },
   {
     "id": "houghton-mother-of-mary-a",
-    "name": "Houghton",
+    "name": "Ann Houghton",
     "living": false,
     "sex": "F",
     "parents": [],
@@ -4132,7 +5006,7 @@
     "children": [
       "mary-a-doherty-barrett"
     ],
-    "short_bio": "Surname only, from the 1925 death record of Mary A. Doherty Barrett. Given name not recorded in the research notes.",
+    "short_bio": "Mother of Johanna (Mary A.) Doherty Barrett. Named as Ann Houghton on her 1903 Boston marriage certificate; her 1925 death ledger gives only the surname Houghton, born Ireland.",
     "facts": [
       {
         "text": "Named as mother (surname Houghton) on the 12 January 1925 Boston death record of Mary A. Doherty Barrett.",
@@ -4143,9 +5017,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:6PD5-3T8D"
           }
         ]
+      },
+      {
+        "text": "Named as Ann Houghton, mother of Johanna Doherty, on her 1903 Boston marriage certificate (no. 5824). The 1925 death ledger gives only the surname Houghton.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 1903: Johanna Doherty, mother Ann Houghton.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      }
+    ]
   },
   {
     "id": "james-barrett",
@@ -4159,7 +5052,7 @@
     "children": [
       "tobias-a-barrett"
     ],
-    "short_bio": "Named as the father of Tobias Barrett on Tobias’s 1893 Boston marriage. No further record of this couple was retrieved in the research pass; a Waterford baptism for Tobias, son of James and Mary, was not found.",
+    "short_bio": "Father of Tobias Aloysius Barrett. Named as James on Tobias’s 1893 Boston marriage, and as James Barrett, born in Waterford, Ireland, on Tobias’s 1903 Boston marriage certificate and 1927 Boston death certificate. No dates or Irish record for him have been found.",
     "facts": [
       {
         "text": "Named as father (James) of Tobias Barrett, age 28, on the 10 September 1893 Boston marriage.",
@@ -4170,13 +5063,41 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:FH6P-FJS"
           }
         ]
+      },
+      {
+        "text": "Named as James Barrett, father of Tobias A. Barrett, on Tobias’s 1903 Boston marriage certificate (no. 5824), and as James Barrett, born Waterford, Ireland, father of Tobias Aloysius Barrett, on his 1927 Boston death certificate (no. 10002).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          },
+          {
+            "title": "Boston Standard Certificate of Death no. 10002 (1927), Tobias Aloysius Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B352-K4MV"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+          "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 25 November 1903: Tobias A. Barrett, parents James Barrett and Mary Murphy.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      },
+      {
+        "filename": "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg",
+        "caption": "Boston death certificate no. 10002 (1927): father James Barrett, born Waterford, Ireland; mother unknown, born Waterford, Ireland."
+      }
+    ]
   },
   {
     "id": "mary-mother-of-tobias-barrett",
-    "name": "Mary Barrett",
+    "name": "Mary Murphy Barrett",
     "living": false,
     "sex": "F",
     "parents": [],
@@ -4186,7 +5107,7 @@
     "children": [
       "tobias-a-barrett"
     ],
-    "short_bio": "Named only as Mary, mother of Tobias Barrett, on his 1893 Boston marriage. Maiden name not found.",
+    "short_bio": "Mother of Tobias Aloysius Barrett. Named only as Mary on his 1893 Boston marriage; his 1903 Boston marriage certificate gives her as Mary Murphy. His 1927 death certificate leaves the mother’s name blank but says she was born in Waterford, Ireland. No dates for her have been found.",
     "facts": [
       {
         "text": "Named as mother (Mary) of Tobias Barrett on the 10 September 1893 Boston marriage.",
@@ -4197,9 +5118,40 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:FH6P-FJS"
           }
         ]
+      },
+      {
+        "text": "Named as Mary Murphy, mother of Tobias A. Barrett, on his 1903 Boston marriage certificate (no. 5824). His 1927 death certificate leaves the mother’s name as unknown but gives her birthplace as Waterford, Ireland.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston marriage certificate no. 5824, Tobias A. Barrett and Johanna Doherty, 25 November 1903",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+          },
+          {
+            "title": "Boston Standard Certificate of Death no. 10002 (1927), Tobias Aloysius Barrett",
+            "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B352-K4MV"
+          }
+        ],
+        "pictures": [
+          "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+          "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1903-11-25_marriage-record_tobias-barrett-johanna-doherty_boston-ma_familysearch.jpg",
+        "caption": "Boston marriage certificate no. 5824, 25 November 1903: Tobias A. Barrett, parents James Barrett and Mary Murphy.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHFZ-ZCL"
+      },
+      {
+        "filename": "1927-11-28_death-certificate_tobias-barrett_boston-ma_familysearch-008956119.jpg",
+        "caption": "Boston death certificate no. 10002 (1927): father James Barrett, born Waterford, Ireland; mother unknown, born Waterford, Ireland."
+      }
+    ],
+    "alt_spellings": [
+      "Mary Murphy"
+    ]
   },
   {
     "id": "michael-costello",
@@ -4213,7 +5165,7 @@
     "children": [
       "mary-costello-barrett"
     ],
-    "short_bio": "Named as the father of Mary Costello Barrett on her 1893 marriage (Michael) and on her 1900 death record (Michael Costello). No Irish origin record was retrieved in the research pass.",
+    "short_bio": "Father of Mary (Costello) Barrett. Named as Michael on her 1893 Boston marriage and as Michael Costello, born in Ireland, on her 1900 Boston death register. No dates or Irish record for him have been found.",
     "facts": [
       {
         "text": "Named as father of Mary Costello on her 1893 Boston marriage and, with the surname Costello, on her 1900 death record.",
@@ -4228,9 +5180,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
           }
         ]
+      },
+      {
+        "text": "Named as Michael Costello, parent of Mary Barrett née Costello, born Ireland, on her 1900 Boston death register (no. 8675).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Death Register 1900, p. 458, no. 8675, Mary Barrett née Costello",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
+          }
+        ],
+        "pictures": [
+          "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg",
+        "caption": "Boston Death Register 1900, no. 8675, for Mary Barrett née Costello: parents Michael Costello and Mary Welch, both born Ireland.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
+      }
+    ]
   },
   {
     "id": "mary-welch-costello",
@@ -4247,7 +5218,7 @@
     "children": [
       "mary-costello-barrett"
     ],
-    "short_bio": "Named as Mary, mother of Mary Costello, on the 1893 marriage, and as Mary Welch on Mary Costello Barrett’s 1900 death record.",
+    "short_bio": "Mother of Mary (Costello) Barrett. Named as Mary on the 1893 marriage and as Mary Welch, born in Ireland, on Mary’s 1900 Boston death register. No dates for her have been found.",
     "facts": [
       {
         "text": "Named as mother (Mary) on the 1893 marriage and as Mary Welch, mother of Mary Costello Barrett, on the 1900 Boston death record.",
@@ -4262,9 +5233,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
           }
         ]
+      },
+      {
+        "text": "Named as Mary Welch, parent of Mary Barrett née Costello, born Ireland, on her 1900 Boston death register (no. 8675).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Boston Death Register 1900, p. 458, no. 8675, Mary Barrett née Costello",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
+          }
+        ],
+        "pictures": [
+          "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1900_death-record_mary-costello-barrett_boston-ma_familysearch-N7FN-TBG.jpg",
+        "caption": "Boston Death Register 1900, no. 8675, for Mary Barrett née Costello: parents Michael Costello and Mary Welch, both born Ireland.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N7FN-TBG"
+      }
+    ]
   },
   {
     "id": "william-f-murphy",
@@ -4329,9 +5319,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:6K36-KJNP"
           }
         ]
+      },
+      {
+        "text": "Prince Edward Island baptism card index: William, son of Thomas Murphy and Bridget Fisher, born 26 June 1871, baptized 27 August 1871 at St. Paul’s, Sturgeon, by F. McDonald, Book 1 p. 25. Other children of the couple in the index: Johanna (1870, Georgetown), Julian, Mary E (1875), John (1878), Martin (1879), John Martin (1883), Flora (1885).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "PEI Baptism Card Index, William Murphy",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+          }
+        ],
+        "pictures": [
+          "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg",
+        "caption": "PEI baptism card: William Murphy, born 26 June 1871, baptized 27 August 1871, St. Paul’s, Sturgeon; parents Thomas Murphy and Bridget Fisher.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+      }
+    ]
   },
   {
     "id": "elizabeth-a-rourke-murphy",
@@ -4416,9 +5425,28 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:N4CG-GJL"
           }
         ]
+      },
+      {
+        "text": "Prince Edward Island baptism card index: William, son of Thomas Murphy and Bridget Fisher, born 26 June 1871, baptized 27 August 1871 at St. Paul’s, Sturgeon, by F. McDonald, Book 1 p. 25. Other children of the couple in the index: Johanna (1870, Georgetown), Julian, Mary E (1875), John (1878), Martin (1879), John Martin (1883), Flora (1885).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "PEI Baptism Card Index, William Murphy",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+          }
+        ],
+        "pictures": [
+          "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg",
+        "caption": "PEI baptism card: William Murphy, born 26 June 1871, baptized 27 August 1871, St. Paul’s, Sturgeon; parents Thomas Murphy and Bridget Fisher.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+      }
+    ]
   },
   {
     "id": "bridget-fisher-murphy",
@@ -4460,9 +5488,28 @@
             "url": "https://www.islandregister.com/jfisher.html"
           }
         ]
+      },
+      {
+        "text": "Prince Edward Island baptism card index: William, son of Thomas Murphy and Bridget Fisher, born 26 June 1871, baptized 27 August 1871 at St. Paul’s, Sturgeon, by F. McDonald, Book 1 p. 25. Other children of the couple in the index: Johanna (1870, Georgetown), Julian, Mary E (1875), John (1878), Martin (1879), John Martin (1883), Flora (1885).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "PEI Baptism Card Index, William Murphy",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+          }
+        ],
+        "pictures": [
+          "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1871-08-27_baptism-card_william-murphy_st-pauls-sturgeon-pei_familysearch-KCXF-83X.jpg",
+        "caption": "PEI baptism card: William Murphy, born 26 June 1871, baptized 27 August 1871, St. Paul’s, Sturgeon; parents Thomas Murphy and Bridget Fisher.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:KCXF-83X"
+      }
+    ]
   },
   {
     "id": "martin-rourke",
@@ -4605,6 +5652,63 @@
             "title": "FamilySearch tree (cited in the research notes)"
           }
         ]
+      },
+      {
+        "text": "New York City death certificate no. 11086 (image): John F. McAuliffe, married, died 4 May 1931, age 71, Brooklyn; born 1860, United States; printer; in New York City 35 years; father John McAuliffe (Ireland); mother Catherine Clifford (Ireland); burial 8 May 1931, St. John’s Cemetery. The informant line reads “Mrs. M. McAuliffe”, which is uncertain (his widow was Sophia).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "NYC Municipal Archives, death certificate 11086 (1931)",
+            "url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+          },
+          {
+            "title": "FamilySearch New York death index",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:2WK9-K1S"
+          }
+        ],
+        "pictures": [
+          "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg",
+          "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_informant-undertaker_p2.jpg"
+        ]
+      },
+      {
+        "text": "Brooklyn Standard Union, May 1931 (verbatim transcription): John F. McAuliffe died in his seventy-first year at St. Peter’s Hospital; born in Indiana; resident of Brooklyn for thirty years; lived at 442 Eighty-fifth Street; survived by his widow Sophia, three sons, and daughters including “Mrs. Eileen Ralston”. The notice is listed under 7 May and says “died yesterday”, which would suggest 6 May; the official death index and certificate give 4 May 1931, which is kept.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "Brooklyn Standard Union death notices, May 1931 (Wayback copy)",
+            "url": "https://web.archive.org/web/20250114164044/http://bklyn-genealogy-info.stevemorse.org/Newspaper/BSU/1931.Death.May.html"
+          }
+        ],
+        "pictures": [
+          "1931-05-07_death-notice_john-f-mcauliffe_brooklyn-standard-union_transcription-bklyn-genealogy-info.jpg"
+        ]
+      },
+      {
+        "text": "Original 1900 census sheet, Chicago (indexed under the misspelling “Mc Aulisse”): John F, 42, born December 1858, Indiana, married 1881, parents born Ireland; Sophia, 36; children Catherine F 18, Cynthia M 16, John J 14 (Indiana); Mary 12, Florance 9, Walter 5, Eileen 4, Sophia 1 (Illinois).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1900 U.S. Census, Chicago",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MSQY-38G"
+          }
+        ],
+        "pictures": [
+          "1900_census_john-f-mcauliffe-household_chicago-ward30_familysearch-MSQY-38G_crop.jpg"
+        ]
+      },
+      {
+        "text": "Original 1880 census sheet, Center Township, Porter County, Indiana: household of his mother “Catharine Mc Auliffe”, 59, Ireland, with sons Patrick 25 (Ohio), one brother aged 24, John 21 (typesetting), Florence 18 and Denis 15 (Indiana).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1880 U.S. Census, Center Township, Porter County, Indiana",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MHS7-S8Z"
+          }
+        ],
+        "pictures": [
+          "1880_census_catharine-mcauliffe-household_center-twp-porter-in_familysearch-MHS7-S8Z_crop.jpg"
+        ]
       }
     ],
     "photos": [
@@ -4617,6 +5721,31 @@
         "filename": "2021_mcauliffe-ralston_monument_inscription_st-john-cemetery-queens.jpg",
         "caption": "Closer photograph of the main inscription panel of the McAuliffe monument at Saint John Cemetery, Queens. Photo added by Inis Fada, 26 August 2021.",
         "source_url": "https://images.findagrave.com/photos/2021/238/167349944_231cbea8-bc7e-47be-b2fd-180c57f9a8d6.jpeg"
+      },
+      {
+        "filename": "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg",
+        "caption": "New York City death certificate no. 11086 (1931), John F. McAuliffe, page 1.",
+        "source_url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+      },
+      {
+        "filename": "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_informant-undertaker_p2.jpg",
+        "caption": "New York City death certificate no. 11086 (1931), informant and undertaker page.",
+        "source_url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+      },
+      {
+        "filename": "1931-05-07_death-notice_john-f-mcauliffe_brooklyn-standard-union_transcription-bklyn-genealogy-info.jpg",
+        "caption": "Brooklyn Standard Union, May 1931: death notice of John F. McAuliffe (transcription).",
+        "source_url": "https://web.archive.org/web/20250114164044/http://bklyn-genealogy-info.stevemorse.org/Newspaper/BSU/1931.Death.May.html"
+      },
+      {
+        "filename": "1900_census_john-f-mcauliffe-household_chicago-ward30_familysearch-MSQY-38G_crop.jpg",
+        "caption": "1900 U.S. Census, Chicago (crop): John F. and Sophia McAuliffe household, including Eileen, 4.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:MSQY-38G"
+      },
+      {
+        "filename": "1880_census_catharine-mcauliffe-household_center-twp-porter-in_familysearch-MHS7-S8Z_crop.jpg",
+        "caption": "1880 U.S. Census, Center Township, Porter County, Indiana (crop): Catharine McAuliffe household, including son John, typesetter.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:MHS7-S8Z"
       }
     ]
   },
@@ -4884,9 +6013,61 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:M533-JB7"
           }
         ]
+      },
+      {
+        "text": "New York City death certificate no. 11086 (1931) of John F. McAuliffe names his father as John McAuliffe, born Ireland, and his mother as Catherine Clifford, born Ireland.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "NYC Municipal Archives, death certificate 11086 (1931)",
+            "url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+          }
+        ],
+        "pictures": [
+          "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg"
+        ]
+      },
+      {
+        "text": "Porter County Vidette, 21 December 1876: John McAuliffe died 14 December 1876 near Valparaiso, in the 70th year of his age; born in Meelin, County Cork, Ireland; immigrated in 1847; lived in Vermont, then Ohio, and came to Valparaiso in 1857; railroad construction foreman. The 1882 county history repeats the Cork birth, 1847 arrival and 14 December 1876 death. Identification with John F.’s father is probable (strong). Conflicts kept: birth about 1807 (age) vs 1801 (tree); birthplace Meelin, County Cork vs a tree marriage at Castleisland, County Kerry (not necessarily contradictory); Newmarket, County Cork (FamilySearch tree).",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Porter County Vidette, 21 December 1876 (inportercounty.org)",
+            "url": "https://www.inportercounty.org/Data/Obits/McAuliffe3905.html"
+          },
+          {
+            "title": "Goodspeed, Counties of Porter and Lake (1882), pp. 286–287",
+            "url": "https://archive.org/details/countiesofporter00good/page/n287"
+          }
+        ],
+        "pictures": [
+          "1876-12-21_obituary_john-mcauliffe-born-meelin-co-cork_porter-county-vidette_inportercounty-org.jpg",
+          "1882_county-history-bio_john-mcauliffe-cork-railroad-foreman_goodspeed-counties-of-porter-and-lake-p286-287_internet-archive.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1876-12-21_obituary_john-mcauliffe-born-meelin-co-cork_porter-county-vidette_inportercounty-org.jpg",
+        "caption": "Porter County Vidette, 21 December 1876: obituary of John McAuliffe, born Meelin, County Cork.",
+        "source_url": "https://www.inportercounty.org/Data/Obits/McAuliffe3905.html"
+      },
+      {
+        "filename": "1882_county-history-bio_john-mcauliffe-cork-railroad-foreman_goodspeed-counties-of-porter-and-lake-p286-287_internet-archive.jpg",
+        "caption": "Goodspeed, Counties of Porter and Lake (1882): sketch of John McAuliffe.",
+        "source_url": "https://archive.org/details/countiesofporter00good/page/n287"
+      },
+      {
+        "filename": "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg",
+        "caption": "New York City death certificate no. 11086 (1931): John F. McAuliffe’s parents John McAuliffe and Catherine Clifford.",
+        "source_url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+      },
+      {
+        "filename": "1880_census_catharine-mcauliffe-household_center-twp-porter-in_familysearch-MHS7-S8Z_crop.jpg",
+        "caption": "1880 U.S. Census, Center Township, Porter County, Indiana (crop): Catharine McAuliffe, 59, Ireland.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:MHS7-S8Z"
+      }
+    ]
   },
   {
     "id": "catherine-clifford-mcauliffe",
@@ -4919,9 +6100,58 @@
             "url": "https://www.familysearch.org/tree/person/details/K2ND-HCD"
           }
         ]
+      },
+      {
+        "text": "New York City death certificate no. 11086 (1931) of John F. McAuliffe names his mother as Catherine Clifford, born Ireland.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "NYC Municipal Archives, death certificate 11086 (1931)",
+            "url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+          }
+        ],
+        "pictures": [
+          "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg"
+        ]
+      },
+      {
+        "text": "Original 1880 census sheet, Center Township, Porter County, Indiana: “Catharine Mc Auliffe”, 59, born Ireland, head of household with sons including John, 21. Identification as Catherine Clifford is probable.",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "1880 U.S. Census, Center Township, Porter County, Indiana",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:MHS7-S8Z"
+          }
+        ],
+        "pictures": [
+          "1880_census_catharine-mcauliffe-household_center-twp-porter-in_familysearch-MHS7-S8Z_crop.jpg"
+        ]
+      },
+      {
+        "text": "Catherine’s own parents are named in compiled sources as a Clifford father and a mother named Mary Reiley; no record naming them has been read.",
+        "confidence": "TREE-REPORTED",
+        "sources": [],
+        "pictures": [
+          "1908-1918_porter-county-death-index_heberle-haberley-mccauliff-clifford_nwigs-rootsweb-wayback.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1931-05-04_death-certificate-11086_john-f-mcauliffe_brooklyn_nyc-historical-vital-records-p1.jpg",
+        "caption": "New York City death certificate no. 11086 (1931): mother Catherine Clifford, born Ireland.",
+        "source_url": "https://a860-historicalvitalrecords.nyc.gov/view/6094251"
+      },
+      {
+        "filename": "1880_census_catharine-mcauliffe-household_center-twp-porter-in_familysearch-MHS7-S8Z_crop.jpg",
+        "caption": "1880 U.S. Census, Center Township, Porter County, Indiana (crop): Catharine McAuliffe household.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:MHS7-S8Z"
+      },
+      {
+        "filename": "1908-1918_porter-county-death-index_heberle-haberley-mccauliff-clifford_nwigs-rootsweb-wayback.jpg",
+        "caption": "Porter County death index rows (re-rendered)."
+      }
+    ]
   },
   {
     "id": "joseph-a-haberle",
@@ -5011,6 +6241,19 @@
         "pictures": [
           "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png"
         ]
+      },
+      {
+        "text": "Porter County Vidette, 6 July 1882 (transcription): obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia, who died 23 June 1882 aged 22 years, 8 months, 10 days. This is the daughter Cynthia E. Haberle (1859–1882), not her mother, so it does not conflict with the parents’ 1908 deaths.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "Porter County Vidette, 6 July 1882 (inportercounty.org transcription)",
+            "url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
+          }
+        ],
+        "pictures": [
+          "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg"
+        ]
       }
     ],
     "photos": [
@@ -5028,6 +6271,11 @@
         "filename": "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png",
         "caption": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. Internet Archive copy.",
         "source_url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
+      },
+      {
+        "filename": "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg",
+        "caption": "Porter County Vidette, 1882: obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia (transcription).",
+        "source_url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
       }
     ]
   },
@@ -5109,6 +6357,19 @@
         "pictures": [
           "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png"
         ]
+      },
+      {
+        "text": "Porter County Vidette, 6 July 1882 (transcription): obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia, who died 23 June 1882 aged 22 years, 8 months, 10 days. This is the daughter Cynthia E. Haberle (1859–1882), not her mother, so it does not conflict with the parents’ 1908 deaths.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "Porter County Vidette, 6 July 1882 (inportercounty.org transcription)",
+            "url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
+          }
+        ],
+        "pictures": [
+          "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg"
+        ]
       }
     ],
     "photos": [
@@ -5126,6 +6387,11 @@
         "filename": "1902_directory_joseph-haberle-cynthia-9-chestnut_valparaiso-indiana_internet-archive.png",
         "caption": "Valparaiso, Indiana city directory, 1902, printed page 91: “Haberle Josep (Cynthia, wife) r 9 Chestnut”. Internet Archive copy.",
         "source_url": "https://archive.org/details/valparaisoindian00unse_1/page/n136"
+      },
+      {
+        "filename": "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg",
+        "caption": "Porter County Vidette, 1882: obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia (transcription).",
+        "source_url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
       }
     ]
   },
@@ -5171,6 +6437,19 @@
             "url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
           }
         ]
+      },
+      {
+        "text": "Porter County Vidette, 6 July 1882 (transcription): obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia, who died 23 June 1882 aged 22 years, 8 months, 10 days. This is the daughter Cynthia E. Haberle (1859–1882), not her mother, so it does not conflict with the parents’ 1908 deaths.",
+        "confidence": "CONFIRMED-BY-OBITUARY",
+        "sources": [
+          {
+            "title": "Porter County Vidette, 6 July 1882 (inportercounty.org transcription)",
+            "url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
+          }
+        ],
+        "pictures": [
+          "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg"
+        ]
       }
     ],
     "photos": [
@@ -5178,6 +6457,11 @@
         "filename": "2014_cynthia-e-haberle_headstone_st-pauls-cemetery-valparaiso.jpg",
         "caption": "Headstone at Saint Paul’s Cemetery, Valparaiso, Indiana: “CYNTHIA E. HABERLE / OCT. 3, 1859 / JUNE 23, 1882.”",
         "source_url": "https://images.findagrave.com/photos/2014/205/132751236_1406297896.jpg"
+      },
+      {
+        "filename": "1882-07-06_obituary-transcription_cynthia-haberle-daughter-of-joseph-and-cynthia_porter-county-vidette_ingenweb.jpg",
+        "caption": "Porter County Vidette, 1882: obituary of Miss Cynthia Haberle, daughter of Joseph and Cynthia (transcription).",
+        "source_url": "https://inportercounty.org/Data/Obits/Haberle2480.html"
       }
     ]
   },
@@ -5852,9 +7136,46 @@
             "url": "https://www.geshergalicia.org/galician-town-locator/"
           }
         ]
+      },
+      {
+        "text": "Illinois death certificate (Cicero): “Michal Guszak”, died 19 April 1926, 1714 S 51st Place, Cicero; married, wife Sophia Guszak; born “Apr 5 1872”, age 54; in the U.S. 24 years; laborer, Match Works Co.; birthplace “Tarnos, Poland”; father Thomas Guszak, Poland; mother Agnes Noga, Poland; informant Sophia Guszak; buried St. Adalbert Cemetery, 22 April 1926. Identification as Michael Guszak, father of Andrew, is probable. Conflicts kept: birth 5 April 1872 vs 21 January 1873 (naturalization card); “Poland” vs “Austria” (Galicia) on Andrew’s delayed birth certificate. “Tarnos” is unidentified; it may be the Tarnów district (guess).",
+        "confidence": "PROBABLE",
+        "sources": [
+          {
+            "title": "Illinois death certificate, Michal Guszak, 1926",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N34F-HQR"
+          }
+        ],
+        "pictures": [
+          "1926-04-19_death-cert_michal-guszak_cicero-il_familysearch-N34F-HQR.jpg"
+        ]
+      },
+      {
+        "text": "Naturalization index card: Guszak, Michael, 5206 52nd Court, Cicero; certificate P. 18955, Superior Court, Cook County; arrived U.S. 22 February 1900, Baltimore; born 21 January 1873; naturalized 21 January 1916. No village is named.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "FamilySearch naturalization index card",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XKLR-128"
+          }
+        ],
+        "pictures": [
+          "1916_naturalization-index_michael-guszak_familysearch-XKLR-128.jpg"
+        ]
       }
     ],
-    "photos": []
+    "photos": [
+      {
+        "filename": "1926-04-19_death-cert_michal-guszak_cicero-il_familysearch-N34F-HQR.jpg",
+        "caption": "Illinois death certificate, 1926: Michal Guszak of Cicero; parents Thomas Guszak and Agnes Noga; birthplace “Tarnos, Poland”.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N34F-HQR"
+      },
+      {
+        "filename": "1916_naturalization-index_michael-guszak_familysearch-XKLR-128.jpg",
+        "caption": "Naturalization index card: Michael Guszak, arrived Baltimore 22 February 1900, naturalized 21 January 1916.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XKLR-128"
+      }
+    ]
   },
   {
     "id": "sophia-koziol-guszak",
@@ -6115,6 +7436,40 @@
             "url": "https://www.familysearch.org/ark:/61903/1:1:XKGY-N1G"
           }
         ]
+      },
+      {
+        "text": "Wisconsin Historical Society pre-1907 marriage index: Sagadin, George, Milwaukee County, 2 December 1905, vol. 38, p. 41. The bride is not named in this abbreviated entry; it agrees with the FamilySearch index naming Mary Nemeth.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Wisconsin Historical Society marriage index MR1683596",
+            "url": "https://wisconsinhistory.org/record/vital/MR1683596"
+          }
+        ],
+        "pictures": [
+          "1905-12-02_marriage-index_george-sagadin_milwaukee-vol38-p41_wisconsinhistory-MR1683596.jpg"
+        ]
+      },
+      {
+        "text": "Illinois death certificate of his daughter Elizabeth (Betty) Lacovic, died 16 July 1946, Chicago: parents “George Sagadine” (Yugoslavia) and “Mary Nemer” (Hungary).",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Illinois death certificate, Elizabeth Lacovic, 1946",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N3CV-3HD"
+          }
+        ],
+        "pictures": [
+          "1946_death-cert_elizabeth-lacovic_father-george-sagadine_familysearch-N3CV-3HD.jpg"
+        ]
+      },
+      {
+        "text": "Genealogy.com Sagadin forum post, 8 January 2005: George Sagadin (born about 1883, Slovenia) married Mary Nemeth on 2 December 1905 in Milwaukee; Mary died about 1922 (?); George died 1963. Conflict kept: 1963 (forum) vs 2 July 1961 (Find a Grave index and stone 1884–1961).",
+        "confidence": "TREE-REPORTED",
+        "sources": [],
+        "pictures": [
+          "2005-01-08_genealogy-forum-post_george-sagadin-mary-nemeth-died-about-1922_genealogycom-sagadin-22_wayback.jpg"
+        ]
       }
     ],
     "photos": [
@@ -6132,6 +7487,20 @@
         "filename": "1905_marriage_george-sagadin_mary-nemeth_milwaukee_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 2 December 1905 Milwaukee marriage of George Sagadin and Mary Nemeth (indexed also as Nemed).",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:XZQJ-1SY"
+      },
+      {
+        "filename": "1905-12-02_marriage-index_george-sagadin_milwaukee-vol38-p41_wisconsinhistory-MR1683596.jpg",
+        "caption": "Wisconsin Historical Society marriage index: Sagadin, George, Milwaukee, 2 December 1905.",
+        "source_url": "https://wisconsinhistory.org/record/vital/MR1683596"
+      },
+      {
+        "filename": "1946_death-cert_elizabeth-lacovic_father-george-sagadine_familysearch-N3CV-3HD.jpg",
+        "caption": "Illinois death certificate, 1946: Elizabeth Lacovic, parents George Sagadine and Mary Nemer.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N3CV-3HD"
+      },
+      {
+        "filename": "2005-01-08_genealogy-forum-post_george-sagadin-mary-nemeth-died-about-1922_genealogycom-sagadin-22_wayback.jpg",
+        "caption": "Genealogy.com forum post, 8 January 2005, on George Sagadin and Mary Nemeth (Wayback copy)."
       }
     ]
   },
@@ -6192,6 +7561,27 @@
             "url": "https://images.findagrave.com/photos/2013/256/104319630_137917711302.jpg"
           }
         ]
+      },
+      {
+        "text": "Illinois death certificate of her daughter Elizabeth (Betty) Lacovic, died 16 July 1946, Chicago: mother “Mary Nemer”, born Hungary.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Illinois death certificate, Elizabeth Lacovic, 1946",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N3CV-3HD"
+          }
+        ],
+        "pictures": [
+          "1946_death-cert_elizabeth-lacovic_father-george-sagadine_familysearch-N3CV-3HD.jpg"
+        ]
+      },
+      {
+        "text": "Genealogy.com forum post, 8 January 2005: Mary Nemeth married George Sagadin on 2 December 1905 in Milwaukee and died about 1922 (?). Her death has not been found in Wisconsin or Illinois records.",
+        "confidence": "TREE-REPORTED",
+        "sources": [],
+        "pictures": [
+          "2005-01-08_genealogy-forum-post_george-sagadin-mary-nemeth-died-about-1922_genealogycom-sagadin-22_wayback.jpg"
+        ]
       }
     ],
     "photos": [
@@ -6199,6 +7589,15 @@
         "filename": "1905_marriage_george-sagadin_mary-nemeth_milwaukee_familysearch-index.png",
         "caption": "FamilySearch index screenshot of the 2 December 1905 Milwaukee marriage of George Sagadin and Mary Nemeth (indexed also as Nemed).",
         "source_url": "https://www.familysearch.org/ark:/61903/1:1:XZQJ-1SY"
+      },
+      {
+        "filename": "1946_death-cert_elizabeth-lacovic_father-george-sagadine_familysearch-N3CV-3HD.jpg",
+        "caption": "Illinois death certificate, 1946: Elizabeth Lacovic, mother Mary Nemer, born Hungary.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N3CV-3HD"
+      },
+      {
+        "filename": "2005-01-08_genealogy-forum-post_george-sagadin-mary-nemeth-died-about-1922_genealogycom-sagadin-22_wayback.jpg",
+        "caption": "Genealogy.com forum post, 8 January 2005 (Wayback copy)."
       }
     ]
   },
@@ -6835,6 +8234,19 @@
             "url": "https://www.findagrave.com/memorial/87333667/nicholas_francis-wiedyk"
           }
         ]
+      },
+      {
+        "text": "1897 Bay County, Michigan directory farm list: “Wiedyk Frank” and “Wiedyk Nicholas”, Hampton. Nicholas Wiedyk is named in compiled sources as her father; the list does not state the relationship.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "1897 Bay County directory farm list (MIGenWeb)",
+            "url": "http://www.mifamilyhistory.org/bay_stpatcem/bay/1897directoryW.html"
+          }
+        ],
+        "pictures": [
+          "1897_directory-farm-list_nicholas-wiedyk-hampton-bay-county_migenweb-bay.jpg"
+        ]
       }
     ],
     "photos": [
@@ -6842,6 +8254,11 @@
         "filename": "michael-and-mary-f-schaefer_shared-headstone_st-patrick-cemetery-bay-city_findagrave-102547903.jpg",
         "caption": "Shared headstone at Saint Patrick Cemetery, Bay City, Michigan: “SCHAEFER / FATHER MICHAEL 1859 — 1951 / MOTHER MARY F. 1864 — 1945.” Find a Grave memorial 102547903 photo.",
         "source_url": "https://www.findagrave.com/memorial/102547903/mary-frances-schaefer"
+      },
+      {
+        "filename": "1897_directory-farm-list_nicholas-wiedyk-hampton-bay-county_migenweb-bay.jpg",
+        "caption": "1897 Bay County directory farm list: Wiedyk Frank and Wiedyk Nicholas, Hampton.",
+        "source_url": "http://www.mifamilyhistory.org/bay_stpatcem/bay/1897directoryW.html"
       }
     ],
     "death": {
@@ -7252,6 +8669,19 @@
             "url": "https://www.findagrave.com/memorial/79138605/louisa-tackmann"
           }
         ]
+      },
+      {
+        "text": "Bay County, Michigan marriage record, 9 August 1883, Bay City: indexed as “John J. Turkman”, 42, Germany, and “Louisa Boudenberg”, 31, born 1852, Germany — misreadings of Tackmann and Rautenberg. Whether these are the parents of Rudolph Rautenberg Tackman is not established here.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Michigan marriage record, Bay City, 1883",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N3NW-NZC"
+          }
+        ],
+        "pictures": [
+          "1883-08-09_marriage_john-j-turkman-tackmann_louisa-rautenberg_bay-city_familysearch-N3NW-NZC.jpg"
+        ]
       }
     ],
     "photos": [
@@ -7259,6 +8689,11 @@
         "filename": "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg",
         "caption": "Shared headstone at Green Ridge Cemetery, Bay City, Michigan: “TACKMANN / LOUISA 1850 — 1936 / JOHN 1840 — 1917.” Find a Grave photo. The memorials give different birth years (Louisa 1852, John 1839).",
         "source_url": "https://www.findagrave.com/memorial/79138763/john_j-tackmann"
+      },
+      {
+        "filename": "1883-08-09_marriage_john-j-turkman-tackmann_louisa-rautenberg_bay-city_familysearch-N3NW-NZC.jpg",
+        "caption": "Bay City, Michigan marriage record, 9 August 1883: “John J. Turkman” and “Louisa Boudenberg” (Tackmann and Rautenberg).",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N3NW-NZC"
       }
     ]
   },
@@ -7352,6 +8787,19 @@
         "pictures": [
           "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg"
         ]
+      },
+      {
+        "text": "Bay County, Michigan marriage record, 9 August 1883, Bay City: indexed as “John J. Turkman”, 42, Germany, and “Louisa Boudenberg”, 31, born 1852, Germany — misreadings of Tackmann and Rautenberg. Whether these are the parents of Rudolph Rautenberg Tackman is not established here.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Michigan marriage record, Bay City, 1883",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:N3NW-NZC"
+          }
+        ],
+        "pictures": [
+          "1883-08-09_marriage_john-j-turkman-tackmann_louisa-rautenberg_bay-city_familysearch-N3NW-NZC.jpg"
+        ]
       }
     ],
     "photos": [
@@ -7359,6 +8807,11 @@
         "filename": "john-and-louisa-tackmann_shared-headstone_green-ridge-cemetery-bay-city_findagrave.jpg",
         "caption": "Shared headstone at Green Ridge Cemetery, Bay City, Michigan: “TACKMANN / LOUISA 1850 — 1936 / JOHN 1840 — 1917.” Find a Grave photo. The memorials give different birth years (Louisa 1852, John 1839).",
         "source_url": "https://www.findagrave.com/memorial/79138763/john_j-tackmann"
+      },
+      {
+        "filename": "1883-08-09_marriage_john-j-turkman-tackmann_louisa-rautenberg_bay-city_familysearch-N3NW-NZC.jpg",
+        "caption": "Bay City, Michigan marriage record, 9 August 1883: “John J. Turkman” and “Louisa Boudenberg” (Tackmann and Rautenberg).",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:N3NW-NZC"
       }
     ]
   },
@@ -7432,6 +8885,183 @@
     "parents": [
       "living-010",
       "living-011"
+    ]
+  },
+  {
+    "id": "samuel-ralston-sr",
+    "name": "Samuel Ralston Sr.",
+    "living": false,
+    "sex": "M",
+    "parents": [],
+    "spouses": [
+      "agnes-hall-ralston"
+    ],
+    "children": [
+      "samuel-ralston-elder"
+    ],
+    "short_bio": "Samuel Ralston “Senr” of Mossy Creek, Augusta County, Virginia. An 1830 Augusta County chancery bill says he died without a will, leaving about 450 acres on Mossy Creek and ten children: John, William, Matthew, Mary, David, Samuel, Thomas, Ruth (wife of John Johnston), Mary (Rankin), and Eleanor (wife of John Rankin). Compiled trees make him the father of the Samuel who married Ann Curry in 1811 and the husband of Agnes Hall (married 1766), but the bill does not identify which Samuel married Ann, so those links stay tree-reported. His own parentage is not established.",
+    "facts": [
+      {
+        "text": "Augusta County chancery 1830-103, bill of William Miller: Samuel Ralston Senr died intestate, leaving about 450 acres on Mossy Creek and “sundry children to wit John Ralston, William Ralston, Matthew Ralston, Mary Ralston, David Ralston, Samuel Ralston, Thomas Ralston, Ruth Johnston the wife of John Johnston, Mary Rankin late Mary Ralston, and Eleanor Rankin the wife of John Rankin”. The sellers’ list in the same record names “Moses” where the children list has another name; the discrepancy is recorded as written.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Library of Virginia, Augusta chancery 1830-103, bill of William Miller",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/015-Augusta/Box826/015_1830_103_0002.pdf"
+          }
+        ],
+        "pictures": [
+          "1830_chancery-bill_samuel-ralston-sr-heirs-mossy-creek_augusta_lva-1830-103-img02.jpg"
+        ]
+      },
+      {
+        "text": "The son Samuel in this list fits the compiled trees’ Samuel who married Ann Curry in 1811, but the bill does not say so. The child link to Samuel Ralston (elder) stays tree-reported.",
+        "confidence": "TREE-REPORTED",
+        "sources": [
+          {
+            "title": "Library of Virginia, Augusta chancery 1830-103, bill of William Miller",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/015-Augusta/Box826/015_1830_103_0002.pdf"
+          }
+        ],
+        "pictures": [
+          "1830_chancery-bill_samuel-ralston-sr-heirs-mossy-creek_augusta_lva-1830-103-img02.jpg"
+        ]
+      },
+      {
+        "text": "Wife Agnes Hall, married 11 September 1766, Augusta County, and death 1799 (WikiTree) vs 1807 (FamilySearch tree): compiled-tree details only; no original record was found.",
+        "confidence": "TREE-REPORTED",
+        "sources": []
+      }
+    ],
+    "photos": [
+      {
+        "filename": "1830_chancery-bill_samuel-ralston-sr-heirs-mossy-creek_augusta_lva-1830-103-img02.jpg",
+        "caption": "Augusta County chancery 1830-103, bill: Samuel Ralston Senr’s ten children and about 450 acres on Mossy Creek."
+      }
+    ]
+  },
+  {
+    "id": "agnes-hall-ralston",
+    "name": "Agnes Hall",
+    "living": false,
+    "sex": "F",
+    "parents": [],
+    "spouses": [
+      "samuel-ralston-sr"
+    ],
+    "children": [
+      "samuel-ralston-elder"
+    ],
+    "short_bio": "Named in compiled trees as the wife of Samuel Ralston Sr. of Augusta County, married 11 September 1766. No original record of her has been read, so she is tree-reported only.",
+    "facts": [
+      {
+        "text": "Compiled trees (FamilySearch ancestors) give Agnes Hall, married Samuel Ralston Sr. on 11 September 1766 in Augusta County. WikiTree’s parents box says the mother is unknown, while its biography says Agnes Hall. Not confirmed by an original record.",
+        "confidence": "TREE-REPORTED",
+        "sources": []
+      }
+    ],
+    "photos": []
+  },
+  {
+    "id": "james-curry",
+    "name": "James Curry",
+    "living": false,
+    "sex": "M",
+    "parents": [],
+    "spouses": [
+      "margaret-francis-curry"
+    ],
+    "children": [
+      "ann-curry-ralston"
+    ],
+    "short_bio": "Married Margaret Francis on 28 October 1788 in Augusta County, Virginia, by Rev. Benjamin Erwin, according to the original marriage register. Compiled trees name this couple as the parents of Ann (Curry) Ralston. An 1838 Augusta chancery bill names the heirs of a James Curry who died in February 1815, but does not name Ann or Margaret, so the parent link to Ann stays tree-reported.",
+    "facts": [
+      {
+        "text": "Original Augusta County, Virginia marriage register (film 30415, image 14): “1788 October 28th, James Curry to Margaret Francis”, in the list of marriages solemnized by Rev. Benjamin Erwin. No parents or bondsmen are listed.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Augusta County, Virginia marriage register, James Curry and Margaret Francis, 28 October 1788",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+          }
+        ],
+        "pictures": [
+          "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg"
+        ]
+      },
+      {
+        "text": "Augusta County chancery 1838-013: “Robert Erwin and Polly his wife, Leonard Herring and Jane his wife, Richard Curry, Elizabeth Curry and James H. Curry” say they are the children and heirs of the late James Curry, who died in February 1815. Ann (Curry) Rolston is not named. Whether this James is the man who married Margaret Francis in 1788 is a guess.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Library of Virginia, Augusta chancery 1838-013, bill",
+            "url": "http://www.lva.virginia.gov/ChanceryImg/015-Augusta/Box859/015_1838_013_0002.pdf"
+          }
+        ],
+        "pictures": [
+          "1838_chancery-bill_heirs-of-james-curry-vs-jacob-bright_james-curry-died-feb-1815_augusta_lva-1838-013-img02.jpg"
+        ]
+      },
+      {
+        "text": "Compiled trees give James Albert Curry (about 1762–1832) as Ann’s father. Not confirmed.",
+        "confidence": "TREE-REPORTED",
+        "sources": []
+      }
+    ],
+    "photos": [
+      {
+        "filename": "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg",
+        "caption": "Augusta County, Virginia marriage register: 1788 October 28th, James Curry to Margaret Francis, by Rev. Benjamin Erwin.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+      },
+      {
+        "filename": "1838_chancery-bill_heirs-of-james-curry-vs-jacob-bright_james-curry-died-feb-1815_augusta_lva-1838-013-img02.jpg",
+        "caption": "Augusta County chancery 1838-013, bill of the heirs of James Curry, who died February 1815."
+      }
+    ]
+  },
+  {
+    "id": "margaret-francis-curry",
+    "name": "Margaret Francis Curry",
+    "living": false,
+    "alt_spellings": [
+      "Margaret Francis"
+    ],
+    "sex": "F",
+    "parents": [],
+    "spouses": [
+      "james-curry"
+    ],
+    "children": [
+      "ann-curry-ralston"
+    ],
+    "short_bio": "Married James Curry on 28 October 1788 in Augusta County, Virginia, by Rev. Benjamin Erwin, according to the original marriage register. Compiled trees name her as the mother of Ann (Curry) Ralston; that link stays tree-reported. Compiled sources disagree on her death: about 1823, 1824 (Pocahontas), or about 6 May 1850 (Fauquier).",
+    "facts": [
+      {
+        "text": "Original Augusta County, Virginia marriage register: “1788 October 28th, James Curry to Margaret Francis”, by Rev. Benjamin Erwin.",
+        "confidence": "CONFIRMED",
+        "sources": [
+          {
+            "title": "Augusta County, Virginia marriage register, James Curry and Margaret Francis, 28 October 1788",
+            "url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+          }
+        ],
+        "pictures": [
+          "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg"
+        ]
+      },
+      {
+        "text": "Compiled trees give Margaret Mary (Francis) Curry (about 1766–1823) as Ann’s mother. Not confirmed.",
+        "confidence": "TREE-REPORTED",
+        "sources": []
+      }
+    ],
+    "photos": [
+      {
+        "filename": "1788-10-28_marriage-record_james-curry-margaret-francis_augusta-va_familysearch-XR73-RMB.jpg",
+        "caption": "Augusta County, Virginia marriage register: 1788 October 28th, James Curry to Margaret Francis.",
+        "source_url": "https://www.familysearch.org/ark:/61903/1:1:XR73-RMB"
+      }
     ]
   }
 ]
